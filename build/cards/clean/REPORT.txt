@@ -1,0 +1,23 @@
+T01: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 8, 2: 12, 3: 12, 4: 13}  tipos={'mcq': 37, 'cloze': 8}
+T02: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 9, 2: 12, 3: 12, 4: 12}  tipos={'mcq': 36, 'cloze': 9}
+T03: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 8, 2: 12, 3: 10, 4: 15}  tipos={'mcq': 37, 'cloze': 8}
+T04: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 9, 2: 12, 3: 11, 4: 13}  tipos={'mcq': 36, 'cloze': 9}
+T05: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 8, 2: 12, 3: 12, 4: 13}  tipos={'mcq': 37, 'cloze': 8}
+T06: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 8, 2: 12, 3: 12, 4: 13}  tipos={'mcq': 37, 'cloze': 8}
+T07: raw= 45 valid= 44 invalid=0 dup=1  niveles={1: 8, 2: 12, 3: 12, 4: 12}  tipos={'mcq': 36, 'cloze': 8}
+T08: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 8, 2: 12, 3: 10, 4: 15}  tipos={'mcq': 37, 'cloze': 8}
+T09: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 9, 2: 13, 3: 12, 4: 11}  tipos={'mcq': 36, 'cloze': 9}
+T10: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 8, 2: 12, 3: 12, 4: 13}  tipos={'mcq': 37, 'cloze': 8}
+T11: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 9, 2: 12, 3: 12, 4: 12}  tipos={'mcq': 36, 'cloze': 9}
+T12: raw= 50 valid= 50 invalid=0 dup=0  niveles={1: 12, 2: 14, 3: 12, 4: 12}  tipos={'mcq': 38, 'cloze': 12}
+T13: EXTRACT FAIL -- parse error: Illegal trailing comma before end of array: line 560 column 83 (char 19777)
+T14: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 9, 2: 11, 3: 10, 4: 15}  tipos={'mcq': 36, 'cloze': 9}
+T15: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 9, 2: 11, 3: 10, 4: 15}  tipos={'mcq': 36, 'cloze': 9}
+T16: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 8, 2: 12, 3: 12, 4: 13}  tipos={'mcq': 37, 'cloze': 8}
+T17: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 9, 2: 12, 3: 12, 4: 12}  tipos={'mcq': 36, 'cloze': 9}
+T18: raw= 45 valid= 45 invalid=0 dup=0  niveles={1: 10, 2: 10, 3: 10, 4: 15}  tipos={'mcq': 35, 'cloze': 10}
+=== TOTAL ===
+raw_cards     = 770
+valid         = 769
+invalid       = 0
+dedup_removed = 1

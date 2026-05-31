@@ -1,0 +1,776 @@
+[
+  {
+    "id": "T11-001",
+    "nivel": 1,
+    "subtema_id": "T11.1",
+    "tipo": "cloze",
+    "pregunta": "Las señales de advertencia de peligro tienen forma {{c1::triangular}} con borde {{c2::rojo}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El RGC art. 148 establece que estas señales advierten de la proximidad de un riesgo.",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-002",
+    "nivel": 1,
+    "subtema_id": "T11.1",
+    "tipo": "cloze",
+    "pregunta": "Las señales de reglamentación tienen forma {{c1::circular}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Según el RGC art. 149, se dividen en señales de prohibición y de obligación.",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-003",
+    "nivel": 1,
+    "subtema_id": "T11.1",
+    "tipo": "cloze",
+    "pregunta": "Las señales de prohibición se caracterizan por tener un borde {{c1::rojo}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Las señales de prohibición restringen el comportamiento de los conductores (RGC art. 149).",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-004",
+    "nivel": 1,
+    "subtema_id": "T11.1",
+    "tipo": "cloze",
+    "pregunta": "Las señales de obligación tienen fondo de color {{c1::azul}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Indican una norma de obligado cumplimiento para los usuarios de la vía (RGC art. 149).",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-005",
+    "nivel": 1,
+    "subtema_id": "T11.1",
+    "tipo": "cloze",
+    "pregunta": "Las señales de indicación suelen tener forma {{c1::rectangular}} o {{c2::cuadrada}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Facilitan información útil para la conducción, según RGC art. 150.",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-006",
+    "nivel": 1,
+    "subtema_id": "T11.2",
+    "tipo": "cloze",
+    "pregunta": "La línea {{c1::continua}} prohíbe terminantemente a todo conductor atravesarla o circular sobre ella.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Regulada en el RGC art. 166, es una marca longitudinal que delimita carriles o calzadas.",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-007",
+    "nivel": 1,
+    "subtema_id": "T11.2",
+    "tipo": "cloze",
+    "pregunta": "La línea {{c1::discontinua}} delimita carriles y puede ser atravesada si es necesario y seguro.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Regulada en el RGC art. 167, permite el cambio de carril bajo condiciones seguras.",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-008",
+    "nivel": 1,
+    "subtema_id": "T11.2",
+    "tipo": "cloze",
+    "pregunta": "Una línea discontinua {{c1::doble}} tiene como función delimitar un carril reversible.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Establecido en el RGC art. 168 para carriles con sentido de circulación variable.",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-009",
+    "nivel": 1,
+    "subtema_id": "T11.2",
+    "tipo": "cloze",
+    "pregunta": "La línea de detención es una marca {{c1::transversal}} ante la cual se debe detener el vehículo.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Indica el lugar donde debe realizarse la detención obligatoria (RGC art. 168).",
+    "tags": [
+      "nivel::1",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-010",
+    "nivel": 2,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la función principal de las señales verticales de advertencia de peligro?",
+    "opciones": [
+      "Prohibir el paso a determinados vehículos.",
+      "Advertir de un riesgo próximo en la vía.",
+      "Informar sobre servicios disponibles."
+    ],
+    "correcta": 1,
+    "explicacion": "Las señales de advertencia (triangulares, borde rojo) informan sobre peligros próximos (RGC art. 148).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-011",
+    "nivel": 2,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Si una señal de prohibición se encuentra en un panel junto a una señal de peligro, ¿qué ámbito de aplicación tiene?",
+    "opciones": [
+      "Solo los primeros 50 metros.",
+      "Toda la zona peligrosa.",
+      "Únicamente durante el día."
+    ],
+    "correcta": 1,
+    "explicacion": "Una señal situada bajo una señal de peligro se aplica a toda la zona peligrosa (RGC art. 149).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-012",
+    "nivel": 2,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué indica una señal circular con borde rojo?",
+    "opciones": [
+      "Una obligación.",
+      "Una prohibición.",
+      "Una información."
+    ],
+    "correcta": 1,
+    "explicacion": "Las señales circulares con borde rojo corresponden a señales de prohibición (RGC art. 149).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-013",
+    "nivel": 2,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué indica una señal circular de fondo azul?",
+    "opciones": [
+      "Una obligación.",
+      "Una prohibición.",
+      "Una indicación."
+    ],
+    "correcta": 0,
+    "explicacion": "Las señales circulares de fondo azul corresponden a señales de obligación (RGC art. 149).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-014",
+    "nivel": 2,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "Como norma general, ¿qué prohíbe una marca longitudinal continua?",
+    "opciones": [
+      "Adelantar solamente.",
+      "Atravesar la línea o circular sobre ella.",
+      "Cambiar de dirección solamente."
+    ],
+    "correcta": 1,
+    "explicacion": "Según RGC art. 166, ningún conductor debe atravesar ni circular sobre una línea continua.",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-015",
+    "nivel": 2,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué función tienen las líneas discontinuas?",
+    "opciones": [
+      "Delimitar los carriles.",
+      "Prohibir el estacionamiento.",
+      "Indicar una zona de exclusión."
+    ],
+    "correcta": 0,
+    "explicacion": "Las líneas discontinuas delimitan los carriles de circulación (RGC art. 167).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-016",
+    "nivel": 2,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "¿Ante qué señales se debe respetar la línea de detención transversal?",
+    "opciones": [
+      "Solo ante un STOP.",
+      "Ante STOP, semáforo en rojo o agente.",
+      "Ante cualquier señal de peligro."
+    ],
+    "correcta": 1,
+    "explicacion": "La línea de detención obliga a detenerse ante STOP, semáforo en rojo o señales de agente (RGC art. 168).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-017",
+    "nivel": 2,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Las señales de indicación se utilizan para:",
+    "opciones": [
+      "Ordenar la circulación.",
+      "Advertir de peligros.",
+      "Facilitar información útil para la conducción."
+    ],
+    "correcta": 2,
+    "explicacion": "Las señales de indicación facilitan información para orientar al conductor (RGC art. 150).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-018",
+    "nivel": 2,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué forma tienen, por norma general, las señales de advertencia de peligro?",
+    "opciones": [
+      "Circular.",
+      "Rectangular.",
+      "Triangular."
+    ],
+    "correcta": 2,
+    "explicacion": "Las señales de advertencia de peligro son triangulares con borde rojo (RGC art. 148).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-019",
+    "nivel": 2,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "Si circula por una calzada con línea discontinua doble, ¿qué indica?",
+    "opciones": [
+      "Un carril reversible.",
+      "Un carril reservado para autobuses.",
+      "Un cambio de sentido obligatorio."
+    ],
+    "correcta": 0,
+    "explicacion": "La línea discontinua doble delimita un carril reversible (RGC art. 168).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-020",
+    "nivel": 2,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿A qué se deben obedecer las señales de prohibición y obligación?",
+    "opciones": [
+      "Solo si son señales luminosas.",
+      "A lo que indiquen los paneles.",
+      "A la indicación específica de la propia señal."
+    ],
+    "correcta": 2,
+    "explicacion": "Las señales de reglamentación son de obligado cumplimiento (RGC art. 149).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-021",
+    "nivel": 2,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cómo deben ser las señales de reglamentación?",
+    "opciones": [
+      "Siempre cuadradas.",
+      "Generalmente circulares.",
+      "Triangulares."
+    ],
+    "correcta": 1,
+    "explicacion": "Las señales de reglamentación tienen forma circular (RGC art. 149).",
+    "tags": [
+      "nivel::2",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-022",
+    "nivel": 3,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "Se aproxima a un cruce con un STOP y existe una línea de detención transversal. ¿Cómo debe proceder?",
+    "opciones": [
+      "Detenerse obligatoriamente antes de la línea.",
+      "Pasar lentamente si no viene nadie.",
+      "Detenerse solo si hay semáforo."
+    ],
+    "correcta": 0,
+    "explicacion": "La línea de detención marca el punto donde debe realizarse el STOP obligatorio (RGC art. 168).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-023",
+    "nivel": 3,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Si se encuentra una señal de peligro de curva peligrosa y debajo una señal de prohibido adelantar, ¿hasta dónde dura la prohibición?",
+    "opciones": [
+      "Solo 50 metros.",
+      "Hasta el final de la zona peligrosa.",
+      "Hasta que termine la curva, si es corta."
+    ],
+    "correcta": 1,
+    "explicacion": "La prohibición se aplica a toda la zona peligrosa indicada por la señal de peligro (RGC art. 149).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-024",
+    "nivel": 3,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "En una calzada con línea discontinua, ¿cuándo es correcto atravesarla?",
+    "opciones": [
+      "Siempre que se desee cambiar de carril.",
+      "Cuando sea necesario y seguro.",
+      "Solo para adelantar a un vehículo pesado."
+    ],
+    "correcta": 1,
+    "explicacion": "Las líneas discontinuas pueden atravesarse si es necesario y seguro (RGC art. 167).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-025",
+    "nivel": 3,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Se encuentra una señal circular de fondo azul que indica 'sentido obligatorio'. ¿Qué significa?",
+    "opciones": [
+      "Es una recomendación de ruta.",
+      "Es una obligación de seguir el sentido indicado.",
+      "Es una información de carril exclusivo."
+    ],
+    "correcta": 1,
+    "explicacion": "Las señales circulares azules son señales de obligación (RGC art. 149).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-026",
+    "nivel": 3,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "Al encontrarse con un semáforo en rojo y una línea de detención, ¿dónde debe detenerse?",
+    "opciones": [
+      "Antes de la línea de detención.",
+      "En el centro del cruce.",
+      "Donde mejor visibilidad tenga, aunque supere la línea."
+    ],
+    "correcta": 0,
+    "explicacion": "Se debe detener ante la línea de detención transversal (RGC art. 168).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-027",
+    "nivel": 3,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué indica una señal rectangular azul?",
+    "opciones": [
+      "Una obligación.",
+      "Una indicación o información útil.",
+      "Una prohibición."
+    ],
+    "correcta": 1,
+    "explicacion": "Las señales de indicación, que suelen ser rectangulares o cuadradas, facilitan información (RGC art. 150).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-028",
+    "nivel": 3,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "Si en su carril hay una línea continua a la derecha y una discontinua a la izquierda, ¿puede cambiar de carril?",
+    "opciones": [
+      "Sí, porque la línea de la izquierda es discontinua.",
+      "No, porque hay una línea continua en el carril.",
+      "Solo si es para adelantar a un vehículo de dos ruedas."
+    ],
+    "correcta": 0,
+    "explicacion": "La normativa permite atravesar la línea discontinua desde el lado donde está trazada (RGC art. 167).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-029",
+    "nivel": 3,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la función de una señal de peligro?",
+    "opciones": [
+      "Advertir de un peligro próximo.",
+      "Prohibir una acción.",
+      "Indicar la dirección correcta."
+    ],
+    "correcta": 0,
+    "explicacion": "Las señales de advertencia de peligro advierten de un riesgo próximo en la vía (RGC art. 148).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-030",
+    "nivel": 3,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "La marca vial transversal de detención, ¿qué indica?",
+    "opciones": [
+      "Que el lugar es peligroso.",
+      "Que debe detenerse ante el STOP, semáforo o agente.",
+      "Que es un paso de peatones."
+    ],
+    "correcta": 1,
+    "explicacion": "Es la línea donde se debe realizar la detención cuando una señal lo exige (RGC art. 168).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-031",
+    "nivel": 3,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Se encuentra una señal circular con borde rojo y símbolo de prohibido circular. ¿Es una señal de reglamentación?",
+    "opciones": [
+      "Sí, de prohibición.",
+      "Sí, de obligación.",
+      "No, es de indicación."
+    ],
+    "correcta": 0,
+    "explicacion": "Las señales de prohibición tienen borde rojo y son de reglamentación (RGC art. 149).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-032",
+    "nivel": 3,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "La línea discontinua doble delimita un carril. ¿Qué tipo de carril es?",
+    "opciones": [
+      "Un carril bus.",
+      "Un carril reversible.",
+      "Un carril lento."
+    ],
+    "correcta": 1,
+    "explicacion": "Las líneas discontinuas dobles indican un carril reversible (RGC art. 168).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-033",
+    "nivel": 3,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si una señal de obligación se encuentra bajo una señal de peligro?",
+    "opciones": [
+      "Que se aplica a toda la zona peligrosa.",
+      "Que es solo informativa.",
+      "Que solo es válida para vehículos pesados."
+    ],
+    "correcta": 0,
+    "explicacion": "Se aplica la norma a toda la zona peligrosa (RGC art. 149).",
+    "tags": [
+      "nivel::3",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-034",
+    "nivel": 4,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Se observa una señal cuadrada de fondo azul con una flecha blanca, ¿qué indica?",
+    "opciones": [
+      "Dirección obligatoria.",
+      "Indicación de carril.",
+      "Carril exclusivo para autobuses."
+    ],
+    "correcta": 1,
+    "explicacion": "Es una señal de indicación, no de obligación (las de obligación serían circulares) (RGC art. 150).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-035",
+    "nivel": 4,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "En un STOP, si desde la línea de detención no tiene visibilidad suficiente, ¿qué debe hacer?",
+    "opciones": [
+      "Cruzar con precaución.",
+      "Realizar un segundo STOP donde tenga visibilidad.",
+      "Tocar el claxon y avanzar."
+    ],
+    "correcta": 1,
+    "explicacion": "Si no hay visibilidad, se debe realizar un segundo STOP donde sí exista visibilidad (RGC art. 168).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-036",
+    "nivel": 4,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la diferencia entre una señal circular de obligación y una rectangular de indicación, ambas de fondo azul?",
+    "opciones": [
+      "No hay diferencia, ambas obligan.",
+      "La circular es obligatoria y la rectangular indica información.",
+      "La rectangular es más importante que la circular."
+    ],
+    "correcta": 1,
+    "explicacion": "Las circulares azules son señales de obligación; las rectangulares son de indicación (RGC arts. 149, 150).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-037",
+    "nivel": 4,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "Al circular, ¿puede pisar una línea continua para evitar un obstáculo?",
+    "opciones": [
+      "Sí, si el obstáculo está inmovilizado y puede hacerse con seguridad.",
+      "No, en ningún caso.",
+      "Solo si el obstáculo es un vehículo de tracción animal."
+    ],
+    "correcta": 0,
+    "explicacion": "El RGC art. 89 permite el rebasamiento de obstáculos pisando la línea continua tras cerciorarse de que no hay peligro. RGC art. 88 y 89.",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-038",
+    "nivel": 4,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Una señal de prohibición de adelantamiento situada en un panel bajo una señal de peligro de curva, ¿hasta dónde se extiende?",
+    "opciones": [
+      "50 metros.",
+      "Toda la zona peligrosa.",
+      "Hasta la próxima intersección."
+    ],
+    "correcta": 1,
+    "explicacion": "La prohibición se aplica a toda la zona peligrosa (RGC art. 149).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-039",
+    "nivel": 4,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué indica una línea longitudinal discontinua muy junta?",
+    "opciones": [
+      "Que va a comenzar una línea continua.",
+      "Que es una vía de alta velocidad.",
+      "Un carril de aceleración."
+    ],
+    "correcta": 0,
+    "explicacion": "La proximidad de una línea continua se avisa mediante trazos más juntos (RGC art. 167).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-040",
+    "nivel": 4,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Si encuentra una señal de obligación de girar a la derecha (fondo azul), ¿puede seguir de frente?",
+    "opciones": [
+      "Sí, si es urgente.",
+      "No, es de obligado cumplimiento.",
+      "Solo si no hay línea continua."
+    ],
+    "correcta": 1,
+    "explicacion": "Las señales de obligación deben ser respetadas obligatoriamente (RGC art. 149).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-041",
+    "nivel": 4,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si rebasa la línea de detención en un STOP antes de comprobar la visibilidad?",
+    "opciones": [
+      "Es correcto si no hay peatones.",
+      "Es una infracción, debe detenerse antes de la línea.",
+      "Es permitido si la calzada es muy ancha."
+    ],
+    "correcta": 1,
+    "explicacion": "Se debe detener ante la línea de detención transversal, sin rebasarla (RGC art. 168).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-042",
+    "nivel": 4,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué significa una señal rectangular azul con un símbolo de coche?",
+    "opciones": [
+      "Autopista.",
+      "Vía para automóviles.",
+      "Indicación de carril recomendado."
+    ],
+    "correcta": 1,
+    "explicacion": "Es una señal de indicación (fondo azul, forma rectangular/cuadrada) que indica el inicio de una vía para automóviles (RGC art. 150).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-043",
+    "nivel": 4,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "La línea de detención es transversal. ¿Se puede pisar si el semáforo está en verde?",
+    "opciones": [
+      "Sí, porque el semáforo está en verde.",
+      "No, es una marca vial y debe respetarse siempre.",
+      "Solo si no hay peatones pasando."
+    ],
+    "correcta": 0,
+    "explicacion": "La línea transversal marca el lugar de detención, pero no impide el paso si la señal (semáforo) lo permite (RGC art. 168).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_2"
+    ]
+  },
+  {
+    "id": "T11-044",
+    "nivel": 4,
+    "subtema_id": "T11.1",
+    "tipo": "mcq",
+    "pregunta": "Si la señal de obligación y la de peligro están en paneles distintos, ¿se aplican ambas a la zona peligrosa?",
+    "opciones": [
+      "No, la de obligación se aplica solo si está en el mismo panel.",
+      "Sí, la relación entre señales prevalece sobre el panel.",
+      "Solo se aplica la de peligro."
+    ],
+    "correcta": 0,
+    "explicacion": "La aplicación específica sobre la zona peligrosa requiere que estén situadas en el mismo panel (RGC art. 149).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_1"
+    ]
+  },
+  {
+    "id": "T11-045",
+    "nivel": 4,
+    "subtema_id": "T11.2",
+    "tipo": "mcq",
+    "pregunta": "Al cruzar un carril reversible, ¿debe prestar especial atención a qué?",
+    "opciones": [
+      "A la señalización luminosa.",
+      "A la anchura del carril.",
+      "A los vehículos que vienen detrás."
+    ],
+    "correcta": 0,
+    "explicacion": "Los carriles reversibles están regulados por señalización luminosa específica que debe respetarse (RGC art. 168).",
+    "tags": [
+      "nivel::4",
+      "subtema::T11_2"
+    ]
+  }
+]

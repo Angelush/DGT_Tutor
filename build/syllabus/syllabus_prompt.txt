@@ -1,0 +1,43 @@
+Eres un experto en la normativa española de tráfico (DGT, RGC, LSV, RGCond). Necesito el esqueleto completo del temario oficial del Permiso B (turismo) tal y como se examina en 2025-2026, en formato JSON.
+
+Devuelve EXACTAMENTE un único objeto JSON (sin texto fuera del bloque, sin markdown) con esta estructura:
+
+{
+  "version": "2026-05",
+  "fuente_principal": "DGT, RD 1428/2003 (RGC), RD-Leg 6/2015 (LSV), RD 818/2009 (Reg. Conductores)",
+  "temas": [
+    {
+      "id": "T01",
+      "nombre": "Nombre breve del tema",
+      "descripcion": "Una frase explicando el alcance del tema.",
+      "subtemas": [
+        {
+          "id": "T01.1",
+          "nombre": "Subtema",
+          "puntos_clave": [
+            "Hecho/regla/cifra concreta (incluye la cifra exacta cuando aplique)"
+          ],
+          "cifras_criticas": {
+            "ejemplo_clave": "valor exacto con unidad"
+          },
+          "referencias_legales": ["RGC art. XX", "LSV art. YY"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Errores típicos del alumno (mitos, confusiones habituales)."
+      ]
+    }
+  ],
+  "cambios_recientes_2021_2026": [
+    "Lista breve de los cambios normativos relevantes (ej. 30 km/h urbano 2021, sanciones móvil 2022, etc.)"
+  ]
+}
+
+REQUISITOS:
+1. ENTRE 15 Y 20 temas. Cubre TODO el temario oficial DGT del Permiso B sin excepciones: conductor, vehículo, vías, normas generales, velocidad, prioridad, cambios de dirección, adelantamientos, parada/estacionamiento, paso a nivel, alumbrado, advertencias, otras normas, señalización (vertical/horizontal/semáforos/agentes), accidentes y primeros auxilios, emergencias, educación vial, alcohol/drogas/fatiga, mecánica básica, conducción eficiente, transporte personas/mercancías, sanciones y puntos, seguros y documentación.
+2. CIFRAS EXACTAS Y VIGENTES en 2025-2026 (km/h, mg/l, metros, kg, %, plazos, días, puntos). NO inventes; si no estás seguro de una cifra, omítela.
+3. REFERENCIAS LEGALES con número de artículo del RGC, LSV o RGCond. Si no estás seguro del artículo concreto, indica solo el reglamento.
+4. ERRORES FRECUENTES: piensa en lo que un alumno suele fallar en el examen real (matices, "Sí pero...", confusiones entre vías).
+5. CAMBIOS RECIENTES: incluye al menos los siguientes si proceden: 30 km/h urbano (2021), distancia ciclistas 1,5 m, sanciones uso del móvil, alcoholemia conductores noveles 0,15 mg/l, nuevo carril bici, normativa VMP/patinetes, etc.
+6. Lenguaje: ESPAÑOL DE ESPAÑA, registro técnico-legal.
+7. SALIDA: SOLO el JSON. Sin ```json fences, sin explicaciones, sin texto adicional.

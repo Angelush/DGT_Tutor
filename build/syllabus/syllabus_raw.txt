@@ -1,0 +1,727 @@
+{
+  "version": "2026-05",
+  "fuente_principal": "DGT, RD 1428/2003 (RGC), RD-Leg 6/2015 (LSV), RD 818/2009 (Reg. Conductores)",
+  "temas": [
+    {
+      "id": "T01",
+      "nombre": "Definiciones de vehículos, vías y conceptos básicos",
+      "descripcion": "Estudio de las definiciones y conceptos clave relativos a los usuarios, la clasificación de los vehículos y las partes de la vía.",
+      "subtemas": [
+        {
+          "id": "T01.1",
+          "nombre": "Clasificación conceptual de vehículos",
+          "puntos_clave": [
+            "Los vehículos se dividen en vehículos sin motor (ciclos, tranvías, tracción animal) y vehículos de motor.",
+            "Los vehículos de movilidad personal (VMP) tienen prohibida la circulación por autopistas, autovías y aceras.",
+            "Los ciclomotores de dos y tres ruedas no tienen la consideración legal de vehículos de motor.",
+            "El cuadriciclo ligero tiene un límite de masa en vacío y velocidad máxima específica."
+          ],
+          "cifras_criticas": {
+            "velocidad_maxima_vmp": "25 km/h",
+            "velocidad_minima_vmp": "6 km/h",
+            "velocidad_maxima_ciclomotor": "45 km/h",
+            "masa_en_vacio_cuadriciclo_ligero": "menor de 425 kg",
+            "cilindrada_ciclomotor_combustion": "menor o igual a 50 cc"
+          },
+          "referencias_legales": ["LSV Anexo I", "RGV Anexo II"]
+        },
+        {
+          "id": "T01.2",
+          "nombre": "Partes y tipos de vías",
+          "puntos_clave": [
+            "La calzada es la parte de la vía destinada a la circulación de vehículos, compuesta por carriles.",
+            "El arcén es la franja longitudinal afirmada contigua a la calzada, no destinada a la circulación general.",
+            "Las vías interurbanas se clasifican en autopistas, autovías, vías para automóviles y carreteras convencionales."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["LSV Anexo I", "RGC art. 2"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Pensar que un ciclomotor es un vehículo de motor a efectos de la normativa general de circulación.",
+        "Confundir la definición de vía rápida (término obsoleto) con la de vía para automóviles."
+      ]
+    },
+    {
+      "id": "T02",
+      "nombre": "Documentación del conductor y del vehículo",
+      "descripcion": "Requisitos administrativos para conducir, permisos, mantenimiento administrativo del vehículo y el seguro obligatorio.",
+      "subtemas": [
+        {
+          "id": "T02.1",
+          "nombre": "Permiso de conducir de la clase B",
+          "puntos_clave": [
+            "Autoriza a conducir turismos y camiones cuya Masa Máxima Autorizada (MMA) no exceda de 3500 kg.",
+            "El número de personas transportadas no puede ser superior a 9, incluido el conductor.",
+            "Permite enganchar un remolque ligero (hasta 750 kg) siempre, y un remolque no ligero si el conjunto no supera los 3500 kg (o 4250 kg con el código armónico 96).",
+            "Los conductores noveles deben llevar la placa L (V-13) en la parte posterior izquierda del vehículo durante el primer año."
+          ],
+          "cifras_criticas": {
+            "mma_maxima_permiso_b": "3500 kg",
+            "numero_plazas_maximo": "9 plazas",
+            "mma_remolque_ligero": "750 kg",
+            "duracion_placa_l": "1 año",
+            "vigencia_permiso_b_general": "10 años"
+          },
+          "referencias_legales": ["RGCond art. 4", "RGCond art. 38"]
+        },
+        {
+          "id": "T02.2",
+          "nombre": "Documentación del vehículo y Seguro Obligatorio",
+          "puntos_clave": [
+            "Todo vehículo de motor debe disponer de Permiso de Circulación y Tarjeta de Inspección Técnica (ITV).",
+            "El seguro obligatorio cubre los daños civiles y personales causados a terceros, pero no los daños propios del conductor culpable del accidente.",
+            "Circular sin seguro conlleva una sanción pecuniaria grave y el depósito inmediato del vehículo."
+          ],
+          "cifras_criticas": {
+            "periodo_comunicacion_venta_vehiculo": "10 días",
+            "periodo_comunicacion_compra_vehiculo": "30 días"
+          },
+          "referencias_legales": ["LSV art. 59", "LSV art. 65", "RD 1507/2008"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Pensar que con el permiso B se pueden llevar remolques pesados de más de 750 kg sin límite de masa conjunta.",
+        "Confundir la placa L (1 año de duración) con la tasa de alcoholemia reducida (2 años de duración)."
+      ]
+    },
+    {
+      "id": "T03",
+      "nombre": "Normas generales de circulación y uso de carriles",
+      "descripcion": "Normas que rigen el sentido de la marcha, la posición en la calzada y la utilización de carriles especiales.",
+      "subtemas": [
+        {
+          "id": "T03.1",
+          "nombre": "Sentido de la circulación y posición en la calzada",
+          "puntos_clave": [
+            "Como regla general, se circulará por la derecha y lo más cerca posible del borde derecho de la calzada.",
+            "En calzadas de sentido único y fuera de poblado, se circulará por el carril derecho, utilizando los demás cuando las circunstancias lo aconsejen pero sin entorpecer la marcha de otros.",
+            "En calzadas de poblado con carriles delimitados, se circulará por el carril que mejor convenga al destino del conductor."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 29", "RGC art. 30", "RGC art. 31"]
+        },
+        {
+          "id": "T03.2",
+          "nombre": "Carriles de circulación especial",
+          "puntos_clave": [
+            "Carril reversible: delimitado por marcas dobles discontinuas; es obligatorio llevar encendida la luz de cruce día y noche.",
+            "Carril VAO (Vehículos de Alta Ocupación): uso restringido a turismos, motocicletas y vehículos mixtos con ocupación mínima. Prohibido a vehículos con remolque.",
+            "Carril en sentido contrario al habitual: habilitado por fluidez o trabajos. Obligatorio luz de cruce día y noche, velocidad de 60 a 80 km/h. Prohibido adelantar y atravesar conos."
+          ],
+          "cifras_criticas": {
+            "velocidad_carril_sentido_contrario": "60 a 80 km/h",
+            "velocidad_carril_adicional_circunstancial": "60 a 80 km/h"
+          },
+          "referencias_legales": ["RGC art. 35", "RGC art. 40"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Circular de forma sistemática por el carril central o izquierdo en autopistas fuera de poblado cuando el carril derecho está libre.",
+        "Olvidar encender la luz de cruce al circular por un carril reversible o en sentido contrario al habitual durante las horas diurnas."
+      ]
+    },
+    {
+      "id": "T04",
+      "nombre": "La velocidad",
+      "descripcion": "Límites de velocidad genéricos y específicos, velocidades adecuadas a las condiciones e infracciones por exceso de velocidad.",
+      "subtemas": [
+        {
+          "id": "T04.1",
+          "nombre": "Límites genéricos de velocidad",
+          "puntos_clave": [
+            "Autopistas y autovías: turismos y motocicletas 120 km/h; autobuses y mixtos 100 km/h; camiones y conjuntos de vehículos 90 km/h.",
+            "Carreteras convencionales: turismos, motocicletas y autobuses 90 km/h; camiones, furgones y conjuntos de vehículos 80 km/h.",
+            "Vías urbanas: 20 km/h si plataforma única de calzada y acera; 30 km/h si un único carril por sentido de circulación; 50 km/h si dos o más carriles por sentido.",
+            "Está totalmente prohibido rebasar los límites de velocidad genéricos para realizar adelantamientos en carreteras convencionales."
+          ],
+          "cifras_criticas": {
+            "limite_turismo_autopista": "120 km/h",
+            "limite_turismo_convencional": "90 km/h",
+            "limite_urbano_un_carril": "30 km/h",
+            "limite_urbano_plataforma_unica": "20 km/h",
+            "limite_ciclomotor": "45 km/h"
+          },
+          "referencias_legales": ["RGC art. 48", "LSV art. 21"]
+        },
+        {
+          "id": "T04.2",
+          "nombre": "Velocidades mínimas y conducción adecuada",
+          "puntos_clave": [
+            "Velocidad anormalmente reducida: la inferior a la mínima establecida sin causa justificada.",
+            "La velocidad mínima en autopistas y autovías para vehículos de motor es de 60 km/h.",
+            "La velocidad mínima en carreteras convencionales es la mitad de la genérica (45 km/h para turismos)."
+          ],
+          "cifras_criticas": {
+            "velocidad_minima_autopista": "60 km/h",
+            "velocidad_minima_convencional_turismo": "45 km/h"
+          },
+          "referencias_legales": ["RGC art. 49"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Creer que en carreteras convencionales todavía se permite superar en 20 km/h la velocidad máxima para adelantar (derogado en 2022).",
+        "Confundir la velocidad de diseño de la vía con la velocidad máxima genérica autorizada."
+      ]
+    },
+    {
+      "id": "T05",
+      "nombre": "Prioridad de paso e intersecciones",
+      "descripcion": "Reglas para resolver el cruce de trayectorias entre vehículos y peatones en diferentes tipos de intersecciones y glorietas.",
+      "subtemas": [
+        {
+          "id": "T05.1",
+          "nombre": "Prioridad de paso en intersecciones",
+          "puntos_clave": [
+            "En intersecciones no señalizadas, rige la regla general de ceder el paso a los vehículos que se aproximen por la derecha.",
+            "Tienen prioridad los vehículos que circulan por una vía pavimentada frente a los que acceden desde una vía sin pavimentar.",
+            "Tienen prioridad los vehículos que circulan por raíles sobre los demás usuarios de la vía.",
+            "En las glorietas, tienen prioridad los vehículos que circulan dentro de la vía circular sobre los que pretenden acceder a ella."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 56", "RGC art. 57"]
+        },
+        {
+          "id": "T05.2",
+          "nombre": "Prioridad con usuarios vulnerables",
+          "puntos_clave": [
+            "Los conductores deben ceder el paso a los peatones en pasos debidamente señalizados y cuando giren para entrar en otra vía y haya peatones cruzándola.",
+            "Los ciclistas tienen prioridad cuando circulan por un carril bici, paso para ciclistas o arcén señalizado.",
+            "Cuando el primer ciclista de un grupo entra en una intersección o rotonda, todo el grupo tiene prioridad como si fuera un único vehículo."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 64", "RGC art. 65"]
+        }
+      ],
+      "errores_frecuentes": [
+        "No aplicar la prioridad del grupo de ciclistas y cortar la marcha del grupo tras el paso del primer ciclista.",
+        "Pensar que el vehículo que va a entrar a una rotonda tiene prioridad sobre los de dentro si viene por la derecha."
+      ]
+    },
+    {
+      "id": "T06",
+      "nombre": "Maniobras I: Incorporación, desplazamiento lateral y adelantamiento",
+      "descripcion": "Reglas aplicables a las maniobras básicas de circulación, señalización y ejecución segura del adelantamiento.",
+      "subtemas": [
+        {
+          "id": "T06.1",
+          "nombre": "Normas generales de las maniobras",
+          "puntos_clave": [
+            "Toda maniobra se rige por la regla RSM: Retrovisor (observar), Señal (advertir con tiempo), Maniobra (ejecutar).",
+            "Los indicadores de dirección se apagan inmediatamente al terminar la maniobra; su activación no otorga prioridad."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 71", "RGC art. 72"]
+        },
+        {
+          "id": "T06.2",
+          "nombre": "El adelantamiento y sus fases",
+          "puntos_clave": [
+            "Como regla general, el adelantamiento se realiza por la izquierda.",
+            "Fuera de poblado, al adelantar a peatones, ciclistas, ciclomotores o vehículos de tracción animal, se debe dejar una distancia lateral mínima de 1,5 metros, pudiendo ocupar el carril contrario incluso con línea continua si hay visibilidad.",
+            "Se prohíbe adelantar en curvas y cambios de rasante sin visibilidad, detrás de un vehículo pesado que impida la visión, y en pasos a nivel."
+          ],
+          "cifras_criticas": {
+            "distancia_lateral_seguridad_interurbana": "1,5 metros mínimo",
+            "puntos_detraccion_adelantar_ciclistas_riesgo": "6 puntos"
+          },
+          "referencias_legales": ["RGC art. 82", "RGC art. 85", "LSV art. 22"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Pensar que está estrictamente prohibido rebasar una línea continua para adelantar a un ciclista en carretera convencional, incluso con total visibilidad.",
+        "Activar el intermitente y creer que los demás vehículos están obligados a ceder el paso de manera inmediata."
+      ]
+    },
+    {
+      "id": "T07",
+      "nombre": "Maniobras II: Cambios de dirección, sentido, marcha atrás y pasos especiales",
+      "descripcion": "Regulación sobre el cambio de dirección, la maniobra de cambio de sentido, la marcha atrás y el tránsito por pasos a nivel.",
+      "subtemas": [
+        {
+          "id": "T07.1",
+          "nombre": "Cambio de dirección y cambio de sentido de la marcha",
+          "puntos_clave": [
+            "Para cambiar de dirección, se debe advertir la maniobra y situarse con antelación en el lugar adecuado (borde derecho si es a la derecha, eje o carril izquierdo si es a la izquierda).",
+            "El cambio de sentido consiste en dar media vuelta para circular por la misma vía en sentido contrario.",
+            "Se prohíbe el cambio de sentido en túneles, pasos inferiores, pasos a nivel, curvas y cambios de rasante sin visibilidad."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 74", "RGC art. 75", "RGC art. 78"]
+        },
+        {
+          "id": "T07.2",
+          "nombre": "La marcha atrás",
+          "puntos_clave": [
+            "Está prohibido circular marcha atrás en autopistas y autovías.",
+            "Como maniobra complementaria de la parada, el estacionamiento o la incorporación, el recorrido marcha atrás no puede ser superior a 15 metros ni invadir un cruce de vías.",
+            "En vías sin salida donde no sea posible marchar hacia adelante ni cambiar de sentido, se permite marchar hacia atrás la distancia mínima indispensable sin límite de metros."
+          ],
+          "cifras_criticas": {
+            "recorrido_maximo_marcha_atras_complementaria": "15 metros"
+          },
+          "referencias_legales": ["RGC art. 80", "RGC art. 81"]
+        },
+        {
+          "id": "T07.3",
+          "nombre": "Pasos a nivel, puentes móviles y túneles",
+          "puntos_clave": [
+            "Ante la luz roja fija o intermitente de un paso a nivel o puente móvil, los vehículos deben detenerse por completo.",
+            "En túneles y pasos inferiores, es obligatorio encender el alumbrado reglamentario y mantener una distancia de seguridad incrementada."
+          ],
+          "cifras_criticas": {
+            "distancia_seguridad_tunel_turismo": "100 metros o 4 segundos",
+            "distancia_seguridad_tunel_vehiculo_pesado": "150 metros o 6 segundos"
+          },
+          "referencias_legales": ["RGC art. 95", "RGC art. 96", "RGC art. 115"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Pensar que la distancia máxima de marcha atrás en una calle sin salida está limitada a 15 metros.",
+        "No apagar el motor en detenciones superiores a dos minutos en el interior de un túnel."
+      ]
+    },
+    {
+      "id": "T08",
+      "nombre": "Inmovilizaciones: Parada, estacionamiento y detención",
+      "descripcion": "Clasificación de las inmovilizaciones, lugares prohibidos y ejecución correcta de las paradas y estacionamientos.",
+      "subtemas": [
+        {
+          "id": "T08.1",
+          "nombre": "Diferenciación y normas de ejecución",
+          "puntos_clave": [
+            "Parada: inmovilización por tiempo inferior a dos minutos, sin que el conductor pueda abandonar el vehículo.",
+            "Estacionamiento: inmovilización que no sea parada ni detención (tiempo de dos minutos o más, o abandono del vehículo).",
+            "Detención: inmovilización involuntaria del vehículo por necesidades de la circulación, emergencia o cumplimiento de señales.",
+            "En vías interurbanas, las paradas o estacionamientos deben realizarse siempre fuera de la calzada y del arcén transitable, al lado derecho."
+          ],
+          "cifras_criticas": {
+            "tiempo_limite_parada": "menor de 2 minutos"
+          },
+          "referencias_legales": ["RGC art. 90", "RGC art. 91", "RGC art. 92"]
+        },
+        {
+          "id": "T08.2",
+          "nombre": "Lugares prohibidos de parada y estacionamiento",
+          "puntos_clave": [
+            "Prohibido parar y estacionar: en curvas y cambios de rasante sin visibilidad, en túneles, pasos a nivel, carriles bici, pasos de peatones, carriles bus.",
+            "Prohibido estacionar (pero sí se puede parar): delante de vados señalizados, en zonas de carga y descarga fuera de horario, sobre la acera."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 94"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Creer que se puede abandonar el vehículo durante una parada si esta dura menos de dos minutos.",
+        "Pensar que en vías de doble sentido en poblado se puede parar en el lado izquierdo de la calzada."
+      ]
+    },
+    {
+      "id": "T09",
+      "nombre": "Alumbrado y señalización óptica y acústica del vehículo",
+      "descripcion": "Estudio del uso obligatorio y opcional del alumbrado de posición, cruce, carretera, antiniebla y señales de advertencia.",
+      "subtemas": [
+        {
+          "id": "T09.1",
+          "nombre": "Alumbrado de posición, cruce y carretera",
+          "puntos_clave": [
+            "Las luces de posición deben encenderse siempre que se usen las de cruce, carretera o antiniebla, y al estacionar en vías interurbanas sin arcén.",
+            "Luz de cruce (corto alcance): obligatoria de noche, en túneles, carriles especiales y con visibilidad reducida.",
+            "Luz de carretera (largo alcance): obligatoria en vías interurbanas insuficientemente iluminadas circulando a más de 40 km/h, salvo que pueda deslumbrarse a otros usuarios."
+          ],
+          "cifras_criticas": {
+            "velocidad_minima_largo_alcance": "40 km/h"
+          },
+          "referencias_legales": ["RGC art. 98", "RGC art. 99", "RGC art. 100", "RGC art. 101"]
+        },
+        {
+          "id": "T09.2",
+          "nombre": "Alumbrado antiniebla",
+          "puntos_clave": [
+            "Antiniebla delantera: opcional con niebla, lluvia intensa, nevada o nubes de humo o polvo.",
+            "Antiniebla trasera: obligatoria únicamente cuando las condiciones meteorológicas sean especialmente desfavorables (lluvia muy intensa, fuerte nevada, niebla espesa).",
+            "El uso inapropiado de la luz antiniebla trasera (deslumbrando a los de atrás) es sancionable."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 102"]
+        },
+        {
+          "id": "T09.3",
+          "nombre": "Advertencias de los conductores",
+          "puntos_clave": [
+            "Advertencias acústicas (claxon): prohibidas en poblado, salvo para evitar un accidente. Permitidas fuera de poblado para advertir el adelantamiento.",
+            "Las advertencias ópticas (ráfagas) pueden usarse tanto en poblado como fuera de él para evitar accidentes o anunciar servicios urgentes."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 109", "RGC art. 110"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Utilizar las luces antiniebla traseras con lluvia débil o moderada, provocando deslumbramientos a los conductores que circulan detrás.",
+        "Encender la luz de carretera en vías urbanas (está terminantemente prohibido)."
+      ]
+    },
+    {
+      "id": "T10",
+      "nombre": "Señalización de la vía I: Agentes, circunstanciales y semáforos",
+      "descripcion": "Orden de prioridad de las señales e indicaciones de los agentes de tráfico, señales de balizamiento y semáforos.",
+      "subtemas": [
+        {
+          "id": "T10.1",
+          "nombre": "Prioridad entre señales y contradicciones",
+          "puntos_clave": [
+            "Orden de prioridad: 1. Agentes, 2. Circunstanciales/Balizamiento, 3. Semáforos, 4. Verticales, 5. Marcas viales.",
+            "En caso de contradicción entre señales del mismo tipo, prevalece la más restrictiva de ellas."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 131", "RGC art. 132"]
+        },
+        {
+          "id": "T10.2",
+          "nombre": "Señales de los agentes de circulación",
+          "puntos_clave": [
+            "Brazo levantado verticalmente: detención obligatoria para todos los usuarios que se acerquen al agente (salvo si no pueden detenerse con seguridad).",
+            "Brazo o brazos extendidos horizontalmente: detención para los usuarios que se acerquen desde la dirección que corten los brazos.",
+            "Balanceo de una luz roja o amarilla: detención del usuario al que se dirige la señal.",
+            "Toques de silbato: toques cortos y frecuentes indican detención; toques largos indican reanudación de la marcha."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 143"]
+        },
+        {
+          "id": "T10.3",
+          "nombre": "Semáforos y sus indicaciones",
+          "puntos_clave": [
+            "Luz roja no intermitente: prohibición de paso.",
+            "Luz amarilla no intermitente: detención obligatoria, salvo si el vehículo está tan cerca del semáforo que no puede frenar con seguridad.",
+            "Luz amarilla intermitente: extremar la precaución y respetar las señales verticales o marcas viales de prioridad presentes en el cruce."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 146", "RGC art. 147"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Ignorar una señal vertical de STOP ante un semáforo en amarillo intermitente (se debe realizar el STOP, ya que el semáforo amarillo intermitente no otorga prioridad).",
+        "Detenerse ante el brazo levantado de un agente cuando ya se ha superado la línea de detención y no es posible hacerlo con seguridad."
+      ]
+    },
+    {
+      "id": "T11",
+      "nombre": "Señalización de la vía II: Señales verticales y marcas viales",
+      "descripcion": "Estudio de las señales verticales de advertencia de peligro, reglamentación, indicación y marcas longitudinales y transversales.",
+      "subtemas": [
+        {
+          "id": "T11.1",
+          "nombre": "Señales verticales de circulación",
+          "puntos_clave": [
+            "Señales de advertencia de peligro: triangulares con borde rojo, advierten de un riesgo próximo.",
+            "Señales de reglamentación: circulares, se dividen en de prohibición (borde rojo) y de obligación (fondo azul).",
+            "Señales de indicación: rectangulares o cuadradas, facilitan información útil para la conducción.",
+            "Una señal de prohibición u obligación situada en un panel con una señal de peligro se aplica a toda la zona peligrosa."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 148", "RGC art. 149", "RGC art. 150"]
+        },
+        {
+          "id": "T11.2",
+          "nombre": "Marcas viales e inscripciones sobre el pavimento",
+          "puntos_clave": [
+            "Línea continua: ningún conductor debe atravesarla ni circular sobre ella.",
+            "Línea discontinua: delimita carriles, se puede atravesar si es necesario y seguro.",
+            "Línea discontinua doble: delimita un carril reversible.",
+            "Línea de detención: marca transversal ante la cual hay que detenerse en cumplimiento de una señal de STOP, semáforo en rojo o agente."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 166", "RGC art. 167", "RGC art. 168"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Confundir las señales de obligación (fondo azul y redondas) con las de indicación de carril (rectangulares con fondo azul).",
+        "Rebasar la línea de detención antes de verificar la visibilidad en un STOP (si no hay visibilidad desde la línea, se debe realizar un segundo STOP donde la haya)."
+      ]
+    },
+    {
+      "id": "T12",
+      "nombre": "Transporte de personas, equipaje y carga",
+      "descripcion": "Normas sobre el número de personas a bordo, sistemas de retención infantil (SRI), límites de carga y salientes en turismos.",
+      "subtemas": [
+        {
+          "id": "T12.1",
+          "nombre": "Transporte de personas y sistemas de retención",
+          "puntos_clave": [
+            "Está prohibido transportar un número de personas superior al de plazas autorizadas en la tarjeta ITV del vehículo.",
+            "Los menores de edad de estatura igual o inferior a 135 cm deben utilizar sistemas de retención infantil (SRI) homologados adecuados a su talla y peso.",
+            "Los menores con SRI deben situarse obligatoriamente en los asientos traseros, salvo que el vehículo no disponga de ellos o estén ocupados por otros menores."
+          ],
+          "cifras_criticas": {
+            "estatura_limite_sri": "135 cm",
+            "edad_limite_cinturon_general": "toda persona que ocupe asiento"
+          },
+          "referencias_legales": ["RGC art. 9", "RGC art. 117"]
+        },
+        {
+          "id": "T12.2",
+          "nombre": "Transporte y distribución de la carga",
+          "puntos_clave": [
+            "La carga debe estar dispuesta de forma que no oculte los dispositivos de alumbrado, matrícula o las señales manuales del conductor.",
+            "En turismos (vehículos no destinados exclusivamente al transporte de mercancías), la carga solo puede sobresalir por la parte posterior.",
+            "La carga posterior debe señalizarse con el panel V-20 (franjas rojas y blancas). Se usarán dos paneles si la carga ocupa todo el ancho del vehículo."
+          ],
+          "cifras_criticas": {
+            "saliente_carga_posterior_indivisible": "15% de la longitud del turismo",
+            "saliente_carga_posterior_divisible": "10% de la longitud del turismo",
+            "altura_maxima_vehiculo_con_carga": "4,00 metros",
+            "anchura_maxima_vehiculo_con_carga": "2,55 metros"
+          },
+          "referencias_legales": ["RGC art. 13", "RGC art. 14", "RGC art. 15"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Creer que en un coche particular la carga puede sobresalir por la parte delantera si se señaliza debidamente (solo se permite en vehículos de mercancías).",
+        "Permitir que un menor de 135 cm viaje en el asiento delantero con el cinturón normal de adulto sin alzador ni SRI."
+      ]
+    },
+    {
+      "id": "T13",
+      "nombre": "Estado psicofísico del conductor: Alcohol, drogas y distracciones",
+      "descripcion": "Efectos del alcohol y sustancias en la conducción, tasas permitidas, pruebas de control y el impacto del uso del teléfono móvil.",
+      "subtemas": [
+        {
+          "id": "T13.1",
+          "nombre": "Tasas de alcoholemia y pruebas de detección",
+          "puntos_clave": [
+            "Tasa general máxima de alcohol: 0,25 miligramos por litro de aire espirado (0,5 gramos por litro de sangre).",
+            "Tasa máxima para conductores noveles (primeros dos años) y profesionales: 0,15 miligramos por litro de aire espirado (0,3 gramos por litro de sangre).",
+            "Los conductores menores de edad tienen prohibido conducir con cualquier tasa de alcohol superior a 0,0 mg/l.",
+            "La negativa a someterse a las pruebas de alcoholemia o drogas constituye un delito penal."
+          ],
+          "cifras_criticas": {
+            "tasa_general_aire": "0,25 mg/l",
+            "tasa_general_sangre": "0,50 g/l",
+            "tasa_novel_aire": "0,15 mg/l",
+            "tasa_novel_sangre": "0,30 g/l",
+            "tasa_menores_edad": "0,00 mg/l",
+            "duracion_tasa_novel": "2 años"
+          },
+          "referencias_legales": ["LSV art. 14", "RGC art. 20", "RGC art. 21", "Código Penal art. 379"]
+        },
+        {
+          "id": "T13.2",
+          "nombre": "Drogas, fatiga y uso de dispositivos móviles",
+          "puntos_clave": [
+            "Queda prohibido conducir por las vías objeto de la ley con presencia de drogas en el organismo.",
+            "La fatiga incrementa el tiempo de reacción del conductor y favorece la aparición de somnolencia.",
+            "Sujetar el teléfono móvil con la mano durante la conducción está tipificado como infracción grave con detracción de puntos."
+          ],
+          "cifras_criticas": {
+            "puntos_detraccion_movil_mano": "6 puntos"
+          },
+          "referencias_legales": ["LSV art. 76", "LSV art. 77"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Confundir la duración de la tasa novel de alcohol (2 años) con el periodo de uso de la placa L (1 año).",
+        "Pensar que usar el móvil en un semáforo en rojo o en un atasco con el vehículo detenido temporalmente no es sancionable."
+      ]
+    },
+    {
+      "id": "T14",
+      "nombre": "Seguridad activa y pasiva del vehículo y sistemas ADAS",
+      "descripcion": "Estudio de los componentes mecánicos e informáticos destinados a evitar siniestros y mitigar sus consecuencias.",
+      "subtemas": [
+        {
+          "id": "T14.1",
+          "nombre": "Elementos de seguridad activa y sistemas ADAS",
+          "puntos_clave": [
+            "La seguridad activa previene accidentes. Incluye frenos (ABS), dirección, suspensión, alumbrado y neumáticos.",
+            "La profundidad mínima legal del dibujo de las ranuras principales del neumático para turismos es de 1,6 mm.",
+            "Los sistemas ADAS (asistencia a la conducción) ayudan al conductor: frenado autónomo de emergencia (AEB), control de carril (LKA), etc."
+          ],
+          "cifras_criticas": {
+            "dibujo_minimo_neumatico_turismo": "1,6 mm"
+          },
+          "referencias_legales": ["RGV art. 12"]
+        },
+        {
+          "id": "T14.2",
+          "nombre": "Elementos de seguridad pasiva",
+          "puntos_clave": [
+            "La seguridad pasiva minimiza lesiones tras un accidente. Incluye cinturón de seguridad, airbag, reposacabezas, carrocería deformable.",
+            "El reposacabezas debe ajustarse de modo que su borde superior quede al nivel de la parte superior de la cabeza y la distancia al occipucio sea mínima."
+          ],
+          "cifras_criticas": {
+            "distancia_maxima_reposacabezas": "4 cm",
+            "distancia_seguridad_airbag": "25 cm"
+          },
+          "referencias_legales": ["RGC art. 117", "RGV art. 11"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Clasificar los frenos o el alumbrado como elementos de seguridad pasiva.",
+        "Colocar el reposacabezas en la zona del cuello, lo que puede provocar un esguince cervical grave en caso de impacto trasero."
+      ]
+    },
+    {
+      "id": "T15",
+      "nombre": "Mecánica básica y mantenimiento periódico",
+      "descripcion": "Mantenimiento elemental de los líquidos del motor, filtros, neumáticos, batería e Inspección Técnica de Vehículos (ITV).",
+      "subtemas": [
+        {
+          "id": "T15.1",
+          "nombre": "Mantenimiento técnico preventivo",
+          "puntos_clave": [
+            "El nivel de aceite motor debe comprobarse en frío y con el vehículo en plano utilizando la varilla.",
+            "La presión de los neumáticos debe revisarse periódicamente en frío, respetando los datos del fabricante (incluida la rueda de repuesto).",
+            "La batería suministra energía eléctrica; si es con mantenimiento, requiere rellenar los vasos con agua destilada."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGV art. 10"]
+        },
+        {
+          "id": "T15.2",
+          "nombre": "La Inspección Técnica de Vehículos (ITV)",
+          "puntos_clave": [
+            "Los turismos particulares deben pasar su primera inspección a los 4 años de su primera matriculación.",
+            "Resultados de la ITV: Favorable (se coloca la pegatina V-19 en la esquina superior derecha del parabrisas); Desfavorable (defectos graves, solo se puede circular para ir al taller y a la estación ITV); Negativa (defectos muy graves, prohibido circular, traslado obligatorio en grúa)."
+          ],
+          "cifras_criticas": {
+            "plazo_primera_itv_turismo": "4 años",
+            "frecuencia_itv_turismo_4_a_10_anos": "cada 2 años (bienal)",
+            "frecuencia_itv_turismo_mas_10_anos": "cada año (anual)",
+            "plazo_reparacion_itv_desfavorable": "2 meses"
+          },
+          "referencias_legales": ["RD 920/2017"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Medir la presión de los neumáticos en caliente, lo que proporciona una lectura falsamente elevada por la dilatación del aire.",
+        "Pensar que con una ITV desfavorable se dispone de 2 meses para circular libremente antes de reparar el vehículo."
+      ]
+    },
+    {
+      "id": "T16",
+      "nombre": "Accidentes de tráfico y primeros auxilios",
+      "descripcion": "Medidas de seguridad ante siniestros viales, protocolo PAS, reanimación y actuación correcta con los heridos.",
+      "subtemas": [
+        {
+          "id": "T16.1",
+          "nombre": "Protocolo de actuación PAS",
+          "puntos_clave": [
+            "El orden de actuación es PAS: Proteger (señalizar la zona con luces de emergencia y luz V-16 o triángulos; ponerse chaleco reflectante antes de salir), Avisar (llamar al 112 facilitando localización y número de heridos), Socorrer.",
+            "No se debe mover a los heridos graves del vehículo salvo riesgo inminente de incendio o explosión."
+          ],
+          "cifras_criticas": {
+            "telefono_emergencias_unico": "112"
+          },
+          "referencias_legales": ["RGC art. 129", "LSV art. 51", "Código Penal art. 195"]
+        },
+        {
+          "id": "T16.2",
+          "nombre": "Socorro y reanimación de las víctimas",
+          "puntos_clave": [
+            "Evaluación primaria: comprobar consciencia y respiración.",
+            "Si la víctima no respira, realizar maniobra de Reanimación Cardiopulmonar (RCP) con un ritmo de 30 compresiones torácicas y 2 insuflaciones de aire.",
+            "A los motoristas accidentados no se les debe quitar el casco, salvo por personal entrenado en situaciones muy específicas."
+          ],
+          "cifras_criticas": {
+            "ritmo_compresiones_ventilaciones_rcp": "30 a 2",
+            "frecuencia_compresiones_rcp": "100 a 120 por minuto"
+          },
+          "referencias_legales": ["RGC art. 129"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Quitar el casco a un motorista accidentado o darle de beber agua a un herido grave.",
+        "Hacer un torniquete de forma generalizada ante cualquier hemorragia (solo está indicado en amputaciones o cuando la presión directa no funcione)."
+      ]
+    },
+    {
+      "id": "T17",
+      "nombre": "Conducción eficiente y condiciones meteorológicas adversas",
+      "descripcion": "Técnicas de ahorro de combustible, reducción de emisiones y conducción segura ante climatología adversa.",
+      "subtemas": [
+        {
+          "id": "T17.1",
+          "nombre": "Conducción eficiente y medioambiental",
+          "puntos_clave": [
+            "Arrancar el motor sin acelerar; en motores de gasolina iniciar la marcha de inmediato, en motores diésel esperar unos segundos.",
+            "Circular con marchas lo más largas posibles y a revoluciones bajas.",
+            "Realizar el cambio de marchas en turismos en los rangos de revoluciones recomendados por tipo de motor."
+          ],
+          "cifras_criticas": {
+            "cambio_marchas_motor_gasolina": "entre 2000 y 2500 rpm",
+            "cambio_marchas_motor_diesel": "entre 1500 y 2000 rpm"
+          },
+          "referencias_legales": ["RGC art. 45"]
+        },
+        {
+          "id": "T17.2",
+          "nombre": "Conducción con climatología adversa",
+          "puntos_clave": [
+            "Con lluvia: peligro de aquaplaning; reducir velocidad, aumentar distancia de seguridad y no frenar bruscamente.",
+            "Con nieve y hielo: arrancar en marchas largas (segunda o tercera) si patina; usar cadenas en las ruedas motrices si es obligatorio.",
+            "Con viento: peligro de desvío de trayectoria por ráfagas laterales, especialmente al adelantar vehículos voluminosos."
+          ],
+          "cifras_criticas": {},
+          "referencias_legales": ["RGC art. 46", "RGC art. 106"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Intentar arrancar en primera marcha cuando las ruedas patinan sobre una placa de hielo o nieve densa.",
+        "Circular en punto muerto ('punto muerto dinámico') creyendo que ahorra combustible, lo cual es falso y peligroso."
+      ]
+    },
+    {
+      "id": "T18",
+      "nombre": "Infracciones, sanciones y sistema de puntos",
+      "descripcion": "Cuadro de sanciones administrativas, detracción de puntos, delitos viales y recuperación del permiso.",
+      "subtemas": [
+        {
+          "id": "T18.1",
+          "nombre": "Infracciones administrativas y detracción de puntos",
+          "puntos_clave": [
+            "Las infracciones se clasifican en leves (hasta 100 euros), graves (200 euros y posible pérdida de puntos) y muy graves (500 euros o más e importante detracción de puntos).",
+            "El saldo inicial para un conductor novel es de 8 puntos. Si transcurren dos años sin cometer infracciones, pasa a tener 12 puntos, pudiendo llegar a un máximo de 15 puntos.",
+            "Infracciones graves como conducir sujetando el móvil con la mano restan 6 puntos."
+          ],
+          "cifras_criticas": {
+            "puntos_iniciales_novel": "8 puntos",
+            "puntos_maximos_permiso": "15 puntos",
+            "puntos_detraccion_no_cinturon_sri": "4 puntos",
+            "puntos_detraccion_movil_mano_conducir": "6 puntos",
+            "cuantia_infraccion_grave": "200 euros",
+            "cuantia_infraccion_muy_grave": "500 euros"
+          },
+          "referencias_legales": ["LSV art. 60", "LSV art. 75", "LSV art. 76", "LSV art. 77"]
+        },
+        {
+          "id": "T18.2",
+          "nombre": "Delitos contra la seguridad vial",
+          "puntos_clave": [
+            "La conducción superando en cierta cuantía los límites genéricos de velocidad constituye un delito penal.",
+            "Conducir con una tasa de alcohol en aire espirado superior a 0,60 mg/l constituye delito directo."
+          ],
+          "cifras_criticas": {
+            "velocidad_delito_urbano": "superar en más de 60 km/h la permitida",
+            "velocidad_delito_interurbano": "superar en más de 80 km/h la permitida",
+            "tasa_alcohol_aire_delito": "superior a 0,60 mg/l"
+          },
+          "referencias_legales": ["Código Penal art. 379", "Código Penal art. 383"]
+        }
+      ],
+      "errores_frecuentes": [
+        "Confundir las tasas de alcoholemia administrativas con el límite a partir del cual el hecho pasa a ser delito penal (0,60 mg/l).",
+        "Pensar que los puntos detraídos se recuperan automáticamente al pagar el importe de la multa con descuento."
+      ]
+    }
+  ],
+  "cambios_recientes_2021_2026": [
+    "Reducción del límite de velocidad en zona urbana a 30 km/h en calles de un único carril por sentido y a 20 km/h en vías de plataforma única (2021).",
+    "Supresión del margen de 20 km/h para adelantar a otros vehículos en carreteras convencionales para turismos y motocicletas (2022).",
+    "Aumento de la pérdida de puntos por sujetar dispositivos de telefonía móvil con la mano de 3 a 6 puntos (2022).",
+    "Aumento de la pérdida de puntos por no utilizar o utilizar incorrectamente el cinturón de seguridad, sistemas de retención infantil, casco y elementos de protección de 3 a 4 puntos (2022).",
+    "Tasa de alcoholemia cero (0,0 g/l y 0,0 mg/l) para todos los conductores menores de edad que circulen con ciclomotores, VMP o permisos de categoría menor (2022).",
+    "Entrada en vigor de la prohibición de circular para vehículos de movilidad personal (VMP) que no dispongan de certificado de circulación oficial de la DGT (enero 2024).",
+    "Obligatoriedad total del dispositivo luminoso V-16 geolocalizado en autopistas y autovías en sustitución de los triángulos tradicionales de preseñalización de peligro (1 de enero de 2026)."
+  ]
+}

@@ -1,0 +1,20 @@
+Ripgrep is not available. Falling back to GrepTool.
+[
+  {
+    "id": "T06-007",
+    "issue": "ARTICULO_FALSO",
+    "reason": "El artículo 22 de la LSV regula el sentido de la circulación, no las sanciones ni la detracción de puntos. La pérdida de 6 puntos por adelantar ciclistas sin distancia de seguridad se introdujo por la Ley 18/2021 y se recoge en el Anexo II de la LSV.",
+    "fix": {
+      "explicacion": "La infracción de adelantar a ciclistas sin respetar la distancia mínima de 1,5 metros conlleva la pérdida de 6 puntos (LSV Anexo II)."
+    }
+  },
+  {
+    "id": "T06-027",
+    "issue": "CIFRAS INCORRECTAS",
+    "reason": "La distancia lateral mínima de 1,5 metros al adelantar fuera de poblado es obligatoria para TODOS los vehículos de dos ruedas (ciclos, ciclomotores y motocicletas), no solo para bicicletas.",
+    "fix": {
+      "correcta": 0,
+      "explicacion": "El RGC (art. 85.4) establece que fuera de poblado la separación lateral no será inferior a 1,50 metros al adelantar a peatones, animales o a vehículos de dos ruedas (lo que incluye motocicletas) o de tracción animal."
+    }
+  }
+]

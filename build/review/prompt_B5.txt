@@ -1,0 +1,1483 @@
+Eres un experto jurídico en normativa española de tráfico (RGC, LSV, RGCond, Código Penal). Auditas fichas de Anki para el examen del Permiso B (DGT).
+
+OBJETIVO: identificar SOLO las fichas con PROBLEMAS REALES.
+
+Problemas a marcar:
+1. CIFRAS INCORRECTAS o desactualizadas (km/h, mg/l alcohol, metros, días, puntos, euros, %).
+2. RESPUESTA CORRECTA mal indicada (la opción correcta no es realmente la única correcta).
+3. ARTICULO_FALSO: artículo legal inventado o claramente erróneo.
+4. AMBIGUEDAD: más de una opción es defendiblemente correcta.
+5. CLOZE_ROTO: sintaxis errónea, oculta lo que no debe.
+6. CONTRADICCION: explicación no concuerda con la respuesta marcada.
+7. FUERA_DE_TEMARIO: pregunta no del Permiso B (ej. solo aplicable a moto avanzada).
+
+NO marques pequeños matices de estilo ni redundancias.
+
+FORMATO DE SALIDA: SOLO un array JSON, sin markdown, sin texto fuera. Si no hay problemas, devuelve [].
+
+Esquema de cada elemento:
+{"id":"TXX-NNN","issue":"<tipo>","reason":"<frase>","fix":{"pregunta":"...","opciones":["..."],"correcta":0,"explicacion":"..."}}
+
+El bloque "fix" es OPCIONAL. Incluye SOLO los campos a cambiar. Omite "fix" si no sabes cómo arreglarlo.
+
+== FICHAS A AUDITAR ==
+[
+ {
+  "id": "T13-001",
+  "tipo": "cloze",
+  "pregunta": "La tasa general máxima de alcohol permitida para conductores es de {{c1::0,25}} miligramos por litro de aire espirado.",
+  "explicacion": "Esta es la tasa general establecida para la mayoría de conductores según el RGC."
+ },
+ {
+  "id": "T13-002",
+  "tipo": "cloze",
+  "pregunta": "La tasa general máxima de alcohol expresada en gramos por litro de sangre es de {{c1::0,5}}.",
+  "explicacion": "La tasa de 0,5 g/l en sangre equivale a 0,25 mg/l en aire."
+ },
+ {
+  "id": "T13-003",
+  "tipo": "cloze",
+  "pregunta": "Los conductores noveles, durante los primeros {{c1::2}} años de obtención del permiso, tienen una tasa máxima de alcohol inferior.",
+  "explicacion": "Este periodo de 2 años es específico para la limitación de la tasa de alcohol, a diferencia del año de la placa L."
+ },
+ {
+  "id": "T13-004",
+  "tipo": "cloze",
+  "pregunta": "La tasa máxima de alcohol permitida para conductores noveles en aire espirado es de {{c1::0,15}} mg/l.",
+  "explicacion": "Los conductores noveles y profesionales tienen una tasa restringida."
+ },
+ {
+  "id": "T13-005",
+  "tipo": "cloze",
+  "pregunta": "La tasa máxima de alcohol para conductores noveles en sangre es de {{c1::0,3}} g/l.",
+  "explicacion": "Esta cifra equivale a 0,15 mg/l en aire."
+ },
+ {
+  "id": "T13-006",
+  "tipo": "cloze",
+  "pregunta": "Los conductores menores de edad tienen prohibido conducir con cualquier tasa de alcohol superior a {{c1::0,0}} mg/l.",
+  "explicacion": "La tolerancia para menores es cero."
+ },
+ {
+  "id": "T13-007",
+  "tipo": "cloze",
+  "pregunta": "La fatiga incrementa el {{c1::tiempo de reacción}} del conductor, reduciendo su capacidad de respuesta.",
+  "explicacion": "La fatiga es uno de los factores de riesgo más importantes que afectan a la percepción y respuesta."
+ },
+ {
+  "id": "T13-008",
+  "tipo": "cloze",
+  "pregunta": "Sujetar el teléfono móvil con la mano durante la conducción supone una detracción de {{c1::6}} puntos.",
+  "explicacion": "Es una infracción grave que conlleva una detracción importante de puntos."
+ },
+ {
+  "id": "T13-009",
+  "tipo": "cloze",
+  "pregunta": "Queda prohibido conducir por las vías objeto de la ley con presencia de {{c1::drogas}} en el organismo.",
+  "explicacion": "La normativa establece tolerancia cero frente al consumo de drogas en la conducción."
+ },
+ {
+  "id": "T13-010",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si un conductor se niega a someterse a las pruebas de detección de alcohol o drogas?",
+  "opciones": [
+   "Es una falta administrativa leve.",
+   "Constituye un delito penal.",
+   "Solo conlleva una multa económica."
+  ],
+  "correcta": 1,
+  "explicacion": "La negativa a realizar las pruebas obligatorias está tipificada como delito en el Código Penal art. 379."
+ },
+ {
+  "id": "T13-011",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la tasa máxima de alcohol en aire permitida para un conductor profesional?",
+  "opciones": [
+   "0,25 mg/l.",
+   "0,15 mg/l.",
+   "0,00 mg/l."
+  ],
+  "correcta": 1,
+  "explicacion": "Los conductores profesionales tienen la misma tasa restringida que los conductores noveles (0,15 mg/l en aire)."
+ },
+ {
+  "id": "T13-012",
+  "tipo": "mcq",
+  "pregunta": "Si usted ha obtenido el permiso de conducir hace 1 año, ¿qué tasa máxima de alcohol en sangre le corresponde?",
+  "opciones": [
+   "0,5 g/l.",
+   "0,3 g/l.",
+   "0,15 g/l."
+  ],
+  "correcta": 1,
+  "explicacion": "Como conductor novel (menos de 2 años), su tasa máxima es de 0,3 g/l en sangre."
+ },
+ {
+  "id": "T13-013",
+  "tipo": "mcq",
+  "pregunta": "En relación con el uso del teléfono móvil, ¿qué está prohibido durante la conducción?",
+  "opciones": [
+   "Usarlo con un sistema manos libres.",
+   "Sujetarlo con la mano.",
+   "Consultar el GPS integrado en el salpicadero."
+  ],
+  "correcta": 1,
+  "explicacion": "La ley prohíbe expresamente sujetar el teléfono móvil con la mano mientras se conduce."
+ },
+ {
+  "id": "T13-014",
+  "tipo": "mcq",
+  "pregunta": "¿Cómo afecta la fatiga al conductor?",
+  "opciones": [
+   "Mejora la atención sobre la vía.",
+   "Reduce el tiempo de reacción.",
+   "Favorece la aparición de somnolencia."
+  ],
+  "correcta": 2,
+  "explicacion": "La fatiga es un factor crítico que favorece la somnolencia y aumenta el tiempo de reacción."
+ },
+ {
+  "id": "T13-015",
+  "tipo": "mcq",
+  "pregunta": "La tasa de alcohol de 0,5 gramos por litro de sangre, ¿a cuántos miligramos por litro de aire espirado equivale?",
+  "opciones": [
+   "0,25 mg/l.",
+   "0,15 mg/l.",
+   "0,50 mg/l."
+  ],
+  "correcta": 0,
+  "explicacion": "La equivalencia legal establecida es 0,5 g/l sangre = 0,25 mg/l aire."
+ },
+ {
+  "id": "T13-016",
+  "tipo": "mcq",
+  "pregunta": "Un conductor novel, ¿durante cuánto tiempo debe respetar la tasa de alcohol restringida de 0,15 mg/l?",
+  "opciones": [
+   "Durante el primer año.",
+   "Durante los dos primeros años.",
+   "Mientras sea conductor novel (sin límite temporal)."
+  ],
+  "correcta": 1,
+  "explicacion": "La restricción para noveles se aplica durante los dos primeros años desde la obtención del permiso."
+ },
+ {
+  "id": "T13-017",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si se detecta la presencia de drogas en el organismo de un conductor?",
+  "opciones": [
+   "Es sancionable únicamente si el conductor muestra síntomas de embriaguez.",
+   "Está prohibido y es sancionable.",
+   "No es infracción si no se demuestra una conducción negligente."
+  ],
+  "correcta": 1,
+  "explicacion": "La ley establece la prohibición de conducir con presencia de drogas en el organismo (LSV art. 76)."
+ },
+ {
+  "id": "T13-018",
+  "tipo": "mcq",
+  "pregunta": "¿A quiénes se les aplica la tasa máxima de alcohol de 0,15 mg/l en aire?",
+  "opciones": [
+   "A todos los conductores, como norma general.",
+   "A conductores noveles y profesionales.",
+   "Solo a los conductores de vehículos de más de 3.500 kg."
+  ],
+  "correcta": 1,
+  "explicacion": "Esta tasa restringida es específica para conductores noveles y profesionales."
+ },
+ {
+  "id": "T13-019",
+  "tipo": "mcq",
+  "pregunta": "¿Qué tasa de alcohol máxima pueden tener los conductores menores de edad?",
+  "opciones": [
+   "0,00 mg/l.",
+   "0,15 mg/l.",
+   "0,25 mg/l."
+  ],
+  "correcta": 0,
+  "explicacion": "Los conductores menores de edad tienen una tasa cero permitida."
+ },
+ {
+  "id": "T13-020",
+  "tipo": "mcq",
+  "pregunta": "¿Qué tipo de infracción constituye el hecho de sujetar el teléfono móvil con la mano durante la conducción?",
+  "opciones": [
+   "Leve.",
+   "Grave.",
+   "Muy grave."
+  ],
+  "correcta": 1,
+  "explicacion": "Sujetar el móvil es una infracción calificada como grave en la Ley sobre Tráfico."
+ },
+ {
+  "id": "T13-021",
+  "tipo": "mcq",
+  "pregunta": "Un conductor profesional circula con una tasa de alcohol de 0,20 mg/l en aire espirado. ¿Es correcto?",
+  "opciones": [
+   "Sí, porque es menor a la tasa general de 0,25 mg/l.",
+   "No, la tasa máxima para él es 0,15 mg/l.",
+   "Sí, porque es profesional."
+  ],
+  "correcta": 1,
+  "explicacion": "Los profesionales están sujetos a la tasa reducida de 0,15 mg/l."
+ },
+ {
+  "id": "T13-022",
+  "tipo": "mcq",
+  "pregunta": "Un conductor con 3 años de antigüedad en el carnet, ¿qué tasa máxima de alcohol en sangre puede tener?",
+  "opciones": [
+   "0,3 g/l.",
+   "0,5 g/l.",
+   "0,0 g/l."
+  ],
+  "correcta": 1,
+  "explicacion": "Al tener más de 2 años de antigüedad, se le aplica la tasa general de 0,5 g/l."
+ },
+ {
+  "id": "T13-023",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor se siente fatigado y nota somnolencia, ¿qué debe hacer?",
+  "opciones": [
+   "Continuar conduciendo a menor velocidad.",
+   "Detenerse en un lugar seguro y descansar.",
+   "Consumir bebidas con cafeína para mantenerse despierto."
+  ],
+  "correcta": 1,
+  "explicacion": "La única forma segura de combatir la fatiga y somnolencia es el descanso."
+ },
+ {
+  "id": "T13-024",
+  "tipo": "mcq",
+  "pregunta": "Al ser requerido por un agente de tráfico para realizar una prueba de alcoholemia, ¿qué debe hacer?",
+  "opciones": [
+   "Someterse obligatoriamente a la prueba.",
+   "Negarse si considera que ha bebido muy poco.",
+   "Solicitar siempre un análisis de sangre antes de soplar."
+  ],
+  "correcta": 0,
+  "explicacion": "La realización de las pruebas de detección es obligatoria."
+ },
+ {
+  "id": "T13-025",
+  "tipo": "mcq",
+  "pregunta": "Usted está conduciendo y necesita hacer una llamada urgente. ¿Qué es correcto?",
+  "opciones": [
+   "Sujetar el móvil con la mano brevemente.",
+   "Utilizar un dispositivo manos libres.",
+   "Usarlo solo en poblado."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso de sistemas manos libres está permitido, mientras que sujetarlo con la mano está prohibido."
+ },
+ {
+  "id": "T13-026",
+  "tipo": "mcq",
+  "pregunta": "Como conductor general, usted da un resultado de 0,30 mg/l en aire espirado. ¿Qué implica esto?",
+  "opciones": [
+   "Está dentro de los límites permitidos.",
+   "Supera la tasa máxima permitida.",
+   "Es una infracción solo si supera 0,50 mg/l."
+  ],
+  "correcta": 1,
+  "explicacion": "La tasa máxima es 0,25 mg/l, por lo que 0,30 mg/l constituye una infracción."
+ },
+ {
+  "id": "T13-027",
+  "tipo": "mcq",
+  "pregunta": "La presencia de drogas en el organismo del conductor, ¿cómo es detectada por los agentes?",
+  "opciones": [
+   "Exclusivamente mediante un test de orina en un centro médico.",
+   "Mediante pruebas salivales in situ.",
+   "Solo se detecta si el conductor confiesa su consumo."
+  ],
+  "correcta": 1,
+  "explicacion": "Los agentes utilizan pruebas salivales para detectar la presencia de drogas en el organismo."
+ },
+ {
+  "id": "T13-028",
+  "tipo": "mcq",
+  "pregunta": "Un menor de edad conduce un ciclomotor tras haber consumido una bebida alcohólica. ¿Es correcto?",
+  "opciones": [
+   "Sí, si no supera 0,25 mg/l.",
+   "Sí, si no supera 0,15 mg/l.",
+   "No, tiene prohibido cualquier tasa superior a 0,0 mg/l."
+  ],
+  "correcta": 2,
+  "explicacion": "La tolerancia para menores es 0,0 mg/l, independientemente del vehículo."
+ },
+ {
+  "id": "T13-029",
+  "tipo": "mcq",
+  "pregunta": "¿Qué sucede con el tiempo de reacción cuando el conductor está fatigado?",
+  "opciones": [
+   "Aumenta.",
+   "Disminuye.",
+   "No se ve afectado."
+  ],
+  "correcta": 0,
+  "explicacion": "La fatiga alarga el tiempo de reacción, lo que es peligroso."
+ },
+ {
+  "id": "T13-030",
+  "tipo": "mcq",
+  "pregunta": "Un conductor novel de 1 año de antigüedad, ¿tiene la misma tasa de alcohol que un profesional?",
+  "opciones": [
+   "No, la suya es mayor.",
+   "Sí, ambos tienen una tasa máxima de 0,15 mg/l en aire.",
+   "No, la suya es de 0,25 mg/l."
+  ],
+  "correcta": 1,
+  "explicacion": "Ambos colectivos están sometidos a la misma tasa reducida."
+ },
+ {
+  "id": "T13-031",
+  "tipo": "mcq",
+  "pregunta": "Usted obtuvo su permiso B hace 1 año y medio. ¿Qué tasa máxima de alcohol en aire espirado puede tener?",
+  "opciones": [
+   "0,25 mg/l.",
+   "0,15 mg/l.",
+   "0,30 mg/l."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque lleva más de un año (periodo de la L), todavía no ha cumplido los 2 años necesarios para que se le aplique la tasa general."
+ },
+ {
+  "id": "T13-032",
+  "tipo": "mcq",
+  "pregunta": "Se encuentra detenido temporalmente en un semáforo en rojo. ¿Está permitido sujetar el móvil para consultar un mensaje?",
+  "opciones": [
+   "Sí, porque el vehículo está detenido.",
+   "No, sigue siendo conducción y está prohibido.",
+   "Sí, siempre que no se inicie la marcha mientras se mira el móvil."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición de usar el móvil se aplica incluso con el vehículo detenido temporalmente en la vía."
+ },
+ {
+  "id": "T13-033",
+  "tipo": "mcq",
+  "pregunta": "¿Es cierto que el periodo para aplicar la tasa reducida de alcohol (0,15 mg/l) es el mismo que el de llevar la placa L?",
+  "opciones": [
+   "Sí, ambos duran 1 año.",
+   "No, la tasa reducida dura 2 años y la placa L 1 año.",
+   "No, la tasa reducida dura 1 año y la placa L 2 años."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una trampa común confundir ambos plazos: la placa L es 1 año, la tasa reducida 2 años."
+ },
+ {
+  "id": "T13-034",
+  "tipo": "mcq",
+  "pregunta": "Un conductor con fatiga, ¿qué tendencia presenta respecto al riesgo en la conducción?",
+  "opciones": [
+   "Tiende a subestimar el riesgo.",
+   "Aumenta su percepción de peligro.",
+   "Conduce con mayor prudencia al ser consciente de su estado."
+  ],
+  "correcta": 0,
+  "explicacion": "La fatiga altera la percepción, haciendo que el conductor sea más temerario y subestime el riesgo."
+ },
+ {
+  "id": "T13-035",
+  "tipo": "mcq",
+  "pregunta": "En un control preventivo, usted se niega a someterse a la prueba de drogas alegando que no ha consumido ninguna sustancia ilícita. ¿Qué ocurre?",
+  "opciones": [
+   "El agente debe dejarle continuar si no presenta síntomas.",
+   "Comete un delito penal por negativa a someterse a la prueba.",
+   "Se le sanciona con una multa económica menor."
+  ],
+  "correcta": 1,
+  "explicacion": "La negativa a realizar las pruebas de detección, sean de alcohol o drogas, es delito (LSV art. 14, CP art. 379)."
+ },
+ {
+  "id": "T13-036",
+  "tipo": "mcq",
+  "pregunta": "¿El hecho de que el vehículo esté inmovilizado en un atasco permite manipular el móvil?",
+  "opciones": [
+   "Sí, mientras el vehículo no se mueva.",
+   "No, está prohibido en cualquier situación de circulación.",
+   "Solo si el motor está apagado."
+  ],
+  "correcta": 1,
+  "explicacion": "La detención en atasco forma parte de la conducción y no exime de la prohibición de manipular el móvil."
+ },
+ {
+  "id": "T13-037",
+  "tipo": "mcq",
+  "pregunta": "Un conductor profesional que da 0,10 mg/l en aire espirado, ¿debe ser sancionado?",
+  "opciones": [
+   "Sí, porque la tasa máxima para él es 0,0 mg/l.",
+   "No, está por debajo de su tasa máxima permitida (0,15 mg/l).",
+   "Sí, porque la tasa general es 0,25 mg/l y está lejos."
+  ],
+  "correcta": 1,
+  "explicacion": "El profesional tiene un límite de 0,15 mg/l, por lo que 0,10 mg/l es legal."
+ },
+ {
+  "id": "T13-038",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si un conductor circula con fatiga extrema?",
+  "opciones": [
+   "Su nivel de alerta aumenta para compensar.",
+   "Su tiempo de reacción disminuye.",
+   "Puede sufrir microsueños que le hacen perder el control del vehículo."
+  ],
+  "correcta": 2,
+  "explicacion": "La fatiga extrema provoca 'microsueños', breves periodos de sueño que pueden causar accidentes graves."
+ },
+ {
+  "id": "T13-039",
+  "tipo": "mcq",
+  "pregunta": "Si un menor de edad da 0,05 mg/l en una prueba de alcoholemia, ¿es sancionable?",
+  "opciones": [
+   "No, porque es una cantidad ínfima.",
+   "Sí, porque su tasa máxima es 0,0 mg/l.",
+   "Sí, pero solo con una amonestación verbal."
+  ],
+  "correcta": 1,
+  "explicacion": "Cualquier tasa superior a 0,0 mg/l es sancionable en menores."
+ },
+ {
+  "id": "T13-040",
+  "tipo": "mcq",
+  "pregunta": "La detracción de puntos por sujetar el móvil se aplica...",
+  "opciones": [
+   "Solo si se está hablando por el teléfono.",
+   "Solo si se está mirando la pantalla.",
+   "Independientemente de si se está hablando o no, por el hecho de sujetarlo."
+  ],
+  "correcta": 2,
+  "explicacion": "La norma prohíbe sujetarlo con la mano, independientemente de la acción que se esté realizando con él."
+ },
+ {
+  "id": "T13-041",
+  "tipo": "mcq",
+  "pregunta": "Un conductor general que da 0,26 mg/l en aire. ¿Es sancionado?",
+  "opciones": [
+   "No, porque hay un margen de error técnico.",
+   "Sí, cualquier valor que supere el límite es infracción.",
+   "Solo si repite la prueba y sigue dando 0,26."
+  ],
+  "correcta": 1,
+  "explicacion": "Superar la tasa máxima permitida es sancionable, sin perjuicio de los protocolos de confirmación de la prueba."
+ },
+ {
+  "id": "T13-042",
+  "tipo": "mcq",
+  "pregunta": "¿El uso de dispositivos manos libres es totalmente seguro y recomendable?",
+  "opciones": [
+   "Sí, no distrae al conductor.",
+   "No, aunque está permitido, sigue generando una distracción cognitiva.",
+   "Sí, es obligatorio su uso para no distraerse."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque legal, el uso de manos libres distrae, por lo que se recomienda limitar su uso."
+ },
+ {
+  "id": "T13-043",
+  "tipo": "mcq",
+  "pregunta": "Ante una prueba de alcoholemia, ¿cuántas veces debe el agente realizar la medición para garantizar fiabilidad?",
+  "opciones": [
+   "Una única medición es suficiente.",
+   "Se realizan dos mediciones con un intervalo de tiempo entre ambas.",
+   "Se realizan tres mediciones consecutivas."
+  ],
+  "correcta": 1,
+  "explicacion": "El protocolo estándar de las pruebas etilométricas incluye dos mediciones separadas por un tiempo determinado."
+ },
+ {
+  "id": "T13-044",
+  "tipo": "mcq",
+  "pregunta": "Un conductor que ha dormido poco, ¿puede compensar la falta de sueño con una conducción más atenta?",
+  "opciones": [
+   "Sí, la voluntad puede superar la fatiga.",
+   "No, el sueño es un proceso fisiológico que no se puede controlar voluntariamente.",
+   "Sí, solo si circula por autovías."
+  ],
+  "correcta": 1,
+  "explicacion": "La fatiga y el sueño son incontrolables; la única solución es descansar."
+ },
+ {
+  "id": "T13-045",
+  "tipo": "mcq",
+  "pregunta": "La negativa a someterse a la prueba de drogas, ¿podría tener consecuencias penales?",
+  "opciones": [
+   "No, solo administrativas.",
+   "Sí, el Código Penal prevé penas para la negativa a las pruebas.",
+   "Solo si el conductor se pone violento."
+  ],
+  "correcta": 1,
+  "explicacion": "La negativa a realizar las pruebas constituye un delito penal según el art. 379 del Código Penal."
+ },
+ {
+  "id": "T14-001",
+  "tipo": "cloze",
+  "pregunta": "La función principal de los elementos de seguridad activa es {{c1::prevenir}} la producción de accidentes.",
+  "explicacion": "La seguridad activa actúa antes del accidente para evitar que este ocurra, mediante sistemas como frenos, dirección y neumáticos."
+ },
+ {
+  "id": "T14-002",
+  "tipo": "cloze",
+  "pregunta": "El sistema ABS forma parte de los elementos de seguridad {{c1::activa}} del vehículo.",
+  "explicacion": "El ABS (sistema antibloqueo de frenos) permite mantener la dirección durante una frenada de emergencia, evitando el bloqueo de las ruedas."
+ },
+ {
+  "id": "T14-003",
+  "tipo": "cloze",
+  "pregunta": "La profundidad mínima legal del dibujo de las ranuras principales del neumático para turismos es de {{c1::1,6 mm}}.",
+  "explicacion": "Esta profundidad es obligatoria para garantizar la adherencia, especialmente en pavimento mojado (RGV art. 12)."
+ },
+ {
+  "id": "T14-004",
+  "tipo": "cloze",
+  "pregunta": "Los sistemas ADAS son sistemas de {{c1::asistencia a la conducción}} destinados a ayudar al conductor.",
+  "explicacion": "Los sistemas ADAS (Advanced Driver Assistance Systems) mejoran la seguridad y el confort mediante la tecnología."
+ },
+ {
+  "id": "T14-005",
+  "tipo": "cloze",
+  "pregunta": "Los elementos de seguridad pasiva tienen como objetivo {{c1::minimizar}} las lesiones tras producirse un accidente.",
+  "explicacion": "La seguridad pasiva no evita el accidente, sino que protege a los ocupantes una vez que el impacto es inevitable."
+ },
+ {
+  "id": "T14-006",
+  "tipo": "cloze",
+  "pregunta": "La distancia máxima recomendada entre el reposacabezas y el occipucio es de {{c1::4 cm}}.",
+  "explicacion": "Una distancia mayor aumenta el riesgo de lesiones cervicales graves (efecto latigazo) en caso de impacto trasero."
+ },
+ {
+  "id": "T14-007",
+  "tipo": "cloze",
+  "pregunta": "La distancia de seguridad recomendada respecto al airbag al conducir es de al menos {{c1::25 cm}}.",
+  "explicacion": "Esta distancia evita lesiones provocadas por la fuerza de expansión del airbag en caso de activación."
+ },
+ {
+  "id": "T14-008",
+  "tipo": "cloze",
+  "pregunta": "El cinturón de seguridad es un elemento fundamental de seguridad {{c1::pasiva}}.",
+  "explicacion": "Su función es retener al ocupante dentro del habitáculo y absorber energía en caso de impacto."
+ },
+ {
+  "id": "T14-009",
+  "tipo": "cloze",
+  "pregunta": "El AEB es un sistema ADAS de {{c1::frenado autónomo de emergencia}}.",
+  "explicacion": "El AEB detecta situaciones de riesgo inminente de colisión y actúa sobre los frenos sin intervención del conductor."
+ },
+ {
+  "id": "T14-010",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál de los siguientes sistemas se considera seguridad activa?",
+  "opciones": [
+   "El cinturón de seguridad.",
+   "El sistema de alumbrado.",
+   "El reposacabezas."
+  ],
+  "correcta": 1,
+  "explicacion": "El alumbrado permite ver y ser visto, ayudando a evitar accidentes. Los otros son seguridad pasiva."
+ },
+ {
+  "id": "T14-011",
+  "tipo": "mcq",
+  "pregunta": "El sistema LKA, ¿qué función cumple?",
+  "opciones": [
+   "Control de carril.",
+   "Frenado autónomo.",
+   "Ajuste de suspensión."
+  ],
+  "correcta": 0,
+  "explicacion": "LKA significa Lane Keeping Assist, un sistema que ayuda a mantener el vehículo dentro del carril."
+ },
+ {
+  "id": "T14-012",
+  "tipo": "mcq",
+  "pregunta": "Si un neumático tiene un dibujo inferior a 1,6 mm, ¿qué indica?",
+  "opciones": [
+   "Es recomendable cambiarlo pronto.",
+   "Es ilegal circular con él.",
+   "Es seguro en seco pero no en mojado."
+  ],
+  "correcta": 1,
+  "explicacion": "La normativa exige una profundidad mínima de 1,6 mm en las ranuras principales (RGV art. 12)."
+ },
+ {
+  "id": "T14-013",
+  "tipo": "mcq",
+  "pregunta": "¿Cómo debe ajustarse el reposacabezas correctamente?",
+  "opciones": [
+   "Que el borde superior quede al nivel de la parte superior de la cabeza.",
+   "Que quede a la altura de la nuca.",
+   "Que quede a la altura de la parte inferior del cuello."
+  ],
+  "correcta": 0,
+  "explicacion": "El ajuste correcto es vital para evitar el efecto latigazo (RGC art. 117)."
+ },
+ {
+  "id": "T14-014",
+  "tipo": "mcq",
+  "pregunta": "¿Qué elemento de seguridad ayuda a absorber energía en caso de impacto mediante la deformación de la estructura?",
+  "opciones": [
+   "El cinturón de seguridad.",
+   "La carrocería deformable.",
+   "El sistema ABS."
+  ],
+  "correcta": 1,
+  "explicacion": "La carrocería deformable absorbe parte de la energía cinética, reduciendo la que llega a los ocupantes."
+ },
+ {
+  "id": "T14-015",
+  "tipo": "mcq",
+  "pregunta": "El cinturón de seguridad es obligatorio para:",
+  "opciones": [
+   "Solo el conductor.",
+   "Todos los ocupantes del turismo.",
+   "Solo en vías interurbanas."
+  ],
+  "correcta": 1,
+  "explicacion": "Es obligatorio para todos los ocupantes en cualquier tipo de vía (RGC art. 117)."
+ },
+ {
+  "id": "T14-016",
+  "tipo": "mcq",
+  "pregunta": "¿La suspensión forma parte de la seguridad activa?",
+  "opciones": [
+   "No, es seguridad pasiva.",
+   "Sí, ayuda a mantener el contacto con el suelo.",
+   "Solo en vehículos pesados."
+  ],
+  "correcta": 1,
+  "explicacion": "La suspensión mantiene la estabilidad y el contacto neumático-asfalto, esencial para la seguridad activa."
+ },
+ {
+  "id": "T14-017",
+  "tipo": "mcq",
+  "pregunta": "Los sistemas ADAS, ¿sustituyen al conductor?",
+  "opciones": [
+   "Sí, totalmente.",
+   "No, son ayudas a la conducción.",
+   "Solo cuando el conductor está fatigado."
+  ],
+  "correcta": 1,
+  "explicacion": "Los sistemas ADAS asisten, pero la responsabilidad sigue siendo siempre del conductor."
+ },
+ {
+  "id": "T14-018",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la función del airbag?",
+  "opciones": [
+   "Evitar el accidente.",
+   "Minimizar lesiones tras el impacto.",
+   "Controlar la dirección del vehículo."
+  ],
+  "correcta": 1,
+  "explicacion": "Es un elemento de seguridad pasiva diseñado para amortiguar el golpe contra elementos del habitáculo."
+ },
+ {
+  "id": "T14-019",
+  "tipo": "mcq",
+  "pregunta": "¿Es útil el reposacabezas en impactos a baja velocidad?",
+  "opciones": [
+   "No, solo en altas velocidades.",
+   "Sí, ayuda a prevenir el esguince cervical.",
+   "No, puede ser peligroso."
+  ],
+  "correcta": 1,
+  "explicacion": "Incluso a baja velocidad, un alcance trasero puede provocar lesiones cervicales sin un reposacabezas bien ajustado."
+ },
+ {
+  "id": "T14-020",
+  "tipo": "mcq",
+  "pregunta": "Los neumáticos, ¿influyen en la seguridad activa?",
+  "opciones": [
+   "No tienen ninguna relación.",
+   "Sí, son el único contacto con la vía.",
+   "Solo si el pavimento está seco."
+  ],
+  "correcta": 1,
+  "explicacion": "La calidad y el estado del neumático determinan la capacidad de frenado, dirección y estabilidad."
+ },
+ {
+  "id": "T14-021",
+  "tipo": "mcq",
+  "pregunta": "Circula por una autovía y nota que la dirección vibra, ¿qué debe hacer?",
+  "opciones": [
+   "Continuar, es normal con la velocidad.",
+   "Revisar los neumáticos y suspensión por ser elementos de seguridad activa.",
+   "Desconectar el sistema ADAS."
+  ],
+  "correcta": 1,
+  "explicacion": "La vibración en la dirección suele indicar un problema de equilibrado o neumáticos, afectando la seguridad activa."
+ },
+ {
+  "id": "T14-022",
+  "tipo": "mcq",
+  "pregunta": "Va a iniciar la marcha y observa que el reposacabezas está demasiado bajo, ¿cómo debe proceder?",
+  "opciones": [
+   "No importa, ya lo ajustaré en marcha.",
+   "Ajustarlo antes de iniciar la marcha para proteger el cuello.",
+   "Quitarlo, es más cómodo sin él."
+  ],
+  "correcta": 1,
+  "explicacion": "Un reposacabezas mal ajustado es un riesgo grave. Debe ajustarse siempre antes de iniciar la marcha."
+ },
+ {
+  "id": "T14-023",
+  "tipo": "mcq",
+  "pregunta": "El sistema AEB de su vehículo se activa inesperadamente, ¿qué debe hacer?",
+  "opciones": [
+   "Desactivarlo permanentemente.",
+   "Llevar el vehículo al taller para revisar el sistema ADAS.",
+   "No hacer nada, es parte de la conducción."
+  ],
+  "correcta": 1,
+  "explicacion": "Un sistema ADAS que funciona mal debe ser revisado profesionalmente, ya que afecta la seguridad del vehículo."
+ },
+ {
+  "id": "T14-024",
+  "tipo": "mcq",
+  "pregunta": "Si un ocupante viaja sin cinturón en un turismo equipado con airbag, ¿es eficaz el airbag?",
+  "opciones": [
+   "Sí, protege igual.",
+   "No, el airbag puede causar lesiones graves por la falta de retención del cinturón.",
+   "Sí, pero solo en impactos laterales."
+  ],
+  "correcta": 1,
+  "explicacion": "Los sistemas de seguridad están diseñados para funcionar conjuntamente. Sin cinturón, el ocupante sale despedido hacia el airbag, lo que puede ser fatal."
+ },
+ {
+  "id": "T14-025",
+  "tipo": "mcq",
+  "pregunta": "Unos neumáticos desgastados, ¿qué efecto tienen en el frenado?",
+  "opciones": [
+   "Reducen la distancia de frenado.",
+   "Aumentan la distancia de frenado al perder adherencia.",
+   "No tienen efecto en la distancia de frenado."
+  ],
+  "correcta": 1,
+  "explicacion": "La pérdida de dibujo reduce la capacidad de evacuar agua y agarrarse al asfalto, aumentando el riesgo de deslizamiento."
+ },
+ {
+  "id": "T14-026",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si el reposacabezas se sitúa a la altura del cuello?",
+  "opciones": [
+   "Ofrece mejor protección.",
+   "Es una posición correcta.",
+   "Puede causar un esguince cervical grave en caso de impacto."
+  ],
+  "correcta": 2,
+  "explicacion": "Esta es una de las causas más frecuentes de lesiones cervicales evitables en accidentes."
+ },
+ {
+  "id": "T14-027",
+  "tipo": "mcq",
+  "pregunta": "El sistema ABS, ¿ayuda a acortar la distancia de frenado en suelo mojado?",
+  "opciones": [
+   "Sí, siempre.",
+   "No, su función principal es mantener la capacidad de dirección.",
+   "Solo en vehículos pesados."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque a veces puede acortar la frenada, su ventaja principal es evitar que las ruedas se bloqueen, permitiendo esquivar obstáculos."
+ },
+ {
+  "id": "T14-028",
+  "tipo": "mcq",
+  "pregunta": "La distancia entre el pecho y el volante, ¿cómo debe ser?",
+  "opciones": [
+   "Lo más cerca posible.",
+   "Al menos 25 cm para permitir el despliegue del airbag.",
+   "No importa la distancia."
+  ],
+  "correcta": 1,
+  "explicacion": "Es crucial dejar espacio suficiente para que el airbag se despliegue sin golpear al conductor."
+ },
+ {
+  "id": "T14-029",
+  "tipo": "mcq",
+  "pregunta": "Un buen estado del alumbrado, ¿es clave para la seguridad activa?",
+  "opciones": [
+   "No, solo es para estética.",
+   "Sí, permite ver y ser visto.",
+   "Solo es necesario en vías rurales."
+  ],
+  "correcta": 1,
+  "explicacion": "Una iluminación deficiente impide ver obstáculos o señales, aumentando drásticamente el riesgo de accidente."
+ },
+ {
+  "id": "T14-030",
+  "tipo": "mcq",
+  "pregunta": "El uso del reposacabezas, ¿es opcional?",
+  "opciones": [
+   "Sí, si el conductor es experimentado.",
+   "No, debe usarse siempre.",
+   "Solo en trayectos largos."
+  ],
+  "correcta": 1,
+  "explicacion": "Es un elemento de seguridad esencial y obligatorio para todos los ocupantes que dispongan de él."
+ },
+ {
+  "id": "T14-031",
+  "tipo": "mcq",
+  "pregunta": "Clasifique el sistema de frenos del vehículo:",
+  "opciones": [
+   "Seguridad pasiva.",
+   "Seguridad activa.",
+   "Sistema de confort."
+  ],
+  "correcta": 1,
+  "explicacion": "Los frenos son elementos fundamentales de seguridad activa, ya que permiten evitar accidentes controlando la velocidad."
+ },
+ {
+  "id": "T14-032",
+  "tipo": "mcq",
+  "pregunta": "¿Qué puede provocar colocar el reposacabezas en la zona del cuello?",
+  "opciones": [
+   "Mayor comodidad.",
+   "Esguince cervical grave en caso de impacto trasero.",
+   "Mejor visibilidad."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una trampa común. El reposacabezas en el cuello es contraproducente."
+ },
+ {
+  "id": "T14-033",
+  "tipo": "mcq",
+  "pregunta": "Los sistemas ADAS, ¿forman parte de la seguridad pasiva?",
+  "opciones": [
+   "Sí.",
+   "No, forman parte de la seguridad activa.",
+   "Solo algunos."
+  ],
+  "correcta": 1,
+  "explicacion": "Los sistemas ADAS ayudan a prevenir accidentes, por tanto, son seguridad activa."
+ },
+ {
+  "id": "T14-034",
+  "tipo": "mcq",
+  "pregunta": "En caso de accidente, ¿cuál es la función de la carrocería deformable?",
+  "opciones": [
+   "Evitar que los neumáticos se bloqueen.",
+   "Minimizar lesiones absorbiendo energía.",
+   "Evitar que el motor se desplace."
+  ],
+  "correcta": 1,
+  "explicacion": "La deformación controlada disipa energía cinética protegiendo a los ocupantes (seguridad pasiva)."
+ },
+ {
+  "id": "T14-035",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la profundidad mínima del dibujo de un neumático de turismo?",
+  "opciones": [
+   "1 mm.",
+   "1,6 mm.",
+   "2,5 mm."
+  ],
+  "correcta": 1,
+  "explicacion": "La cifra exacta es 1,6 mm según el RGV art. 12."
+ },
+ {
+  "id": "T14-036",
+  "tipo": "mcq",
+  "pregunta": "¿Qué distancia debe haber entre el airbag y el conductor?",
+  "opciones": [
+   "Al menos 15 cm.",
+   "Al menos 25 cm.",
+   "50 cm."
+  ],
+  "correcta": 1,
+  "explicacion": "25 cm es la medida de seguridad recomendada para evitar lesiones por el despliegue del airbag."
+ },
+ {
+  "id": "T14-037",
+  "tipo": "mcq",
+  "pregunta": "¿Es el alumbrado un elemento de seguridad activa?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Solo cuando llueve."
+  ],
+  "correcta": 0,
+  "explicacion": "El alumbrado es esencial para la seguridad activa al permitir ver y ser visto."
+ },
+ {
+  "id": "T14-038",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la distancia máxima al occipucio del reposacabezas?",
+  "opciones": [
+   "2 cm.",
+   "4 cm.",
+   "10 cm."
+  ],
+  "correcta": 1,
+  "explicacion": "4 cm es la distancia máxima para una protección efectiva."
+ },
+ {
+  "id": "T14-039",
+  "tipo": "mcq",
+  "pregunta": "Los sistemas ADAS, ¿se consideran ayudas a la conducción?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Solo para conductores noveles."
+  ],
+  "correcta": 0,
+  "explicacion": "Definición correcta: son sistemas tecnológicos para asistir en la conducción."
+ },
+ {
+  "id": "T14-040",
+  "tipo": "mcq",
+  "pregunta": "Si viaja sin reposacabezas en un turismo, ¿está permitido?",
+  "opciones": [
+   "Sí, si es antiguo.",
+   "No, el reposacabezas es un elemento obligatorio de seguridad pasiva.",
+   "Solo en ciudad."
+  ],
+  "correcta": 1,
+  "explicacion": "Es un elemento de seguridad pasiva obligatorio para la protección de los ocupantes."
+ },
+ {
+  "id": "T14-041",
+  "tipo": "mcq",
+  "pregunta": "¿Es la dirección un elemento de seguridad activa?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Solo si es asistida."
+  ],
+  "correcta": 0,
+  "explicacion": "La dirección permite controlar la trayectoria, previniendo accidentes."
+ },
+ {
+  "id": "T14-042",
+  "tipo": "mcq",
+  "pregunta": "¿Protege el cinturón de seguridad en caso de vuelco?",
+  "opciones": [
+   "No, es mejor salir despedido.",
+   "Sí, mantiene al ocupante dentro del habitáculo.",
+   "Solo si el vehículo tiene barras antivuelco."
+  ],
+  "correcta": 1,
+  "explicacion": "Mantenerse dentro del vehículo (célula de supervivencia) aumenta drásticamente la probabilidad de supervivencia."
+ },
+ {
+  "id": "T14-043",
+  "tipo": "mcq",
+  "pregunta": "En caso de lluvia intensa, ¿qué elemento de seguridad activa es crucial?",
+  "opciones": [
+   "Neumáticos en buen estado.",
+   "Carrocería deformable.",
+   "Reposacabezas."
+  ],
+  "correcta": 0,
+  "explicacion": "Los neumáticos son esenciales para evitar el aquaplaning y mantener la adherencia."
+ },
+ {
+  "id": "T14-044",
+  "tipo": "mcq",
+  "pregunta": "¿Qué parte de la cabeza debe cubrir el reposacabezas?",
+  "opciones": [
+   "La parte inferior.",
+   "La zona del cuello.",
+   "La parte superior de la cabeza."
+  ],
+  "correcta": 2,
+  "explicacion": "El ajuste correcto debe nivelarse con la parte superior de la cabeza."
+ },
+ {
+  "id": "T14-045",
+  "tipo": "mcq",
+  "pregunta": "¿Son los frenos seguridad pasiva?",
+  "opciones": [
+   "Sí.",
+   "No, son seguridad activa.",
+   "Depende del vehículo."
+  ],
+  "correcta": 1,
+  "explicacion": "Los frenos previenen accidentes, por tanto son seguridad activa."
+ },
+ {
+  "id": "T15-001",
+  "tipo": "cloze",
+  "pregunta": "Como norma general, el nivel de aceite del motor debe comprobarse con el vehículo en plano y en {{c1::frío}}.",
+  "explicacion": "Comprobar el nivel de aceite en frío permite que el lubricante haya retornado al cárter, obteniendo una medición precisa."
+ },
+ {
+  "id": "T15-002",
+  "tipo": "cloze",
+  "pregunta": "Para obtener una lectura real de la presión de los neumáticos, estos deben revisarse periódicamente en {{c1::frío}}.",
+  "explicacion": "La presión debe comprobarse en frío, ya que el calor aumenta la presión interna y falsea la lectura."
+ },
+ {
+  "id": "T15-003",
+  "tipo": "cloze",
+  "pregunta": "La batería suministra energía eléctrica; si es con mantenimiento, requiere rellenar los vasos con {{c1::agua destilada}}.",
+  "explicacion": "El mantenimiento de las baterías convencionales implica reponer el nivel de electrolito exclusivamente con agua destilada."
+ },
+ {
+  "id": "T15-004",
+  "tipo": "cloze",
+  "pregunta": "La primera inspección técnica de los turismos particulares debe pasarse a los {{c1::4}} años de su primera matriculación.",
+  "explicacion": "Según el RD 920/2017, la primera ITV de un turismo particular es a los 4 años de la matriculación."
+ },
+ {
+  "id": "T15-005",
+  "tipo": "cloze",
+  "pregunta": "Si el resultado de la ITV es desfavorable, el plazo máximo para reparar el vehículo es de {{c1::2}} meses.",
+  "explicacion": "El plazo de 2 meses para reparar defectos graves en la ITV desfavorable no autoriza a circular libremente."
+ },
+ {
+  "id": "T15-006",
+  "tipo": "cloze",
+  "pregunta": "Tras una ITV favorable, la pegatina V-19 debe colocarse en la esquina {{c1::superior derecha}} del parabrisas.",
+  "explicacion": "La ubicación reglamentaria de la señal V-19 es la esquina superior derecha del parabrisas para garantizar su visibilidad."
+ },
+ {
+  "id": "T15-007",
+  "tipo": "cloze",
+  "pregunta": "Si tras la ITV el resultado es negativo, está {{c1::prohibido}} circular, siendo obligatorio el traslado en grúa.",
+  "explicacion": "Resultado negativo significa defectos muy graves que ponen en riesgo la seguridad; el vehículo no puede circular por sus medios."
+ },
+ {
+  "id": "T15-008",
+  "tipo": "cloze",
+  "pregunta": "Un turismo de entre 4 y 10 años de antigüedad debe pasar la inspección con una frecuencia {{c1::bienal}}.",
+  "explicacion": "Bienal significa que la inspección se realiza cada dos años."
+ },
+ {
+  "id": "T15-009",
+  "tipo": "cloze",
+  "pregunta": "Un turismo de más de 10 años de antigüedad debe pasar la inspección con una frecuencia {{c1::anual}}.",
+  "explicacion": "Anual significa que la inspección se realiza cada año."
+ },
+ {
+  "id": "T15-010",
+  "tipo": "mcq",
+  "pregunta": "¿Qué herramienta debe utilizar para comprobar correctamente el nivel de aceite del motor?",
+  "opciones": [
+   "La varilla de medición.",
+   "El manómetro.",
+   "El ordenador de a bordo únicamente."
+  ],
+  "correcta": 0,
+  "explicacion": "El nivel de aceite motor debe comprobarse utilizando la varilla, con el motor frío y el vehículo en plano."
+ },
+ {
+  "id": "T15-011",
+  "tipo": "mcq",
+  "pregunta": "¿Es necesario revisar la presión de la rueda de repuesto?",
+  "opciones": [
+   "No, solo se revisa en caso de emergencia.",
+   "Sí, debe revisarse periódicamente junto con las demás.",
+   "Solo si el vehículo tiene menos de 4 años."
+  ],
+  "correcta": 1,
+  "explicacion": "La presión de todos los neumáticos, incluida la rueda de repuesto, debe revisarse periódicamente según datos del fabricante."
+ },
+ {
+  "id": "T15-012",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la función principal de la batería del vehículo?",
+  "opciones": [
+   "Lubricar los componentes internos.",
+   "Suministrar energía eléctrica.",
+   "Refrigerar el bloque motor."
+  ],
+  "correcta": 1,
+  "explicacion": "La batería es la encargada de almacenar y suministrar la energía eléctrica necesaria para el arranque y sistemas del vehículo."
+ },
+ {
+  "id": "T15-013",
+  "tipo": "mcq",
+  "pregunta": "Si un turismo obtiene un resultado de ITV desfavorable, ¿qué puede hacer?",
+  "opciones": [
+   "Circular libremente durante 2 meses.",
+   "Circular solo para ir al taller y a la estación ITV.",
+   "No puede circular bajo ninguna circunstancia."
+  ],
+  "correcta": 1,
+  "explicacion": "La ITV desfavorable permite el movimiento del vehículo solo hasta el taller para la reparación y posteriormente a la estación ITV para la inspección."
+ },
+ {
+  "id": "T15-014",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si los defectos encontrados en la ITV son considerados 'muy graves'?",
+  "opciones": [
+   "El resultado es negativo y el vehículo no puede circular.",
+   "El resultado es desfavorable y se tiene un plazo de 2 meses.",
+   "Se permite circular con precaución hasta la siguiente revisión."
+  ],
+  "correcta": 0,
+  "explicacion": "Un resultado negativo indica defectos muy graves que inmovilizan el vehículo, exigiendo el traslado en grúa."
+ },
+ {
+  "id": "T15-015",
+  "tipo": "mcq",
+  "pregunta": "¿Por qué se debe revisar la presión de los neumáticos en frío?",
+  "opciones": [
+   "Porque es más cómodo para el conductor.",
+   "Porque el calor dilata el aire y falsea la lectura.",
+   "Porque el frío mejora la adherencia del neumático."
+  ],
+  "correcta": 1,
+  "explicacion": "La dilatación del aire por efecto del calor hace que la presión real sea menor a la que marca el manómetro en caliente."
+ },
+ {
+  "id": "T15-016",
+  "tipo": "mcq",
+  "pregunta": "¿Qué líquido debe utilizarse para rellenar los vasos de una batería con mantenimiento?",
+  "opciones": [
+   "Agua destilada.",
+   "Aceite lubricante.",
+   "Refrigerante."
+  ],
+  "correcta": 0,
+  "explicacion": "Para el mantenimiento de baterías se utiliza exclusivamente agua destilada para reponer el nivel del electrolito."
+ },
+ {
+  "id": "T15-017",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica el RD 920/2017 respecto a la primera ITV de un turismo particular?",
+  "opciones": [
+   "Que debe pasarse a los 2 años.",
+   "Que debe pasarse a los 4 años.",
+   "Que debe pasarse a los 5 años."
+  ],
+  "correcta": 1,
+  "explicacion": "El RD 920/2017 establece que la primera inspección técnica de turismos particulares es a los 4 años de su matriculación."
+ },
+ {
+  "id": "T15-018",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la frecuencia de la ITV para un turismo con más de 10 años de antigüedad?",
+  "opciones": [
+   "Bienal.",
+   "Anual.",
+   "Trimestral."
+  ],
+  "correcta": 1,
+  "explicacion": "Para turismos con más de 10 años, la frecuencia de inspección técnica es anual."
+ },
+ {
+  "id": "T15-019",
+  "tipo": "mcq",
+  "pregunta": "¿Dónde se debe colocar la pegatina de la ITV tras un resultado favorable?",
+  "opciones": [
+   "En la parte inferior izquierda del parabrisas.",
+   "En la esquina superior derecha del parabrisas.",
+   "En la luneta trasera."
+  ],
+  "correcta": 1,
+  "explicacion": "La señal V-19 de la ITV debe situarse en el ángulo superior derecho de la cara interior del parabrisas."
+ },
+ {
+  "id": "T15-020",
+  "tipo": "mcq",
+  "pregunta": "¿En qué condiciones debe estar el vehículo para comprobar el aceite?",
+  "opciones": [
+   "En marcha y en pendiente.",
+   "En frío y en terreno plano.",
+   "En caliente y en terreno plano."
+  ],
+  "correcta": 1,
+  "explicacion": "Para una medición correcta, el vehículo debe estar en plano y el motor frío, asegurando que el aceite esté en el cárter."
+ },
+ {
+  "id": "T15-021",
+  "tipo": "mcq",
+  "pregunta": "Si un turismo tiene 6 años de antigüedad, ¿con qué frecuencia debe pasar la ITV?",
+  "opciones": [
+   "Anual.",
+   "Bienal.",
+   "Cada 4 años."
+  ],
+  "correcta": 1,
+  "explicacion": "Para turismos de entre 4 y 10 años, la frecuencia es bienal (cada 2 años)."
+ },
+ {
+  "id": "T15-022",
+  "tipo": "mcq",
+  "pregunta": "Si al comprobar la presión de sus neumáticos en caliente la lectura es superior a la recomendada, ¿qué debe hacer?",
+  "opciones": [
+   "Desinflarlos hasta alcanzar la presión recomendada en caliente.",
+   "No hacer nada, es normal debido a la dilatación.",
+   "Esperar a que se enfríen para realizar una medición correcta y ajustarlos."
+  ],
+  "correcta": 2,
+  "explicacion": "La presión debe ajustarse siempre siguiendo las recomendaciones del fabricante, que se refieren a mediciones en frío."
+ },
+ {
+  "id": "T15-023",
+  "tipo": "mcq",
+  "pregunta": "El resultado de su ITV es negativo. ¿Puede llevar el vehículo al taller conduciéndolo usted mismo?",
+  "opciones": [
+   "Sí, si el taller está cerca.",
+   "No, el vehículo debe ser trasladado por una grúa.",
+   "Sí, pero debe ir a menos de 30 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "El resultado negativo implica riesgo muy grave, prohibiendo estrictamente la circulación del vehículo por medios propios."
+ },
+ {
+  "id": "T15-024",
+  "tipo": "mcq",
+  "pregunta": "Ha rellenado los vasos de su batería antigua con agua destilada. ¿Es esto correcto?",
+  "opciones": [
+   "Sí, es la forma correcta de mantenimiento.",
+   "No, debería haber usado líquido refrigerante.",
+   "No, debería haber usado ácido puro."
+  ],
+  "correcta": 0,
+  "explicacion": "Las baterías con mantenimiento requieren rellenar el nivel de electrolito exclusivamente con agua destilada."
+ },
+ {
+  "id": "T15-025",
+  "tipo": "mcq",
+  "pregunta": "Un turismo de 12 años de antigüedad, ¿cuándo debe pasar la próxima ITV?",
+  "opciones": [
+   "Dentro de 2 años.",
+   "Dentro de 1 año.",
+   "Ya no necesita pasar la ITV."
+  ],
+  "correcta": 1,
+  "explicacion": "Los turismos con más de 10 años deben someterse a inspección técnica cada año."
+ },
+ {
+  "id": "T15-026",
+  "tipo": "mcq",
+  "pregunta": "Le han dado un resultado de ITV desfavorable. ¿Tiene permitido realizar un viaje largo al terminar el plazo de 2 meses?",
+  "opciones": [
+   "Sí, una vez reparado.",
+   "No, debe acudir a la estación ITV para obtener el resultado favorable.",
+   "Sí, siempre que lleve consigo el informe de la ITV."
+  ],
+  "correcta": 1,
+  "explicacion": "Tras la reparación, es necesario acudir a la estación ITV para verificar que el vehículo cumple las condiciones y obtener la aprobación."
+ },
+ {
+  "id": "T15-027",
+  "tipo": "mcq",
+  "pregunta": "Si comprueba el nivel de aceite en un terreno inclinado, ¿qué ocurrirá?",
+  "opciones": [
+   "La medición será más precisa.",
+   "La medición será errónea.",
+   "No afectará a la medición."
+  ],
+  "correcta": 1,
+  "explicacion": "El terreno plano es fundamental para que el nivel de aceite en la varilla refleje la cantidad real presente en el cárter."
+ },
+ {
+  "id": "T15-028",
+  "tipo": "mcq",
+  "pregunta": "Ha pasado la ITV y ha obtenido un resultado favorable. ¿Qué debe hacer inmediatamente después?",
+  "opciones": [
+   "Guardar el informe y seguir circulando sin más.",
+   "Colocar la señal V-19 en la parte superior derecha del parabrisas.",
+   "Solicitar una copia del informe al registro de la DGT."
+  ],
+  "correcta": 1,
+  "explicacion": "Es obligatorio colocar la señal V-19 para identificar que el vehículo ha superado la inspección técnica."
+ },
+ {
+  "id": "T15-029",
+  "tipo": "mcq",
+  "pregunta": "Si su turismo tiene 3 años de antigüedad, ¿cuándo le toca pasar la primera ITV?",
+  "opciones": [
+   "Ya debería haberla pasado.",
+   "Dentro de 1 año.",
+   "Dentro de 2 años."
+  ],
+  "correcta": 1,
+  "explicacion": "La primera ITV se realiza a los 4 años, por lo que a los 3 años aún falta 1 año para dicha obligación."
+ },
+ {
+  "id": "T15-030",
+  "tipo": "mcq",
+  "pregunta": "Al revisar los neumáticos, ¿debe incluir la rueda de repuesto?",
+  "opciones": [
+   "Sí, es obligatorio revisarla también.",
+   "No, solo las cuatro ruedas en contacto con el suelo.",
+   "Solo si se va a realizar un viaje largo."
+  ],
+  "correcta": 0,
+  "explicacion": "Las recomendaciones del fabricante para el mantenimiento de neumáticos incluyen explícitamente la rueda de repuesto."
+ },
+ {
+  "id": "T15-031",
+  "tipo": "mcq",
+  "pregunta": "Al comprobar la presión de los neumáticos, observa que están calientes tras un trayecto. ¿Qué es lo más adecuado?",
+  "opciones": [
+   "Ajustar la presión según los datos del fabricante para neumáticos calientes.",
+   "Medir y añadir un 10% más de presión por seguridad.",
+   "No ajustar la presión ahora, ya que la lectura es falsa por el calor."
+  ],
+  "correcta": 2,
+  "explicacion": "La dilatación del aire falsea la medición. Se debe esperar a que el neumático se enfríe para ajustar la presión correctamente."
+ },
+ {
+  "id": "T15-032",
+  "tipo": "mcq",
+  "pregunta": "Tiene una ITV desfavorable. ¿Dispone de 2 meses para circular libremente mientras repara el vehículo?",
+  "opciones": [
+   "Sí, es un periodo de gracia para la reparación.",
+   "No, solo se permite circular para ir al taller y a la estación ITV.",
+   "Sí, pero solo por vías urbanas."
+  ],
+  "correcta": 1,
+  "explicacion": "La ITV desfavorable no autoriza la libre circulación; los 2 meses son el plazo límite para realizar la reparación y volver a la inspección."
+ },
+ {
+  "id": "T15-033",
+  "tipo": "mcq",
+  "pregunta": "Si un turismo ha pasado su primera inspección a los 4 años, ¿cuándo debe volver a pasarla?",
+  "opciones": [
+   "A los 5 años.",
+   "A los 6 años.",
+   "A los 8 años."
+  ],
+  "correcta": 1,
+  "explicacion": "La frecuencia es bienal para vehículos de hasta 10 años, por lo que la siguiente inspección será 2 años después de la primera (4+2=6)."
+ },
+ {
+  "id": "T15-034",
+  "tipo": "mcq",
+  "pregunta": "Para medir el aceite del motor, usted...",
+  "opciones": [
+   "Arranca el motor, lo mantiene al ralentí 2 minutos y mide.",
+   "Apaga el motor, espera unos minutos a que el aceite baje al cárter y mide en plano.",
+   "Mide con el motor en marcha para ver el nivel real de trabajo."
+  ],
+  "correcta": 1,
+  "explicacion": "La medición en frío y en plano con el motor apagado permite que el aceite se deposite en el cárter, garantizando una lectura real."
+ },
+ {
+  "id": "T15-035",
+  "tipo": "mcq",
+  "pregunta": "Si su turismo obtiene un resultado negativo en la ITV, ¿qué debe hacer?",
+  "opciones": [
+   "Reparar el vehículo en el plazo de 2 meses.",
+   "Trasladar el vehículo en grúa al taller.",
+   "Circular con precaución hasta el taller más cercano."
+  ],
+  "correcta": 1,
+  "explicacion": "El resultado negativo prohíbe circular por medios propios; el vehículo debe trasladarse inmovilizado mediante grúa."
+ },
+ {
+  "id": "T15-036",
+  "tipo": "mcq",
+  "pregunta": "Una batería de coche con mantenimiento. ¿Qué debe rellenar si el nivel está bajo?",
+  "opciones": [
+   "Ácido sulfúrico.",
+   "Agua destilada.",
+   "Aceite motor."
+  ],
+  "correcta": 1,
+  "explicacion": "El agua del electrolito se evapora con el uso, por lo que se repone con agua destilada, nunca con ácido ni aceite."
+ },
+ {
+  "id": "T15-037",
+  "tipo": "mcq",
+  "pregunta": "Un turismo de 9 años de antigüedad. ¿Qué resultado debe esperar de la ITV y cuál será la frecuencia posterior?",
+  "opciones": [
+   "Favorable, y la siguiente será en 1 año.",
+   "Favorable, y la siguiente será en 2 años.",
+   "Favorable, y la siguiente será en 6 meses."
+  ],
+  "correcta": 0,
+  "explicacion": "A los 9 años es bienal, pero al cumplir 10 años, la siguiente inspección ya será anual."
+ },
+ {
+  "id": "T15-038",
+  "tipo": "mcq",
+  "pregunta": "El fabricante de su turismo recomienda 2.2 bar de presión. Si comprueba en caliente y marca 2.4 bar, ¿es correcto?",
+  "opciones": [
+   "Sí, la presión sube con la temperatura.",
+   "No, debería estar en 2.2 bar también en caliente.",
+   "No, es una medición falsa y no se puede verificar así."
+  ],
+  "correcta": 2,
+  "explicacion": "Como la presión varía con la temperatura, no es posible validar la presión correcta midiendo en caliente."
+ },
+ {
+  "id": "T15-039",
+  "tipo": "mcq",
+  "pregunta": "Si le notifican una ITV negativa, ¿es posible que el propio inspector lleve el coche al taller?",
+  "opciones": [
+   "Sí, el centro de ITV ofrece ese servicio.",
+   "No, es responsabilidad del propietario el traslado en grúa.",
+   "Sí, pero solo si es un taller concertado."
+  ],
+  "correcta": 1,
+  "explicacion": "Ante una ITV negativa, es obligación del titular del vehículo gestionar el traslado en grúa para su reparación."
+ },
+ {
+  "id": "T15-040",
+  "tipo": "mcq",
+  "pregunta": "La pegatina V-19, ¿es opcional si el resultado de la ITV ha sido favorable?",
+  "opciones": [
+   "Sí, el informe basta.",
+   "No, es obligatoria su colocación.",
+   "Sí, solo es obligatoria en turismos antiguos."
+  ],
+  "correcta": 1,
+  "explicacion": "La normativa vigente exige la colocación de la señal V-19 tras superar la ITV."
+ },
+ {
+  "id": "T15-041",
+  "tipo": "mcq",
+  "pregunta": "La varilla del aceite muestra un nivel bajo. Usted decide añadir aceite, ¿cuál es el riesgo?",
+  "opciones": [
+   "Añadir demasiado y superar el nivel máximo.",
+   "Que el aceite se enfríe demasiado.",
+   "Que la varilla deje de medir correctamente."
+  ],
+  "correcta": 0,
+  "explicacion": "El exceso de aceite es tan perjudicial como el defecto, pudiendo causar sobrepresión y daños en el motor."
+ },
+ {
+  "id": "T15-042",
+  "tipo": "mcq",
+  "pregunta": "Tiene una ITV desfavorable, repara el coche a los 3 días y va a la estación. ¿Qué sucede?",
+  "opciones": [
+   "Debe esperar los 2 meses para volver.",
+   "Puede volver inmediatamente a la estación ITV para la inspección.",
+   "Debe ir a un taller oficial antes de volver a la ITV."
+  ],
+  "correcta": 1,
+  "explicacion": "El plazo de 2 meses es un límite máximo, no una espera obligatoria; puede volver en cuanto el vehículo esté reparado."
+ },
+ {
+  "id": "T15-043",
+  "tipo": "mcq",
+  "pregunta": "Un turismo con 11 años. ¿Qué frecuencia de ITV le corresponde?",
+  "opciones": [
+   "Bienal.",
+   "Anual.",
+   "Trienal."
+  ],
+  "correcta": 1,
+  "explicacion": "Superados los 10 años, la inspección técnica es obligatoria cada año."
+ },
+ {
+  "id": "T15-044",
+  "tipo": "mcq",
+  "pregunta": "En un trayecto largo, los neumáticos se calientan. ¿Es recomendable disminuir su presión para compensar?",
+  "opciones": [
+   "Sí, para que no exploten.",
+   "No, se debe mantener la presión de fabricante medida en frío.",
+   "Sí, pero solo si va cargado."
+  ],
+  "correcta": 1,
+  "explicacion": "Alterar la presión de los neumáticos basándose en mediciones en caliente es peligroso y contraviene las normas de seguridad del fabricante."
+ },
+ {
+  "id": "T15-045",
+  "tipo": "mcq",
+  "pregunta": "Una ITV desfavorable, ¿permite circular para llevar el coche a un taller de confianza fuera de su ciudad?",
+  "opciones": [
+   "Sí, mientras sea para reparar.",
+   "Solo si es el taller más cercano para la reparación y la estación ITV.",
+   "No, está prohibido salir del municipio."
+  ],
+  "correcta": 1,
+  "explicacion": "La autorización de circulación solo permite el trayecto estrictamente necesario al taller y a la estación ITV."
+ }
+]

@@ -1,0 +1,854 @@
+[
+  {
+    "id": "T12-001",
+    "nivel": 1,
+    "subtema_id": "T12.1",
+    "tipo": "cloze",
+    "pregunta": "El número de personas a bordo de un vehículo no debe superar nunca el número de plazas autorizadas en la {{c1::tarjeta ITV}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El exceso de pasajeros compromete la seguridad y está estrictamente prohibido por norma.",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-002",
+    "nivel": 1,
+    "subtema_id": "T12.1",
+    "tipo": "cloze",
+    "pregunta": "Los menores de edad de estatura igual o inferior a {{c1::135 cm}} deben utilizar sistemas de retención infantil (SRI) homologados.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La norma busca garantizar la protección adecuada según la talla y peso del menor (RGC art. 117).",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-003",
+    "nivel": 1,
+    "subtema_id": "T12.2",
+    "tipo": "cloze",
+    "pregunta": "La carga en un turismo solo puede sobresalir por la parte {{c1::posterior}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "En turismos, no está permitido que la carga sobresalga por la parte delantera o lateral.",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-004",
+    "nivel": 1,
+    "subtema_id": "T12.2",
+    "tipo": "cloze",
+    "pregunta": "Cuando la carga sobresale por la parte posterior, debe señalizarse con el panel {{c1::V-20}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El panel V-20 es obligatorio para advertir de salientes en la parte trasera (RGC art. 15).",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-005",
+    "nivel": 1,
+    "subtema_id": "T12.2",
+    "tipo": "cloze",
+    "pregunta": "La altura máxima de un vehículo con carga es de {{c1::4,00}} metros.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Esta es la altura máxima permitida incluyendo la carga (RGC art. 15).",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-006",
+    "nivel": 1,
+    "subtema_id": "T12.2",
+    "tipo": "cloze",
+    "pregunta": "La anchura máxima de un vehículo con carga es de {{c1::2,55}} metros.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La anchura del vehículo cargado no puede superar este límite reglamentario.",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-007",
+    "nivel": 1,
+    "subtema_id": "T12.2",
+    "tipo": "cloze",
+    "pregunta": "Si la carga sobresale por toda la anchura del vehículo, se utilizarán {{c1::dos}} paneles V-20.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Los paneles se colocan en los extremos de la carga para que sea visible desde atrás.",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-008",
+    "nivel": 1,
+    "subtema_id": "T12.1",
+    "tipo": "cloze",
+    "pregunta": "Como norma general, los menores de 135 cm deben viajar en los asientos {{c1::traseros}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La ubicación trasera es la más segura y obligatoria salvo excepciones (RGC art. 117).",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-009",
+    "nivel": 2,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si un menor de 135 cm viaja en el asiento delantero porque el vehículo no tiene asientos traseros?",
+    "opciones": [
+      "Está permitido el uso de SRI en el asiento delantero.",
+      "Es una infracción grave siempre.",
+      "Debe viajar sin sistema de retención."
+    ],
+    "correcta": 0,
+    "explicacion": "Excepcionalmente, si el vehículo no dispone de asientos traseros o están ocupados, puede usar el asiento delantero con SRI (RGC art. 117).",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-010",
+    "nivel": 2,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "En un turismo, ¿puede sobresalir la carga por los laterales?",
+    "opciones": [
+      "Sí, hasta un máximo de 20 cm.",
+      "No, está prohibido.",
+      "Sí, siempre que se señalice con luz roja."
+    ],
+    "correcta": 1,
+    "explicacion": "En turismos, la carga solo puede sobresalir por la parte posterior, nunca por los laterales ni por delante.",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-011",
+    "nivel": 2,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué porcentaje de la longitud del turismo puede sobresalir una carga indivisible por la parte posterior?",
+    "opciones": [
+      "Hasta el 10%.",
+      "Hasta el 15%.",
+      "No puede sobresalir."
+    ],
+    "correcta": 1,
+    "explicacion": "Para cargas indivisibles en turismos, el límite es el 15% de la longitud (RGC art. 15).",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-012",
+    "nivel": 2,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué porcentaje de la longitud del turismo puede sobresalir una carga divisible por la parte posterior?",
+    "opciones": [
+      "Hasta el 10%.",
+      "Hasta el 15%.",
+      "No puede sobresalir."
+    ],
+    "correcta": 0,
+    "explicacion": "Para cargas divisibles en turismos, el límite es más restrictivo: 10% de la longitud (RGC art. 15).",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-013",
+    "nivel": 2,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "¿Quién debe llevar puesto el cinturón de seguridad?",
+    "opciones": [
+      "Solo el conductor.",
+      "El conductor y los pasajeros de los asientos delanteros.",
+      "Toda persona que ocupe un asiento del vehículo."
+    ],
+    "correcta": 2,
+    "explicacion": "La obligación de llevar el cinturón abrochado es para todos los ocupantes, en cualquier tipo de vía (RGC art. 117).",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-014",
+    "nivel": 2,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Al cargar un vehículo, ¿qué dispositivos no debe ocultar la carga?",
+    "opciones": [
+      "Solo la matrícula.",
+      "Los dispositivos de alumbrado, matrícula o señales del conductor.",
+      "Solo los intermitentes traseros."
+    ],
+    "correcta": 1,
+    "explicacion": "La carga debe permitir la visibilidad y funcionamiento de todas las luces y señales obligatorias (RGC art. 14).",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-015",
+    "nivel": 2,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Si un vehículo tiene 5 plazas autorizadas, ¿cuántas personas puede transportar?",
+    "opciones": [
+      "Hasta 5 personas.",
+      "Hasta 6 personas, si una es un menor.",
+      "Hasta 7 personas, si el trayecto es corto."
+    ],
+    "correcta": 0,
+    "explicacion": "El número de personas no puede superar el de plazas autorizadas en la tarjeta ITV.",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-016",
+    "nivel": 3,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Un menor de 130 cm viaja en su SRI en el asiento trasero. ¿Es correcto?",
+    "opciones": [
+      "Sí, es obligatorio que viaje atrás.",
+      "No, debería ir en el asiento delantero.",
+      "Sí, pero solo si es en vía urbana."
+    ],
+    "correcta": 0,
+    "explicacion": "Los menores de 135 cm deben viajar preferentemente en los asientos traseros con su SRI.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-017",
+    "nivel": 3,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Transporta una carga indivisible que sobresale el 12% de la longitud de su turismo. ¿Es correcto?",
+    "opciones": [
+      "No, es excesivo.",
+      "Sí, es correcto.",
+      "Sí, pero debería llevar dos paneles V-20."
+    ],
+    "correcta": 1,
+    "explicacion": "Al ser carga indivisible, en turismo, puede sobresalir hasta el 15%.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-018",
+    "nivel": 3,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Transporta una carga divisible que sobresale el 12% de la longitud de su turismo. ¿Es correcto?",
+    "opciones": [
+      "Sí, es correcto.",
+      "No, debe sobresalir máximo el 10%.",
+      "Sí, siempre que sea de noche."
+    ],
+    "correcta": 1,
+    "explicacion": "La carga divisible en turismos solo puede sobresalir el 10% de la longitud.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-019",
+    "nivel": 3,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Viajan dos menores con SRI en el asiento trasero. Un tercer menor de 130 cm, ¿puede viajar en el asiento delantero con SRI?",
+    "opciones": [
+      "No, en ningún caso.",
+      "Sí, debido a que los asientos traseros están ocupados.",
+      "Sí, pero solo si el conductor está solo."
+    ],
+    "correcta": 1,
+    "explicacion": "Es una de las excepciones contempladas en el RGC art. 117 cuando no hay espacio en las plazas traseras.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-020",
+    "nivel": 3,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Si la carga que transporta en su turismo sobresale por la parte posterior, ¿qué panel debe colocar?",
+    "opciones": [
+      "Un panel V-20.",
+      "Un panel V-13.",
+      "Ninguno, al ser un turismo."
+    ],
+    "correcta": 0,
+    "explicacion": "Cualquier carga que sobresalga por detrás requiere el panel V-20 de franjas rojas y blancas.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-021",
+    "nivel": 4,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Un menor de 130 cm, ¿puede viajar en el asiento delantero con el cinturón de seguridad normal del vehículo?",
+    "opciones": [
+      "Sí, si utiliza un cojín elevador.",
+      "No, debe utilizar un SRI adecuado a su talla y peso.",
+      "Sí, siempre que el airbag esté desconectado."
+    ],
+    "correcta": 1,
+    "explicacion": "El cinturón de seguridad normal no está diseñado para menores de 135 cm. Deben usar SRI (RGC art. 117).",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-022",
+    "nivel": 4,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "¿Está permitido que sobresalga carga por la parte delantera de un turismo?",
+    "opciones": [
+      "Sí, si es divisible y se señaliza con V-20.",
+      "Sí, si es indivisible y no supera el 10% de la longitud.",
+      "No, en ningún caso."
+    ],
+    "correcta": 2,
+    "explicacion": "La carga en turismos NUNCA puede sobresalir por la parte delantera.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-023",
+    "nivel": 4,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Si usted transporta un menor de 135 cm en el asiento delantero con SRI, ¿qué debe asegurar?",
+    "opciones": [
+      "Que el airbag delantero esté siempre activado.",
+      "Que el sistema de retención sea homologado y adecuado.",
+      "Que el menor sea mayor de 10 años."
+    ],
+    "correcta": 1,
+    "explicacion": "Es fundamental que el SRI esté homologado y adecuado a la talla y peso del menor, independientemente del asiento (RGC art. 117).",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-024",
+    "nivel": 4,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Si transporta una carga que ocupa todo el ancho de su turismo, ¿cómo debe señalizarla?",
+    "opciones": [
+      "Con un panel V-20 colocado en el centro.",
+      "Con dos paneles V-20, uno en cada extremo de la carga.",
+      "No hace falta señalizarla si no sobresale por detrás."
+    ],
+    "correcta": 1,
+    "explicacion": "Para asegurar la visibilidad en todo el ancho, la normativa exige dos paneles V-20.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-025",
+    "nivel": 4,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Transporta una carga indivisible que sobresale un 20% de la longitud de su turismo. ¿Es correcto?",
+    "opciones": [
+      "Sí, siempre que señalice con dos paneles V-20.",
+      "Sí, siempre que no sobrepase los 4 metros de altura.",
+      "No, es superior al 15% permitido."
+    ],
+    "correcta": 2,
+    "explicacion": "El límite máximo para cargas indivisibles en turismos es del 15%. Superarlo es infracción.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-026",
+    "nivel": 1,
+    "subtema_id": "T12.1",
+    "tipo": "cloze",
+    "pregunta": "El incumplimiento de la norma sobre sistemas de retención infantil se considera una infracción grave, pudiendo conllevar la {{c1::detracción de puntos}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La seguridad de los menores es prioritaria y su incumplimiento es sancionado severamente.",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-027",
+    "nivel": 2,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Si la carga oculta la matrícula del vehículo, ¿es correcto circular?",
+    "opciones": [
+      "Sí, si se lleva una placa provisional.",
+      "No, la carga nunca debe ocultar los dispositivos obligatorios.",
+      "Sí, siempre que se circule por poblado."
+    ],
+    "correcta": 1,
+    "explicacion": "La matrícula debe ser siempre visible. Si la carga la tapa, debe ser reubicada o señalizada.",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-028",
+    "nivel": 2,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Un SRI es obligatorio hasta los 135 cm, pero ¿es recomendable seguir usándolo a partir de esa altura?",
+    "opciones": [
+      "No, es obligatorio dejar de usarlo.",
+      "Sí, hasta que el cinturón de seguridad se adapte correctamente al cuerpo.",
+      "Es indiferente."
+    ],
+    "correcta": 1,
+    "explicacion": "Aunque la obligatoriedad legal finaliza a los 135 cm, se recomienda el uso de elevadores hasta que el cinturón de adulto sea seguro para el menor.",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-029",
+    "nivel": 3,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Va a cargar su turismo con equipaje. ¿Cómo debe colocar la carga?",
+    "opciones": [
+      "De tal forma que no afecte a la estabilidad ni oculte señales.",
+      "Preferiblemente en el techo, para ganar espacio interior.",
+      "De cualquier forma mientras quepa en el maletero."
+    ],
+    "correcta": 0,
+    "explicacion": "La distribución de la carga es vital para la estabilidad del vehículo y la seguridad (RGC art. 14).",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-030",
+    "nivel": 3,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Un menor mide 138 cm. ¿Está obligado a usar SRI?",
+    "opciones": [
+      "Sí, hasta los 150 cm.",
+      "No, puede usar el cinturón de seguridad del adulto.",
+      "Sí, pero solo en plazas delanteras."
+    ],
+    "correcta": 1,
+    "explicacion": "Al superar los 135 cm, ya no es obligatorio el SRI, aunque sí el cinturón de adulto.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-031",
+    "nivel": 4,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Transporta una carga de 2,60 metros de ancho en un turismo. ¿Es correcto?",
+    "opciones": [
+      "Sí, está por debajo del límite de altura.",
+      "No, supera la anchura máxima permitida.",
+      "Sí, siempre que lleve dos paneles V-20."
+    ],
+    "correcta": 1,
+    "explicacion": "La anchura máxima es de 2,55 metros. 2,60 metros es ilegal.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-032",
+    "nivel": 4,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Si la carga trasera es indivisible y supera el 15%, ¿qué debe hacer?",
+    "opciones": [
+      "Circular con luces de emergencia.",
+      "Debe usar un vehículo adecuado para transporte de mercancías.",
+      "Señalizar con panel V-20 y circular despacio."
+    ],
+    "correcta": 1,
+    "explicacion": "Si la carga supera los límites del turismo, este no es el vehículo adecuado; se debe usar uno de mercancías.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-033",
+    "nivel": 1,
+    "subtema_id": "T12.2",
+    "tipo": "cloze",
+    "pregunta": "El panel V-20 tiene franjas diagonales de color {{c1::rojo y blanco}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Es el diseño reglamentario para ser fácilmente reconocible por otros conductores.",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-034",
+    "nivel": 1,
+    "subtema_id": "T12.1",
+    "tipo": "cloze",
+    "pregunta": "El SRI debe estar homologado según la {{c1::talla y peso}} del menor.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La protección solo es efectiva si el sistema se ajusta correctamente a las características físicas del niño.",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-035",
+    "nivel": 2,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué vehículo es el más adecuado para transportar carga que sobresale por la parte delantera?",
+    "opciones": [
+      "Un turismo.",
+      "Un vehículo destinado al transporte de mercancías.",
+      "Cualquier vehículo con portaequipajes."
+    ],
+    "correcta": 1,
+    "explicacion": "Solo los vehículos de mercancías pueden llevar carga que sobresalga por delante, bajo condiciones específicas.",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-036",
+    "nivel": 2,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "¿Es obligatorio el SRI para un menor de 12 años que mide 140 cm?",
+    "opciones": [
+      "Sí.",
+      "No.",
+      "Solo en vías interurbanas."
+    ],
+    "correcta": 1,
+    "explicacion": "La edad no es el criterio, sino la estatura. Superando los 135 cm, no es obligatorio el SRI.",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-037",
+    "nivel": 3,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Si transporta una carga en el techo de su turismo, ¿debe llevar el panel V-20?",
+    "opciones": [
+      "Sí, siempre.",
+      "No, el V-20 solo se usa para salientes traseros.",
+      "Sí, si sobresale por el lateral."
+    ],
+    "correcta": 1,
+    "explicacion": "El panel V-20 es específico para señalar carga que sobresale por la parte posterior del vehículo.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-038",
+    "nivel": 3,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "El SRI debe estar correctamente instalado. ¿Qué documento puede consultar?",
+    "opciones": [
+      "El manual de usuario del vehículo y las instrucciones del fabricante del SRI.",
+      "La tarjeta ITV del vehículo.",
+      "El Código Penal."
+    ],
+    "correcta": 0,
+    "explicacion": "La correcta instalación es vital. Consultar las instrucciones es obligatorio para la seguridad.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-039",
+    "nivel": 4,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Transporta una carga indivisible que sobresale el 15% en un turismo. ¿Es obligatorio el panel V-20?",
+    "opciones": [
+      "No, solo para cargas divisibles.",
+      "Sí, siempre que sobresalga por detrás.",
+      "Solo si sobresale más de 1 metro."
+    ],
+    "correcta": 1,
+    "explicacion": "Toda carga que sobresalga por detrás del turismo, divisible o no, debe llevar el panel V-20.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-040",
+    "nivel": 4,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Un menor de 130 cm puede ir en el asiento delantero si los asientos traseros están ocupados por otros menores con SRI. ¿Es correcto?",
+    "opciones": [
+      "Sí, es la única forma de transportar a tres menores.",
+      "No, debe ir un adulto en el asiento delantero.",
+      "Sí, siempre que sea en vías urbanas."
+    ],
+    "correcta": 0,
+    "explicacion": "Cuando todas las plazas traseras están ocupadas por otros menores con SRI, se permite el uso del delantero.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-041",
+    "nivel": 1,
+    "subtema_id": "T12.2",
+    "tipo": "cloze",
+    "pregunta": "La carga debe estar sujeta de tal manera que no pueda {{c1::desplazarse}} de forma peligrosa.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Una carga mal sujeta puede provocar la pérdida de control del vehículo (RGC art. 14).",
+    "tags": [
+      "nivel::1",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-042",
+    "nivel": 2,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué pasa si transporta más personas de las permitidas en la ITV?",
+    "opciones": [
+      "Nada grave, es solo una falta leve.",
+      "Es una infracción, ya que compromete la seguridad y el seguro.",
+      "Solo es multa si hay un accidente."
+    ],
+    "correcta": 1,
+    "explicacion": "El exceso de pasajeros es una infracción grave que afecta a la seguridad activa y pasiva del vehículo.",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-043",
+    "nivel": 2,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la función principal del panel V-20?",
+    "opciones": [
+      "Adornar el vehículo.",
+      "Advertir a otros conductores de que la carga sobresale por detrás.",
+      "Indicar que el vehículo es de mercancías."
+    ],
+    "correcta": 1,
+    "explicacion": "Su función es meramente de advertencia de peligro por saliente trasero.",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-044",
+    "nivel": 3,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "El cinturón de seguridad, ¿debe usarse también en vías urbanas?",
+    "opciones": [
+      "Sí, en todas las vías.",
+      "No, solo en autopistas y autovías.",
+      "No, en poblado es opcional."
+    ],
+    "correcta": 0,
+    "explicacion": "La obligación de usar el cinturón de seguridad es absoluta, en cualquier vía (RGC art. 117).",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-045",
+    "nivel": 3,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Transporta una carga de 4,10 metros de altura total. ¿Es correcto?",
+    "opciones": [
+      "Sí, si se señaliza con V-20.",
+      "No, supera la altura máxima de 4,00 metros.",
+      "Sí, si se circula a baja velocidad."
+    ],
+    "correcta": 1,
+    "explicacion": "La altura máxima de 4,00 metros es inflexible para todos los vehículos.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-046",
+    "nivel": 4,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Un menor de 135 cm, ¿puede ir sin SRI si el cinturón le queda bien?",
+    "opciones": [
+      "Sí, porque ya mide 135 cm.",
+      "No, debe usar SRI hasta los 135 cm inclusive.",
+      "Solo en el asiento delantero."
+    ],
+    "correcta": 1,
+    "explicacion": "La norma dice igual o inferior a 135 cm, por tanto, a los 135 cm todavía es obligatorio el SRI.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-047",
+    "nivel": 4,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Transporta una carga divisible que sobresale el 11% en un turismo. ¿Es correcto?",
+    "opciones": [
+      "Sí, entra en el margen de seguridad.",
+      "No, el máximo es el 10%.",
+      "Sí, pero debe señalizar con luz roja."
+    ],
+    "correcta": 1,
+    "explicacion": "El límite es el 10% para carga divisible en turismos. El 11% es ilegal.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-048",
+    "nivel": 2,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué es una carga indivisible?",
+    "opciones": [
+      "Aquella que no puede dividirse sin alterar su forma.",
+      "Aquella que pesa más de 500 kg.",
+      "Aquella que ocupa todo el maletero."
+    ],
+    "correcta": 0,
+    "explicacion": "Es el criterio técnico para aplicar los diferentes límites de saliente (10% vs 15%).",
+    "tags": [
+      "nivel::2",
+      "subtema::T12_2"
+    ]
+  },
+  {
+    "id": "T12-049",
+    "nivel": 3,
+    "subtema_id": "T12.1",
+    "tipo": "mcq",
+    "pregunta": "Los pasajeros, ¿pueden viajar en la zona de carga de un turismo?",
+    "opciones": [
+      "Sí, si es un turismo familiar.",
+      "No, solo en los asientos autorizados.",
+      "Sí, si es un viaje corto por ciudad."
+    ],
+    "correcta": 1,
+    "explicacion": "Es una práctica extremadamente peligrosa y prohibida por la normativa de seguridad vial.",
+    "tags": [
+      "nivel::3",
+      "subtema::T12_1"
+    ]
+  },
+  {
+    "id": "T12-050",
+    "nivel": 4,
+    "subtema_id": "T12.2",
+    "tipo": "mcq",
+    "pregunta": "Al cargar un turismo, ¿puede sobresalir la carga por detrás si tapa la luz de freno?",
+    "opciones": [
+      "Sí, si se instala una luz de freno adicional.",
+      "No, en ningún caso.",
+      "Sí, mientras el conductor avise con la mano."
+    ],
+    "correcta": 1,
+    "explicacion": "Es obligatorio que todos los dispositivos de alumbrado y señalización sean perfectamente visibles y operativos.",
+    "tags": [
+      "nivel::4",
+      "subtema::T12_2"
+    ]
+  }
+]

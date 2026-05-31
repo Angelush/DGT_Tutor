@@ -1,0 +1,15 @@
+# Python virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local agent / editor settings
+.claude/
+
+# Build-time resume prompt (contains local filesystem paths)
+RESUME_PROMPT.md
+
+# OS cruft
+.DS_Store
+Thumbs.db

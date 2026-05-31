@@ -1,0 +1,776 @@
+[
+  {
+    "id": "T02-001",
+    "nivel": 1,
+    "subtema_id": "T02.1",
+    "tipo": "cloze",
+    "pregunta": "El permiso de conducir de la clase B autoriza a conducir turismos cuya Masa Máxima Autorizada (MMA) no exceda de {{c1::3500 kg}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La MMA máxima para el permiso B es de 3500 kg. RGCond art. 4.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-002",
+    "nivel": 1,
+    "subtema_id": "T02.1",
+    "tipo": "cloze",
+    "pregunta": "Con el permiso B, el número máximo de personas transportadas, incluido el conductor, no puede ser superior a {{c1::9}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El límite de plazas es de 9, incluido el conductor. RGCond art. 4.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-003",
+    "nivel": 1,
+    "subtema_id": "T02.1",
+    "tipo": "cloze",
+    "pregunta": "El permiso de la clase B permite enganchar un remolque ligero cuya masa no supere los {{c1::750 kg}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Se permite un remolque ligero (hasta 750 kg) siempre con el permiso B. RGCond art. 4.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-004",
+    "nivel": 1,
+    "subtema_id": "T02.1",
+    "tipo": "cloze",
+    "pregunta": "Los conductores noveles deben llevar la placa V-13 (placa L) durante el primer año, es decir, durante {{c1::1 año}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La obligación de llevar la placa L es durante el primer año de vigencia del permiso. RGCond art. 38.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-005",
+    "nivel": 1,
+    "subtema_id": "T02.1",
+    "tipo": "cloze",
+    "pregunta": "La vigencia general del permiso de la clase B es de {{c1::10 años}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La vigencia estándar del permiso B es de 10 años hasta los 65 años de edad.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-006",
+    "nivel": 1,
+    "subtema_id": "T02.2",
+    "tipo": "cloze",
+    "pregunta": "Todo vehículo de motor debe disponer obligatoriamente de Permiso de Circulación y Tarjeta de {{c1::Inspección Técnica (ITV)}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Son los dos documentos técnicos y administrativos obligatorios. LSV art. 59.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-007",
+    "nivel": 1,
+    "subtema_id": "T02.2",
+    "tipo": "cloze",
+    "pregunta": "En caso de venta de un vehículo, el vendedor tiene un plazo de {{c1::10 días}} para comunicarlo a la Jefatura de Tráfico.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Es el plazo administrativo para comunicar la transmisión del vehículo. RD 1507/2008.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-008",
+    "nivel": 1,
+    "subtema_id": "T02.2",
+    "tipo": "cloze",
+    "pregunta": "El comprador de un vehículo tiene un plazo de {{c1::30 días}} para realizar el cambio de titularidad en el Registro de Vehículos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Es el plazo establecido para formalizar el cambio de nombre. RD 1507/2008.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-009",
+    "nivel": 1,
+    "subtema_id": "T02.2",
+    "tipo": "cloze",
+    "pregunta": "El seguro obligatorio de vehículos cubre los daños civiles y personales causados a {{c1::terceros}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El seguro obligatorio no cubre los daños propios del conductor culpable.",
+    "tags": [
+      "nivel::1",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-010",
+    "nivel": 2,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué vehículos autoriza a conducir, principalmente, el permiso de la clase B?",
+    "opciones": [
+      "Turismos y camiones cuya MMA no exceda de 3500 kg.",
+      "Cualquier vehículo de motor sin límite de peso.",
+      "Camiones articulados de gran tonelaje."
+    ],
+    "correcta": 0,
+    "explicacion": "El permiso B limita la MMA del vehículo a 3500 kg. RGCond art. 4.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-011",
+    "nivel": 2,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Un titular del permiso B, ¿puede llevar a 9 personas incluido el conductor?",
+    "opciones": [
+      "No, solo puede llevar 5.",
+      "Sí, el máximo es 9 incluido el conductor.",
+      "Solo si el vehículo es un camión."
+    ],
+    "correcta": 1,
+    "explicacion": "El límite máximo de plazas es de 9 personas incluido el conductor. RGCond art. 4.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-012",
+    "nivel": 2,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Como norma general, ¿qué remolque se puede enganchar a un turismo con el permiso B?",
+    "opciones": [
+      "Un remolque ligero hasta 750 kg.",
+      "Solo remolques de más de 750 kg.",
+      "Ningún tipo de remolque."
+    ],
+    "correcta": 0,
+    "explicacion": "El permiso B autoriza remolques ligeros (hasta 750 kg). RGCond art. 4.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-013",
+    "nivel": 2,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿Durante cuánto tiempo debe llevar la placa L (V-13) un conductor novel?",
+    "opciones": [
+      "Durante los primeros 6 meses.",
+      "Durante el primer año.",
+      "Durante los primeros 2 años."
+    ],
+    "correcta": 1,
+    "explicacion": "La placa L debe llevarse durante el primer año de vigencia del permiso. RGCond art. 38.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-014",
+    "nivel": 2,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Si el permiso de conducir B está vigente, ¿cuál es su plazo de validez general?",
+    "opciones": [
+      "5 años.",
+      "10 años.",
+      "15 años."
+    ],
+    "correcta": 1,
+    "explicacion": "La vigencia general para el permiso B es de 10 años.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-015",
+    "nivel": 2,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué documentos debe llevar obligatoriamente el conductor de un vehículo de motor?",
+    "opciones": [
+      "Solo el carné de conducir.",
+      "Permiso de circulación, tarjeta ITV y seguro obligatorio.",
+      "Solo el seguro del vehículo."
+    ],
+    "correcta": 1,
+    "explicacion": "Son los documentos técnicos y administrativos esenciales para circular. LSV art. 59.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-016",
+    "nivel": 2,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué cubre el seguro obligatorio de responsabilidad civil de suscripción obligatoria?",
+    "opciones": [
+      "Los daños propios del conductor culpable.",
+      "Los daños civiles y personales causados a terceros.",
+      "Los daños al vehículo en caso de robo."
+    ],
+    "correcta": 1,
+    "explicacion": "El seguro obligatorio cubre daños a terceros, no los daños propios del culpable. LSV art. 65.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-017",
+    "nivel": 2,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué consecuencia tiene circular sin seguro obligatorio?",
+    "opciones": [
+      "Solo una multa leve.",
+      "Sanción pecuniaria grave y depósito inmediato del vehículo.",
+      "Aviso al conductor para que lo contrate."
+    ],
+    "correcta": 1,
+    "explicacion": "Circular sin seguro es una infracción grave que conlleva el depósito del vehículo. LSV art. 65.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-018",
+    "nivel": 2,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué plazo tiene el vendedor para comunicar la venta de un vehículo?",
+    "opciones": [
+      "10 días.",
+      "30 días.",
+      "15 días."
+    ],
+    "correcta": 0,
+    "explicacion": "El vendedor tiene 10 días para notificar la transmisión. RD 1507/2008.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-019",
+    "nivel": 2,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué plazo tiene el comprador para realizar el cambio de titularidad?",
+    "opciones": [
+      "10 días.",
+      "20 días.",
+      "30 días."
+    ],
+    "correcta": 2,
+    "explicacion": "El comprador tiene 30 días para realizar el cambio de titularidad. RD 1507/2008.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-020",
+    "nivel": 2,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Con el código armónico 96, ¿cuál es la MMA máxima del conjunto que puede conducir con el permiso B?",
+    "opciones": [
+      "4250 kg.",
+      "3500 kg.",
+      "7500 kg."
+    ],
+    "correcta": 0,
+    "explicacion": "El código 96 permite conjuntos de hasta 4250 kg. RGCond art. 4.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-021",
+    "nivel": 2,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿Es obligatorio llevar la placa L en la parte posterior izquierda?",
+    "opciones": [
+      "Sí, durante el primer año.",
+      "No es obligatorio.",
+      "Solo si el vehículo tiene menos de 2 años."
+    ],
+    "correcta": 0,
+    "explicacion": "Es obligatorio para los conductores noveles durante el primer año. RGCond art. 38.",
+    "tags": [
+      "nivel::2",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-022",
+    "nivel": 3,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Un conductor novel con 8 meses de carné, ¿puede circular sin la placa L?",
+    "opciones": [
+      "Sí, porque ya tiene experiencia.",
+      "No, debe llevarla obligatoriamente durante el primer año.",
+      "Sí, si circula por poblado."
+    ],
+    "correcta": 1,
+    "explicacion": "La placa L es obligatoria durante todo el primer año. RGCond art. 38.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-023",
+    "nivel": 3,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Con el permiso B, ¿puede llevar un remolque no ligero si el conjunto pesa 3200 kg?",
+    "opciones": [
+      "No, nunca puede llevar remolque no ligero.",
+      "Sí, porque el conjunto no supera los 3500 kg.",
+      "No, si supera los 750 kg."
+    ],
+    "correcta": 1,
+    "explicacion": "Es posible llevar un remolque no ligero si la suma no supera los 3500 kg. RGCond art. 4.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-024",
+    "nivel": 3,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Si un conductor novel ha causado un accidente, ¿está obligado a llevar la L?",
+    "opciones": [
+      "No, al ser culpable de un accidente se le retira.",
+      "Sí, la obligación depende de la antigüedad del permiso, no de accidentes.",
+      "Solo si es un accidente grave."
+    ],
+    "correcta": 1,
+    "explicacion": "La obligación de llevar la placa L es independiente de los accidentes causados. RGCond art. 38.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-025",
+    "nivel": 3,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "Ha comprado un vehículo, ¿dispone de plazo ilimitado para hacer el cambio de titularidad?",
+    "opciones": [
+      "Sí.",
+      "No, tiene 30 días.",
+      "No, tiene 10 días."
+    ],
+    "correcta": 1,
+    "explicacion": "El plazo para realizar el cambio de titularidad es de 30 días. RD 1507/2008.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-026",
+    "nivel": 3,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "Si su seguro obligatorio ha caducado, ¿puede seguir circulando hasta renovarlo?",
+    "opciones": [
+      "Sí, si no circula por autopistas.",
+      "No, es obligatorio tenerlo en vigor en todo momento.",
+      "Sí, durante 15 días tras el vencimiento."
+    ],
+    "correcta": 1,
+    "explicacion": "Es obligatorio tener seguro en vigor para circular. LSV art. 65.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-027",
+    "nivel": 3,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿El permiso B permite conducir vehículos especiales no agrícolas?",
+    "opciones": [
+      "Sí, si su velocidad máxima no supera los 40 km/h y su MMA no supera los 3500 kg.",
+      "No, nunca.",
+      "Sí, sin restricciones."
+    ],
+    "correcta": 0,
+    "explicacion": "Los vehículos especiales se rigen por límites de velocidad y masa. RGCond art. 4.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-028",
+    "nivel": 3,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "¿Está el conductor culpable de un accidente cubierto por su propio seguro obligatorio?",
+    "opciones": [
+      "Sí, cubre todos los daños.",
+      "No, el seguro obligatorio no cubre los daños propios.",
+      "Solo si el seguro es a todo riesgo."
+    ],
+    "correcta": 1,
+    "explicacion": "El seguro obligatorio cubre daños a terceros, no los propios del culpable. LSV art. 65.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-029",
+    "nivel": 3,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Un conductor con más de 2 años de carné, ¿debe seguir llevando la placa L?",
+    "opciones": [
+      "Sí, siempre.",
+      "No, solo durante el primer año.",
+      "Sí, hasta que cumpla 25 años."
+    ],
+    "correcta": 1,
+    "explicacion": "La obligación cesa tras el primer año. RGCond art. 38.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-030",
+    "nivel": 3,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿Puede transportar a 10 personas en un vehículo si tiene el permiso B?",
+    "opciones": [
+      "Sí, si el conductor es experto.",
+      "No, el máximo es 9.",
+      "Sí, si el vehículo tiene asientos para todos."
+    ],
+    "correcta": 1,
+    "explicacion": "El permiso B no autoriza vehículos de más de 9 plazas. RGCond art. 4.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-031",
+    "nivel": 3,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Para conducir un conjunto de 4000 kg sin código 96, ¿es suficiente el permiso B?",
+    "opciones": [
+      "Sí.",
+      "No.",
+      "Sí, si el remolque es ligero."
+    ],
+    "correcta": 1,
+    "explicacion": "El límite sin código 96 es 3500 kg. RGCond art. 4.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-032",
+    "nivel": 3,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "¿Es necesario comunicar la compra de un vehículo a la Jefatura de Tráfico?",
+    "opciones": [
+      "No, no es obligatorio.",
+      "Sí, en un plazo de 30 días.",
+      "Sí, en un plazo de 10 días."
+    ],
+    "correcta": 1,
+    "explicacion": "La transferencia debe realizarse en 30 días. RD 1507/2008.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-033",
+    "nivel": 3,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "Si un vehículo es inmovilizado por no tener seguro, ¿es una sanción grave?",
+    "opciones": [
+      "Sí, es una infracción grave.",
+      "No, es una infracción leve.",
+      "No es una sanción."
+    ],
+    "correcta": 0,
+    "explicacion": "Circular sin seguro es grave y conlleva inmovilización. LSV art. 65.",
+    "tags": [
+      "nivel::3",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-034",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Un conductor novel de 20 años que tiene el permiso B desde hace 18 meses, ¿debe llevar la placa L?",
+    "opciones": [
+      "Sí, por ser menor de 21 años.",
+      "No, ha superado el primer año de vigencia del permiso.",
+      "Sí, hasta que alcance los 2 años de antigüedad."
+    ],
+    "correcta": 1,
+    "explicacion": "La placa L es obligatoria durante el primer año (12 meses). RGCond art. 38.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-035",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Con el permiso B, ¿puedo enganchar un remolque no ligero de 1000 kg si la MMA del vehículo tractor es 2000 kg?",
+    "opciones": [
+      "Sí, porque la suma es 3000 kg.",
+      "No, el permiso B solo permite remolques ligeros.",
+      "Sí, porque el remolque es ligero."
+    ],
+    "correcta": 0,
+    "explicacion": "El permiso B permite conjuntos de hasta 3500 kg siempre que el remolque sea superior a 750 kg si la suma no excede 3500. RGCond art. 4.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-036",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "La tasa de alcoholemia reducida para conductores noveles es de 2 años, ¿es el mismo tiempo que se debe llevar la placa L?",
+    "opciones": [
+      "Sí, ambos son 2 años.",
+      "No, la placa L es 1 año.",
+      "Sí, ambos son 1 año."
+    ],
+    "correcta": 1,
+    "explicacion": "La placa L se lleva 1 año, mientras que la tasa de alcoholemia reducida se aplica durante los 2 primeros años. RGCond art. 38.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-037",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si conduce un conjunto de vehículos cuya MMA es 3600 kg con el permiso B, sin código 96?",
+    "opciones": [
+      "Es legal.",
+      "Es una infracción grave.",
+      "Es legal si el remolque es ligero."
+    ],
+    "correcta": 1,
+    "explicacion": "Se requiere permiso B+E o código 96 para superar 3500 kg. RGCond art. 4.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-038",
+    "nivel": 4,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "Al vender el vehículo, si no comunica la venta en 10 días, ¿qué sucede?",
+    "opciones": [
+      "El comprador tiene más plazo.",
+      "Sigue siendo responsable de las sanciones hasta que se haga el cambio.",
+      "La venta es nula."
+    ],
+    "correcta": 1,
+    "explicacion": "La notificación es crucial para eximirse de responsabilidad. RD 1507/2008.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-039",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿El permiso B permite conducir camiones de 4000 kg de MMA?",
+    "opciones": [
+      "Sí.",
+      "No, la MMA máxima es 3500 kg.",
+      "Solo si transportan personas."
+    ],
+    "correcta": 1,
+    "explicacion": "La MMA máxima es 3500 kg. RGCond art. 4.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-040",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Si tiene el permiso B desde hace 14 meses y causa un accidente, ¿está obligado a llevar la placa L?",
+    "opciones": [
+      "Sí, por seguridad.",
+      "No, ya ha cumplido el año de conductor novel.",
+      "Sí, hasta que pasen 2 años."
+    ],
+    "correcta": 1,
+    "explicacion": "La obligación cesa tras 12 meses de antigüedad. RGCond art. 38.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-041",
+    "nivel": 4,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "El seguro obligatorio cubre los daños personales causados a terceros, ¿cubre también los daños al vehículo propio?",
+    "opciones": [
+      "Sí.",
+      "No, solo los daños a terceros.",
+      "Solo si el tercero no tiene seguro."
+    ],
+    "correcta": 1,
+    "explicacion": "El seguro obligatorio es de responsabilidad civil hacia terceros. LSV art. 65.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-042",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿Es correcto afirmar que con el permiso B se puede llevar cualquier remolque siempre que el vehículo tractor no exceda de 3500 kg?",
+    "opciones": [
+      "Sí.",
+      "No, la suma del conjunto tiene límites.",
+      "Sí, siempre que el remolque sea ligero."
+    ],
+    "correcta": 1,
+    "explicacion": "El conjunto tiene límites de MMA, no solo el vehículo tractor. RGCond art. 4.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-043",
+    "nivel": 4,
+    "subtema_id": "T02.2",
+    "tipo": "mcq",
+    "pregunta": "Ante una compra-venta, ¿quién debe realizar el cambio de titularidad?",
+    "opciones": [
+      "El vendedor.",
+      "El comprador.",
+      "Ambos conjuntamente."
+    ],
+    "correcta": 1,
+    "explicacion": "Es responsabilidad del comprador realizar el cambio de nombre. RD 1507/2008.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_2"
+    ]
+  },
+  {
+    "id": "T02-044",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "Un conductor con permiso B, ¿puede conducir un turismo con un remolque no ligero de 1000 kg, siendo la MMA del turismo 2600 kg?",
+    "opciones": [
+      "Sí, la suma es 3600 kg.",
+      "No, la suma es 3600 kg y supera el límite de 3500 kg.",
+      "Sí, porque el turismo no excede 3500 kg."
+    ],
+    "correcta": 1,
+    "explicacion": "El límite de 3500 kg se aplica al conjunto. RGCond art. 4.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  },
+  {
+    "id": "T02-045",
+    "nivel": 4,
+    "subtema_id": "T02.1",
+    "tipo": "mcq",
+    "pregunta": "¿El permiso B permite conducir vehículos para transporte de personas con 10 plazas?",
+    "opciones": [
+      "Sí, siempre que sea turismo.",
+      "No, el máximo es 9.",
+      "Sí, si son escolares."
+    ],
+    "correcta": 1,
+    "explicacion": "El permiso B no autoriza más de 9 plazas. RGCond art. 4.",
+    "tags": [
+      "nivel::4",
+      "subtema::T02_1"
+    ]
+  }
+]

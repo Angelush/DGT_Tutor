@@ -1,0 +1,45 @@
+Manifest rows: 257
+Total candidate titles to probe: 2367
+Estimated API calls: 48
+Resolved URLs: 282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 20/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 40/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 60/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 80/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 100/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 120/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 140/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 160/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  downloaded 180/282
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 4s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+  retry in 8s (HTTP Error 429: Your bot is making too many requests. Please reduce your request)
+
+DONE: resolved=214 missing=43

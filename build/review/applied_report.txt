@@ -1,0 +1,23 @@
+Total flagged: 19
+Applied: 19
+Dropped: 0
+
+  FIXED   T01-001: CONTRADICCION — Los tranvías no son vehículos 'sin motor' (tienen motor eléctrico). Legalmente no tienen la consideración de 'vehículos 
+  FIXED   T01-032: CIFRAS INCORRECTAS — La cifra de 6 km/h se refiere al límite inferior de la velocidad máxima por construcción para que un vehículo sea clasif
+  FIXED   T03-007: AMBIGUEDAD — La expresión 'velocidad máxima permitida es de 60 a 80' es técnicamente incorrecta. Una velocidad máxima es un valor úni
+  FIXED   T06-007: ARTICULO_FALSO — El artículo 22 de la LSV regula el sentido de la circulación, no las sanciones ni la detracción de puntos. La pérdida de
+  FIXED   T06-027: CIFRAS INCORRECTAS — La distancia lateral mínima de 1,5 metros al adelantar fuera de poblado es obligatoria para TODOS los vehículos de dos r
+  FIXED   T09-016: CIFRAS_INCORRECTAS — La luz antiniebla trasera es obligatoria únicamente con lluvia 'muy intensa', no simplemente 'intensa'.
+  FIXED   T09-024: RESPUESTA_CORRECTA — Con 'lluvia intensa' (sin el matiz 'muy') el uso de la luz antiniebla trasera está prohibido porque deslumbra a los cond
+  FIXED   T09-040: RESPUESTA_CORRECTA — La lluvia 'fuerte' (equivalente a intensa) no genera la obligación de usar la luz antiniebla trasera; solo la lluvia 'mu
+  FIXED   T11-037: RESPUESTA CORRECTA — El RGC (arts. 88 y 89) permite expresamente rebasar obstáculos (o vehículos inmovilizados, ciclistas, etc.) invadiendo e
+  FIXED   T13-010: ARTICULO_FALSO — La negativa a someterse a las pruebas de detección está tipificada como delito en el artículo 383 del Código Penal, no e
+  FIXED   T13-035: ARTICULO_FALSO — Cita el artículo 379 del Código Penal para la negativa a las pruebas, cuando el artículo correcto para dicho delito es e
+  FIXED   T13-045: ARTICULO_FALSO — Atribuye la pena por negativa a las pruebas al artículo 379 del Código Penal, siendo el artículo 383 CP el que regula es
+  FIXED   T15-037: CIFRAS_INCORRECTAS — Un turismo de 9 años de antigüedad pertenece al tramo de 4 a 10 años, en el cual la inspección es bienal (cada 2 años). 
+  FIXED   T15-045: RESPUESTA_INCORRECTA — La normativa permite el traslado al taller para la reparación de los defectos graves sin imponer que deba ser el 'más ce
+  FIXED   T16-022: AMBIGUEDAD — La señal luminosa V-16 se coloca en la parte más alta del vehículo (techo), no a una distancia de 50 metros. Esa distanc
+  FIXED   T17-044: CONTRADICCION — En conducción eficiente se debe circular en la marcha más larga posible. Reducir de marcha a 1400 rpm en un diésel para 
+  FIXED   T18-022: RESPUESTA_INCORRECTA — Según el Art. 82.b de la LSV, la responsabilidad por no usar el cinturón recae en el propio pasajero (salvo que sea meno
+  FIXED   T18-032: CIFRAS_INCORRECTAS — Conducir con tasas de alcohol superiores a las permitidas es una infracción MUY GRAVE (Art. 77.c LSV), no 'grave'.
+  FIXED   T18-043: RESPUESTA_INCORRECTA — La normativa establece un límite máximo de detracción de 8 puntos en un solo día por acumulación de infracciones, salvo 

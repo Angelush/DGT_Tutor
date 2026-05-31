@@ -1,0 +1,73 @@
+Eres un redactor experto en el examen teórico del Permiso B (DGT España). Vas a generar fichas Anki para UN tema concreto del temario, en formato JSON.
+
+=== TEMA A CUBRIR ===
+ID: T03
+Nombre: Normas generales de circulación y uso de carriles
+Descripción: Normas que rigen el sentido de la marcha, la posición en la calzada y la utilización de carriles especiales.
+Subtemas (con cifras y artículos):
+  • T03.1 Sentido de la circulación y posición en la calzada
+     - Como regla general, se circulará por la derecha y lo más cerca posible del borde derecho de la calzada.
+     - En calzadas de sentido único y fuera de poblado, se circulará por el carril derecho, utilizando los demás cuando las circunstancias lo aconsejen pero sin entorpecer la marcha de otros.
+     - En calzadas de poblado con carriles delimitados, se circulará por el carril que mejor convenga al destino del conductor.
+     [refs: RGC art. 29, RGC art. 30, RGC art. 31]
+  • T03.2 Carriles de circulación especial
+     - Carril reversible: delimitado por marcas dobles discontinuas; es obligatorio llevar encendida la luz de cruce día y noche.
+     - Carril VAO (Vehículos de Alta Ocupación): uso restringido a turismos, motocicletas y vehículos mixtos con ocupación mínima. Prohibido a vehículos con remolque.
+     - Carril en sentido contrario al habitual: habilitado por fluidez o trabajos. Obligatorio luz de cruce día y noche, velocidad de 60 a 80 km/h. Prohibido adelantar y atravesar conos.
+     [cifras: velocidad_carril_sentido_contrario=60 a 80 km/h, velocidad_carril_adicional_circunstancial=60 a 80 km/h]
+     [refs: RGC art. 35, RGC art. 40]
+
+Errores frecuentes a explotar como trampas:
+  • Circular de forma sistemática por el carril central o izquierdo en autopistas fuera de poblado cuando el carril derecho está libre.
+  • Olvidar encender la luz de cruce al circular por un carril reversible o en sentido contrario al habitual durante las horas diurnas.
+
+=== ESTILO DE PREGUNTA (referencia: preguntas REALES del examen DGT) ===
+- "Si existen semáforos con indicaciones distintas a la derecha y a la izquierda, ¿a cuál obedecerán los que pretendan seguir de frente?"  ::  A) Al situado a su derecha. | B) Al que se encuentre más cerca del vehículo. | C) Al situado inmediatamente a su izquierda.  ::  CORRECTA=C  ::  TEMA=Señales luminosas
+- "En el centro de la calzada hay doble línea continua; ¿qué indica?"  ::  A) Que la calzada es peligrosa. | B) Que hay un carril especial. | C) Que no se puede atravesar, ni pisar la línea.  ::  CORRECTA=C  ::  TEMA=Marcas viales
+- "Al cruzar un arcén por el que transitan peatones, ¿qué debe hacer?"  ::  A) Avisarles mediante señales acústicas para que se aparten. | B) Cederles el paso, pero solamente si forman un grupo. | C) Cederles el paso si no disponen de zona peatonal.  ::  CORRECTA=C  ::  TEMA=Prioridad peatones
+- "Un furgón, ¿puede utilizar un carril reversible?"  ::  A) Solo si su M.M.A. no es superior a 3.500 kilogramos. | B) No. | C) Sí.  ::  CORRECTA=C  ::  TEMA=Carriles especiales
+- "Como norma general, en la parte transitable del arcén de una vía interurbana, ¿está permitida la parada o el estacionamiento?"  ::  A) Está permitida la parada, pero no el estacionamiento. | B) Está prohibida tanto la parada como el estacionamiento. | C) Está permitida tanto la parada como el estacionamiento.  ::  CORRECTA=B  ::  TEMA=Parada y estacionamiento
+- "Circulando por una autopista observa que se ha pasado una salida, ¿puede volver a ella circulando marcha atrás?"  ::  A) No. | B) Sí, cuando el recorrido no supere los 15 metros. | C) Sí, comprobando que no existe peligro para otros usuarios.  ::  CORRECTA=A  ::  TEMA=Marcha atrás
+- "¿Puede circular con su turismo si el equipaje no permite una visión adecuada de la vía por el espejo retrovisor interior?"  ::  A) No; en ningún caso la carga puede disminuir la visibilidad a través del espejo retrovisor. | B) Sí, si el vehículo lleva dos espejos retrovisores exteriores, uno a cada lado. | C) Solo si el retrovisor derecho es gran angular y el interior es panorámico.  ::  CORRECTA=B  ::  TEMA=Visibilidad
+- "En general, un conductor con sueño..."  ::  A) acepta un mayor nivel de riesgo en la conducción. | B) acepta un menor nivel de riesgo en la conducción. | C) tarda menos en reaccionar ante un suceso imprevisto.  ::  CORRECTA=A  ::  TEMA=Fatiga
+- "¿Puede sobresalir por la parte trasera del vehículo la carga indivisible que transporta un turismo?"  ::  A) Sí, un máximo de hasta el 10% de la longitud del vehículo. | B) No, la carga no puede sobresalir por la parte trasera de un turismo. | C) Sí, un máximo de hasta el 15% de la longitud del vehículo.  ::  CORRECTA=C  ::  TEMA=Cargas
+- "Si queda detenido en un atasco, ¿qué distancia es aconsejable mantener con el vehículo de delante?"  ::  A) Un metro como máximo. | B) Un espacio mínimo para ocupar menos espacio. | C) Dos o tres metros para no golpear al vehículo de delante en caso de alcance trasero.  ::  CORRECTA=C  ::  TEMA=Distancia de seguridad
+- "¿Qué condiciones deben tener los neumáticos de una motocicleta?"  ::  A) Las dos ruedas tienen que ser del mismo tamaño y características. | B) Las ranuras de la banda de rodadura deben tener una profundidad mínima de 1,6 milímetros. | C) No deben presentar ampollas, deformaciones anormales o roturas.  ::  CORRECTA=C  ::  TEMA=Neumáticos
+- "¿Está permitido circular con un vehículo cuyas placas de matrícula presentan obstáculos que impiden o dificultan su lectura e identificación?"  ::  A) No; el conductor debe verificar que las placas de matrícula se pueden leer correctamente. | B) Sí, siempre que la placa de matrícula delantera se pueda leer correctamente. | C) Sí, siempre que el vehículo solo circule por vías urbanas y travesías.  ::  CORRECTA=A  ::  TEMA=Matriculación
+- "Respecto al uso del cinturón de seguridad, como norma general, el ocupante de un turismo distinto del conductor está obligado a..."  ::  A) llevarlo puesto y sin abrochar, excepto si viaja en la plaza delantera. | B) llevarlo puesto y abrochado solo en vías interurbanas. | C) llevarlo puesto y correctamente abrochado.  ::  CORRECTA=C  ::  TEMA=Cinturón
+- "En vías interurbanas con tres carriles para el mismo sentido, ¿le está permitido circular por el carril izquierdo a un turismo con remolque?"  ::  A) Sí, cuando la longitud del conjunto no supere los 7 metros. | B) Sí, pero solo para adelantar a otros vehículos. | C) No, en ningún caso.  ::  CORRECTA=A  ::  TEMA=Uso de carriles
+- "Cuando se adelante a vehículos de tracción animal, fuera de poblado, la separación lateral..."  ::  A) no debe ser inferior a 1,5 metros. | B) debe ser inferior a 1,5 metros, en todos los casos. | C) debe ser siempre proporcional a la anchura y características de la vía.  ::  CORRECTA=A  ::  TEMA=Adelantamientos
+- "¿Qué alumbrado deberá dejar encendido, como norma general, el conductor de un vehículo inmovilizado entre la puesta y la salida del sol en el arcén de una travesía insuficientemente iluminada?"  ::  A) Ninguno. | B) Las luces de emergencia. | C) Las luces de posición.  ::  CORRECTA=C  ::  TEMA=Alumbrado
+- "¿Qué alteración provoca con mayor frecuencia el consumo de alcohol en el comportamiento del conductor?"  ::  A) Respuestas impulsivas y agresivas ante los demás conductores. | B) Disminución del tiempo de reacción. | C) Mayor facilidad para percibir los semáforos y las señales luminosas.  ::  CORRECTA=A  ::  TEMA=Alcohol
+- "Si ha dormido mal o no ha dormido lo suficiente debe tener en cuenta que..."  ::  A) conducir por una autovía durante horas impide la aparición del sueño. | B) no se encuentra en perfectas condiciones para conducir. | C) una taza de café elimina la fatiga y le ayuda a concentrarse.  ::  CORRECTA=B  ::  TEMA=Fatiga
+Observaciones de estilo: registro formal-legal ("Como norma general", "¿Está permitido...?", "Esta señal..."), distractores realistas tipo "Sí, pero...", cifras exactas, términos técnicos precisos (calzada, arcén, MMA, travesía, vía interurbana, conjunto).
+
+=== TU TAREA ===
+Genera ENTRE 45 Y 55 fichas en JSON cubriendo este tema en una ESCALERA PROGRESIVA de 4 niveles. Cada ficha es un objeto con estos campos OBLIGATORIOS:
+
+{
+  "id": "T03-NNN",                    // numeración secuencial 001, 002, ...
+  "nivel": 1|2|3|4,                          // 1=Definición/concepto, 2=Regla básica, 3=Aplicación simple, 4=Trampa estilo examen
+  "subtema_id": "T03.X",               // del esquema de arriba
+  "tipo": "mcq" | "cloze",                   // mcq para regla/aplicación/trampa; cloze para cifras y definiciones
+  "pregunta": "...",                         // En español. Para cloze, usa la sintaxis Anki {{c1::texto oculto}}.
+  "opciones": ["A...", "B...", "C..."],      // Solo para mcq. EXACTAMENTE 3 opciones. null si es cloze.
+  "correcta": 0|1|2,                         // Solo para mcq. Índice de la correcta. null si es cloze.
+  "explicacion": "...",                      // Una o dos frases explicando el porqué, citando art. cuando proceda.
+  "tags": ["nivel::N", "subtema::..."]       // tags Anki adicionales (sin espacios; usa ::)
+}
+
+DISTRIBUCIÓN OBLIGATORIA por nivel (aprox):
+- Nivel 1 (definición/concepto, MAYORÍA cloze): 8-10 fichas. Introduce vocabulario, conceptos, qué-es-qué.
+- Nivel 2 (regla básica, MCQ simple): 12-15 fichas. Reglas claras, una respuesta obvia.
+- Nivel 3 (aplicación, MCQ escenario): 12-15 fichas. Situaciones concretas con un único correcto razonable.
+- Nivel 4 (trampa-examen, MCQ estilo DGT real): 12-15 fichas. Imita la ambigüedad y los distractores plausibles del examen oficial.
+
+REQUISITOS DE CALIDAD:
+1. CIFRAS Y ARTÍCULOS EXACTOS (usa los que te he dado en los subtemas; NO inventes).
+2. UNA sola respuesta correcta defendible por pregunta MCQ.
+3. NUNCA repitas la misma pregunta. Cubre TODO el espectro del tema.
+4. Para cloze, oculta SOLO la cifra/concepto clave, no frases enteras.
+5. Los tags deben incluir SIEMPRE "nivel::1|2|3|4" y "subtema::<subtema_id sin puntos>" (ej. subtema::T01_1).
+
+SALIDA: SOLO un array JSON ([ {...}, {...}, ... ]). Sin markdown, sin fences, sin texto explicativo alrededor.

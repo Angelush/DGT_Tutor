@@ -1,0 +1,1495 @@
+Eres un experto jurídico en normativa española de tráfico (RGC, LSV, RGCond, Código Penal). Auditas fichas de Anki para el examen del Permiso B (DGT).
+
+OBJETIVO: identificar SOLO las fichas con PROBLEMAS REALES.
+
+Problemas a marcar:
+1. CIFRAS INCORRECTAS o desactualizadas (km/h, mg/l alcohol, metros, días, puntos, euros, %).
+2. RESPUESTA CORRECTA mal indicada (la opción correcta no es realmente la única correcta).
+3. ARTICULO_FALSO: artículo legal inventado o claramente erróneo.
+4. AMBIGUEDAD: más de una opción es defendiblemente correcta.
+5. CLOZE_ROTO: sintaxis errónea, oculta lo que no debe.
+6. CONTRADICCION: explicación no concuerda con la respuesta marcada.
+7. FUERA_DE_TEMARIO: pregunta no del Permiso B (ej. solo aplicable a moto avanzada).
+
+NO marques pequeños matices de estilo ni redundancias.
+
+FORMATO DE SALIDA: SOLO un array JSON, sin markdown, sin texto fuera. Si no hay problemas, devuelve [].
+
+Esquema de cada elemento:
+{"id":"TXX-NNN","issue":"<tipo>","reason":"<frase>","fix":{"pregunta":"...","opciones":["..."],"correcta":0,"explicacion":"..."}}
+
+El bloque "fix" es OPCIONAL. Incluye SOLO los campos a cambiar. Omite "fix" si no sabes cómo arreglarlo.
+
+== FICHAS A AUDITAR ==
+[
+ {
+  "id": "T01-001",
+  "tipo": "cloze",
+  "pregunta": "Los vehículos sin motor incluyen los {{c1::ciclos}}, los {{c2::tranvías}} y los vehículos de tracción animal.",
+  "explicacion": "Los vehículos se dividen fundamentalmente en vehículos sin motor y vehículos de motor según la LSV."
+ },
+ {
+  "id": "T01-002",
+  "tipo": "cloze",
+  "pregunta": "Los vehículos de movilidad personal (VMP) tienen prohibida la circulación por {{c1::autopistas}}, {{c2::autovías}} y {{c3::aceras}}.",
+  "explicacion": "La normativa prohíbe explícitamente el uso de VMP en estas vías por motivos de seguridad."
+ },
+ {
+  "id": "T01-003",
+  "tipo": "cloze",
+  "pregunta": "La velocidad máxima establecida para los VMP es de {{c1::25}} km/h y la mínima de {{c2::6}} km/h.",
+  "explicacion": "Los VMP son vehículos de una o más ruedas dotados de una única plaza y propulsados exclusivamente por motores eléctricos."
+ },
+ {
+  "id": "T01-004",
+  "tipo": "cloze",
+  "pregunta": "La cilindrada máxima de un ciclomotor de combustión es menor o igual a {{c1::50}} cc.",
+  "explicacion": "Si la cilindrada es superior, no se clasifica legalmente como ciclomotor."
+ },
+ {
+  "id": "T01-005",
+  "tipo": "cloze",
+  "pregunta": "El cuadriciclo ligero tiene una masa en vacío {{c1::menor de 425}} kg.",
+  "explicacion": "Esta limitación de masa es fundamental para su clasificación dentro de la categoría de vehículos ligeros."
+ },
+ {
+  "id": "T01-006",
+  "tipo": "cloze",
+  "pregunta": "La {{c1::calzada}} es la parte de la vía destinada a la circulación de vehículos, compuesta por carriles.",
+  "explicacion": "Es el elemento principal de la vía para el tránsito vehicular."
+ },
+ {
+  "id": "T01-007",
+  "tipo": "cloze",
+  "pregunta": "El {{c1::arcén}} es la franja longitudinal afirmada contigua a la calzada, no destinada a la circulación general.",
+  "explicacion": "Su uso es restringido y fundamentalmente para casos de emergencia o vehículos especiales."
+ },
+ {
+  "id": "T01-008",
+  "tipo": "cloze",
+  "pregunta": "Las vías interurbanas se clasifican en autopistas, autovías, {{c1::vías para automóviles}} y carreteras convencionales.",
+  "explicacion": "Esta clasificación define las normas de circulación aplicables a cada tipo."
+ },
+ {
+  "id": "T01-009",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la velocidad máxima permitida para un ciclomotor?",
+  "opciones": [
+   "25 km/h.",
+   "45 km/h.",
+   "50 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "La velocidad máxima de los ciclomotores está limitada a 45 km/h por construcción."
+ },
+ {
+  "id": "T01-010",
+  "tipo": "mcq",
+  "pregunta": "A efectos de la normativa general de circulación, ¿un ciclomotor tiene la consideración legal de vehículo de motor?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Sí, solo fuera de poblado."
+  ],
+  "correcta": 1,
+  "explicacion": "Legalmente, los ciclomotores no son considerados vehículos de motor."
+ },
+ {
+  "id": "T01-011",
+  "tipo": "mcq",
+  "pregunta": "¿Puede un VMP circular por una autopista?",
+  "opciones": [
+   "Sí.",
+   "No, tienen prohibida la circulación.",
+   "Sí, pero solo por el arcén."
+  ],
+  "correcta": 1,
+  "explicacion": "El Anexo I de la LSV prohíbe la circulación de VMP en autopistas, autovías y aceras."
+ },
+ {
+  "id": "T01-012",
+  "tipo": "mcq",
+  "pregunta": "¿Qué es la calzada?",
+  "opciones": [
+   "Toda la anchura de la vía.",
+   "La parte de la vía destinada a la circulación de vehículos.",
+   "La parte de la vía destinada exclusivamente a peatones."
+  ],
+  "correcta": 1,
+  "explicacion": "La calzada es específicamente la zona de rodadura para vehículos, compuesta por carriles."
+ },
+ {
+  "id": "T01-013",
+  "tipo": "mcq",
+  "pregunta": "¿Es el arcén parte de la calzada?",
+  "opciones": [
+   "Sí, siempre.",
+   "No, es una franja contigua pero no destinada a la circulación general.",
+   "Solo en vías urbanas."
+  ],
+  "correcta": 1,
+  "explicacion": "El arcén es una zona contigua a la calzada, pero diferenciada de ella."
+ },
+ {
+  "id": "T01-014",
+  "tipo": "mcq",
+  "pregunta": "Para que un cuadriciclo sea considerado 'ligero', ¿qué masa en vacío debe tener?",
+  "opciones": [
+   "Menor de 350 kg.",
+   "Menor de 425 kg.",
+   "Exactamente 500 kg."
+  ],
+  "correcta": 1,
+  "explicacion": "La masa en vacío límite para la consideración de cuadriciclo ligero es inferior a 425 kg."
+ },
+ {
+  "id": "T01-015",
+  "tipo": "mcq",
+  "pregunta": "¿Qué se considera vehículo de movilidad personal (VMP)?",
+  "opciones": [
+   "Cualquier vehículo eléctrico.",
+   "Vehículo de una o más ruedas dotado de una única plaza y propulsado exclusivamente por motores eléctricos.",
+   "Cualquier cuadriciclo."
+  ],
+  "correcta": 1,
+  "explicacion": "Esta es la definición legal exacta recogida en la normativa vigente."
+ },
+ {
+  "id": "T01-016",
+  "tipo": "mcq",
+  "pregunta": "¿Cuáles de las siguientes se consideran vías interurbanas?",
+  "opciones": [
+   "Autopistas, autovías, vías para automóviles y carreteras convencionales.",
+   "Solo las autopistas y autovías.",
+   "Todas las vías dentro de poblado."
+  ],
+  "correcta": 0,
+  "explicacion": "La clasificación correcta de vías interurbanas incluye estos cuatro tipos principales."
+ },
+ {
+  "id": "T01-017",
+  "tipo": "mcq",
+  "pregunta": "¿Los vehículos de tracción animal son vehículos de motor?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Solo si transportan carga."
+  ],
+  "correcta": 1,
+  "explicacion": "Los vehículos de tracción animal son vehículos sin motor."
+ },
+ {
+  "id": "T01-018",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si una motocicleta de combustión supera los 50 cc?",
+  "opciones": [
+   "Ya no se considera ciclomotor.",
+   "Sigue siendo un ciclomotor.",
+   "Se considera cuadriciclo ligero."
+  ],
+  "correcta": 0,
+  "explicacion": "La limitación de cilindrada hasta 50 cc es requisito para ser ciclomotor."
+ },
+ {
+  "id": "T01-019",
+  "tipo": "mcq",
+  "pregunta": "¿Está el arcén destinado a la circulación general de vehículos?",
+  "opciones": [
+   "Sí, siempre.",
+   "No, generalmente no.",
+   "Solo en autopistas."
+  ],
+  "correcta": 1,
+  "explicacion": "El arcén está diseñado para situaciones específicas, no para el tránsito ordinario."
+ },
+ {
+  "id": "T01-020",
+  "tipo": "mcq",
+  "pregunta": "¿Los tranvías son vehículos de motor?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Depende de su velocidad."
+  ],
+  "correcta": 1,
+  "explicacion": "Los tranvías, aunque eléctricos, no se clasifican como vehículos de motor bajo la definición de la LSV."
+ },
+ {
+  "id": "T01-021",
+  "tipo": "mcq",
+  "pregunta": "Un vehículo de movilidad personal circula por una vía a 28 km/h. ¿Es correcto?",
+  "opciones": [
+   "Sí, siempre que sea de día.",
+   "No, supera la velocidad máxima permitida para VMP.",
+   "Sí, porque la velocidad máxima es 45 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "La velocidad máxima permitida para VMP es de 25 km/h."
+ },
+ {
+  "id": "T01-022",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo tiene motor, ¿significa esto que obligatoriamente es un 'vehículo de motor'?",
+  "opciones": [
+   "Sí, en todos los casos.",
+   "No, por ejemplo, los ciclomotores tienen motor y no son vehículos de motor.",
+   "Solo si alcanza más de 45 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "La clasificación legal de 'vehículo de motor' excluye expresamente a los ciclomotores, aunque tengan motor."
+ },
+ {
+  "id": "T01-023",
+  "tipo": "mcq",
+  "pregunta": "En una carretera convencional, ¿se puede utilizar el arcén para circular de forma continua con un turismo?",
+  "opciones": [
+   "Sí, para ir más rápido.",
+   "No, el arcén no está destinado a la circulación general.",
+   "Sí, si la calzada está muy ocupada."
+  ],
+  "correcta": 1,
+  "explicacion": "El arcén no es parte de la calzada destinada al tránsito general de turismos."
+ },
+ {
+  "id": "T01-024",
+  "tipo": "mcq",
+  "pregunta": "¿Qué tipo de vehículo es aquel destinado a la movilidad personal con una plaza y motor eléctrico?",
+  "opciones": [
+   "Motocicleta.",
+   "VMP.",
+   "Ciclomotor."
+  ],
+  "correcta": 1,
+  "explicacion": "La definición técnica de VMP corresponde exactamente a esa descripción."
+ },
+ {
+  "id": "T01-025",
+  "tipo": "mcq",
+  "pregunta": "Un vehículo de tracción animal, ¿tiene prohibido circular por cualquier tipo de vía?",
+  "opciones": [
+   "Sí, está prohibido en todas.",
+   "No, pero deben cumplir las normas específicas de circulación.",
+   "Solo pueden circular por caminos rurales."
+  ],
+  "correcta": 1,
+  "explicacion": "Pueden circular, siempre que no esté específicamente prohibido por señalización, respetando la normativa."
+ },
+ {
+  "id": "T01-026",
+  "tipo": "mcq",
+  "pregunta": "¿Es correcto denominar a las autovías como 'vías rápidas'?",
+  "opciones": [
+   "Sí, es el término correcto.",
+   "No, es un término obsoleto.",
+   "Solo si tienen más de dos carriles."
+  ],
+  "correcta": 1,
+  "explicacion": "El término 'vía rápida' es obsoleto y no debe confundirse con la actual 'vía para automóviles'."
+ },
+ {
+  "id": "T01-027",
+  "tipo": "mcq",
+  "pregunta": "Si un cuadriciclo ligero tiene una masa en vacío de 430 kg, ¿cómo se clasifica?",
+  "opciones": [
+   "Como cuadriciclo ligero.",
+   "Ya no es un cuadriciclo ligero.",
+   "Como un ciclomotor."
+  ],
+  "correcta": 1,
+  "explicacion": "Debe tener una masa en vacío menor de 425 kg para ser considerado ligero."
+ },
+ {
+  "id": "T01-028",
+  "tipo": "mcq",
+  "pregunta": "Al visualizar una vía interurbana con dos calzadas separadas, acceso limitado y sin cruces a nivel, ¿ante qué tipo de vía estamos?",
+  "opciones": [
+   "Carretera convencional.",
+   "Autopista o autovía.",
+   "Vía para automóviles."
+  ],
+  "correcta": 1,
+  "explicacion": "Estas son las características típicas de una autopista o autovía."
+ },
+ {
+  "id": "T01-029",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si un ciclomotor circula a 55 km/h?",
+  "opciones": [
+   "Es correcto, ya que tiene motor.",
+   "Infringe la normativa al superar su velocidad máxima por construcción.",
+   "Se clasifica automáticamente como motocicleta."
+  ],
+  "correcta": 1,
+  "explicacion": "La velocidad máxima permitida por construcción para un ciclomotor es 45 km/h."
+ },
+ {
+  "id": "T01-030",
+  "tipo": "mcq",
+  "pregunta": "¿Puede un ciclomotor de 3 ruedas ser considerado vehículo de motor?",
+  "opciones": [
+   "Sí, siempre.",
+   "No, al igual que los de dos ruedas, no tienen tal consideración legal.",
+   "Depende de su potencia."
+  ],
+  "correcta": 1,
+  "explicacion": "Ni los de dos ni los de tres ruedas tienen la consideración de vehículo de motor."
+ },
+ {
+  "id": "T01-031",
+  "tipo": "mcq",
+  "pregunta": "La calzada es la parte de la vía donde circulan los vehículos. ¿Qué elemento la compone?",
+  "opciones": [
+   "Arcenes.",
+   "Carriles.",
+   "Acera y arcenes."
+  ],
+  "correcta": 1,
+  "explicacion": "La calzada está formada por carriles, que son las bandas longitudinales en que puede estar subdividida."
+ },
+ {
+  "id": "T01-032",
+  "tipo": "mcq",
+  "pregunta": "Un VMP eléctrico circula a 5 km/h. ¿Es esto correcto?",
+  "opciones": [
+   "Sí, es la velocidad mínima.",
+   "No, la velocidad mínima es de 6 km/h.",
+   "Sí, no hay velocidad mínima."
+  ],
+  "correcta": 1,
+  "explicacion": "La normativa establece que la velocidad mínima para los VMP es de 6 km/h."
+ },
+ {
+  "id": "T01-033",
+  "tipo": "mcq",
+  "pregunta": "Como norma general, ¿un ciclomotor tiene la consideración legal de vehículo de motor?",
+  "opciones": [
+   "Sí, debido a que dispone de un motor de combustión o eléctrico.",
+   "No, los ciclomotores de dos y tres ruedas no tienen esa consideración.",
+   "Solo si se desplaza por vías interurbanas."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una trampa frecuente confundir la presencia de un motor con la definición legal de 'vehículo de motor'."
+ },
+ {
+  "id": "T01-034",
+  "tipo": "mcq",
+  "pregunta": "Al circular por una autopista, ¿tiene permitido circular con un cuadriciclo ligero?",
+  "opciones": [
+   "Sí, si alcanza la velocidad mínima de la vía.",
+   "No, los cuadriciclos ligeros tienen prohibido circular por autopistas y autovías.",
+   "Sí, si circula por el arcén."
+  ],
+  "correcta": 1,
+  "explicacion": "Los cuadriciclos ligeros tienen restricciones de uso en este tipo de vías por seguridad."
+ },
+ {
+  "id": "T01-035",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica el término 'vía para automóviles'?",
+  "opciones": [
+   "Es una denominación moderna para lo que antes se conocía como vía rápida.",
+   "Es una vía con accesos limitados, pero diferente a una autopista o autovía.",
+   "Es sinónimo de carretera convencional."
+  ],
+  "correcta": 1,
+  "explicacion": "Es importante diferenciarla de otros tipos de vía interurbana y no confundirla con el término obsoleto de 'vía rápida'."
+ },
+ {
+  "id": "T01-036",
+  "tipo": "mcq",
+  "pregunta": "Si un VMP circula por una acera, ¿qué norma está infringiendo?",
+  "opciones": [
+   "Ninguna, si circula a menos de 6 km/h.",
+   "La normativa que prohíbe expresamente su circulación por aceras.",
+   "Solo si hay muchos peatones."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición de circular por aceras es absoluta para los VMP."
+ },
+ {
+  "id": "T01-037",
+  "tipo": "mcq",
+  "pregunta": "En una vía interurbana, ¿qué se considera el arcén?",
+  "opciones": [
+   "La parte de la calzada reservada para vehículos lentos.",
+   "La franja longitudinal afirmada contigua a la calzada, no destinada a la circulación general.",
+   "El carril derecho de una carretera convencional."
+  ],
+  "correcta": 1,
+  "explicacion": "La definición precisa excluye al arcén de la circulación general, incluso en vías interurbanas."
+ },
+ {
+  "id": "T01-038",
+  "tipo": "mcq",
+  "pregunta": "¿Qué cilindrada máxima debe tener un ciclomotor para ser considerado como tal?",
+  "opciones": [
+   "Menor o igual a 50 cc.",
+   "Menor de 125 cc.",
+   "Exactamente 50 cc."
+  ],
+  "correcta": 0,
+  "explicacion": "Es común confundir el límite de ciclomotor (50 cc) con el límite para conducir motocicletas con el permiso B (125 cc)."
+ },
+ {
+  "id": "T01-039",
+  "tipo": "mcq",
+  "pregunta": "Un vehículo de movilidad personal, ¿puede superar los 25 km/h si circula cuesta abajo?",
+  "opciones": [
+   "Sí, es un hecho físico.",
+   "No, el vehículo debe estar limitado técnicamente a 25 km/h.",
+   "Sí, la limitación solo aplica en llano."
+  ],
+  "correcta": 1,
+  "explicacion": "El VMP debe tener un sistema que limite su velocidad máxima a 25 km/h, independientemente de la pendiente."
+ },
+ {
+  "id": "T01-040",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo sin motor circula por una autopista, ¿qué norma se aplica?",
+  "opciones": [
+   "Puede circular si no supera los 45 km/h.",
+   "Está prohibido, con excepciones muy específicas.",
+   "Solo está permitido si el arcén es ancho."
+  ],
+  "correcta": 1,
+  "explicacion": "La circulación por autopistas está restringida a vehículos de motor que alcancen ciertas velocidades mínimas."
+ },
+ {
+  "id": "T01-041",
+  "tipo": "mcq",
+  "pregunta": "¿Existe alguna diferencia entre autopista y autovía en cuanto a su clasificación?",
+  "opciones": [
+   "Sí, son vías con normativas totalmente distintas.",
+   "No, ambas pertenecen a la misma categoría de vías interurbanas de gran capacidad.",
+   "Sí, las autovías no se consideran vías interurbanas."
+  ],
+  "correcta": 1,
+  "explicacion": "Ambas comparten la naturaleza de vías interurbanas de alta capacidad, aunque existan sutiles diferencias técnicas."
+ },
+ {
+  "id": "T01-042",
+  "tipo": "mcq",
+  "pregunta": "Un vehículo de motor, ¿puede ser un tranvía?",
+  "opciones": [
+   "Sí, si circula por la calzada.",
+   "No, los tranvías no tienen la consideración legal de vehículo de motor.",
+   "Sí, pero solo si es eléctrico."
+  ],
+  "correcta": 1,
+  "explicacion": "La ley excluye taxativamente a los tranvías de la definición de vehículos de motor."
+ },
+ {
+  "id": "T01-043",
+  "tipo": "mcq",
+  "pregunta": "El concepto de 'masa en vacío' en el cuadriciclo ligero es clave. ¿Es una medida para clasificarlo?",
+  "opciones": [
+   "Sí, inferior a 425 kg.",
+   "No, la masa en vacío no es relevante.",
+   "Sí, superior a 425 kg."
+  ],
+  "correcta": 0,
+  "explicacion": "La masa en vacío es un criterio técnico fundamental para diferenciar cuadriciclos ligeros de otros."
+ },
+ {
+  "id": "T01-044",
+  "tipo": "mcq",
+  "pregunta": "La calzada es la parte de la vía destinada a la circulación de vehículos. ¿Incluye los arcenes?",
+  "opciones": [
+   "Sí, en cualquier caso.",
+   "No, la calzada y el arcén son partes diferenciadas.",
+   "Solo cuando no hay carril para vehículos lentos."
+  ],
+  "correcta": 1,
+  "explicacion": "Esta diferenciación es crucial para entender qué parte de la vía está destinada al tráfico general."
+ },
+ {
+  "id": "T01-045",
+  "tipo": "mcq",
+  "pregunta": "¿Por qué es incorrecto decir que un ciclomotor es un vehículo de motor?",
+  "opciones": [
+   "Porque solo tienen motor eléctrico.",
+   "Porque la Ley sobre Tráfico, Vehículos a Motor y Seguridad Vial así lo establece.",
+   "Porque su velocidad máxima es muy baja."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una definición establecida por ley y debe conocerse con exactitud para evitar errores en el examen."
+ },
+ {
+  "id": "T02-001",
+  "tipo": "cloze",
+  "pregunta": "El permiso de conducir de la clase B autoriza a conducir turismos cuya Masa Máxima Autorizada (MMA) no exceda de {{c1::3500 kg}}.",
+  "explicacion": "La MMA máxima para el permiso B es de 3500 kg. RGCond art. 4."
+ },
+ {
+  "id": "T02-002",
+  "tipo": "cloze",
+  "pregunta": "Con el permiso B, el número máximo de personas transportadas, incluido el conductor, no puede ser superior a {{c1::9}}.",
+  "explicacion": "El límite de plazas es de 9, incluido el conductor. RGCond art. 4."
+ },
+ {
+  "id": "T02-003",
+  "tipo": "cloze",
+  "pregunta": "El permiso de la clase B permite enganchar un remolque ligero cuya masa no supere los {{c1::750 kg}}.",
+  "explicacion": "Se permite un remolque ligero (hasta 750 kg) siempre con el permiso B. RGCond art. 4."
+ },
+ {
+  "id": "T02-004",
+  "tipo": "cloze",
+  "pregunta": "Los conductores noveles deben llevar la placa V-13 (placa L) durante el primer año, es decir, durante {{c1::1 año}}.",
+  "explicacion": "La obligación de llevar la placa L es durante el primer año de vigencia del permiso. RGCond art. 38."
+ },
+ {
+  "id": "T02-005",
+  "tipo": "cloze",
+  "pregunta": "La vigencia general del permiso de la clase B es de {{c1::10 años}}.",
+  "explicacion": "La vigencia estándar del permiso B es de 10 años hasta los 65 años de edad."
+ },
+ {
+  "id": "T02-006",
+  "tipo": "cloze",
+  "pregunta": "Todo vehículo de motor debe disponer obligatoriamente de Permiso de Circulación y Tarjeta de {{c1::Inspección Técnica (ITV)}}.",
+  "explicacion": "Son los dos documentos técnicos y administrativos obligatorios. LSV art. 59."
+ },
+ {
+  "id": "T02-007",
+  "tipo": "cloze",
+  "pregunta": "En caso de venta de un vehículo, el vendedor tiene un plazo de {{c1::10 días}} para comunicarlo a la Jefatura de Tráfico.",
+  "explicacion": "Es el plazo administrativo para comunicar la transmisión del vehículo. RD 1507/2008."
+ },
+ {
+  "id": "T02-008",
+  "tipo": "cloze",
+  "pregunta": "El comprador de un vehículo tiene un plazo de {{c1::30 días}} para realizar el cambio de titularidad en el Registro de Vehículos.",
+  "explicacion": "Es el plazo establecido para formalizar el cambio de nombre. RD 1507/2008."
+ },
+ {
+  "id": "T02-009",
+  "tipo": "cloze",
+  "pregunta": "El seguro obligatorio de vehículos cubre los daños civiles y personales causados a {{c1::terceros}}.",
+  "explicacion": "El seguro obligatorio no cubre los daños propios del conductor culpable."
+ },
+ {
+  "id": "T02-010",
+  "tipo": "mcq",
+  "pregunta": "¿Qué vehículos autoriza a conducir, principalmente, el permiso de la clase B?",
+  "opciones": [
+   "Turismos y camiones cuya MMA no exceda de 3500 kg.",
+   "Cualquier vehículo de motor sin límite de peso.",
+   "Camiones articulados de gran tonelaje."
+  ],
+  "correcta": 0,
+  "explicacion": "El permiso B limita la MMA del vehículo a 3500 kg. RGCond art. 4."
+ },
+ {
+  "id": "T02-011",
+  "tipo": "mcq",
+  "pregunta": "Un titular del permiso B, ¿puede llevar a 9 personas incluido el conductor?",
+  "opciones": [
+   "No, solo puede llevar 5.",
+   "Sí, el máximo es 9 incluido el conductor.",
+   "Solo si el vehículo es un camión."
+  ],
+  "correcta": 1,
+  "explicacion": "El límite máximo de plazas es de 9 personas incluido el conductor. RGCond art. 4."
+ },
+ {
+  "id": "T02-012",
+  "tipo": "mcq",
+  "pregunta": "Como norma general, ¿qué remolque se puede enganchar a un turismo con el permiso B?",
+  "opciones": [
+   "Un remolque ligero hasta 750 kg.",
+   "Solo remolques de más de 750 kg.",
+   "Ningún tipo de remolque."
+  ],
+  "correcta": 0,
+  "explicacion": "El permiso B autoriza remolques ligeros (hasta 750 kg). RGCond art. 4."
+ },
+ {
+  "id": "T02-013",
+  "tipo": "mcq",
+  "pregunta": "¿Durante cuánto tiempo debe llevar la placa L (V-13) un conductor novel?",
+  "opciones": [
+   "Durante los primeros 6 meses.",
+   "Durante el primer año.",
+   "Durante los primeros 2 años."
+  ],
+  "correcta": 1,
+  "explicacion": "La placa L debe llevarse durante el primer año de vigencia del permiso. RGCond art. 38."
+ },
+ {
+  "id": "T02-014",
+  "tipo": "mcq",
+  "pregunta": "Si el permiso de conducir B está vigente, ¿cuál es su plazo de validez general?",
+  "opciones": [
+   "5 años.",
+   "10 años.",
+   "15 años."
+  ],
+  "correcta": 1,
+  "explicacion": "La vigencia general para el permiso B es de 10 años."
+ },
+ {
+  "id": "T02-015",
+  "tipo": "mcq",
+  "pregunta": "¿Qué documentos debe llevar obligatoriamente el conductor de un vehículo de motor?",
+  "opciones": [
+   "Solo el carné de conducir.",
+   "Permiso de circulación, tarjeta ITV y seguro obligatorio.",
+   "Solo el seguro del vehículo."
+  ],
+  "correcta": 1,
+  "explicacion": "Son los documentos técnicos y administrativos esenciales para circular. LSV art. 59."
+ },
+ {
+  "id": "T02-016",
+  "tipo": "mcq",
+  "pregunta": "¿Qué cubre el seguro obligatorio de responsabilidad civil de suscripción obligatoria?",
+  "opciones": [
+   "Los daños propios del conductor culpable.",
+   "Los daños civiles y personales causados a terceros.",
+   "Los daños al vehículo en caso de robo."
+  ],
+  "correcta": 1,
+  "explicacion": "El seguro obligatorio cubre daños a terceros, no los daños propios del culpable. LSV art. 65."
+ },
+ {
+  "id": "T02-017",
+  "tipo": "mcq",
+  "pregunta": "¿Qué consecuencia tiene circular sin seguro obligatorio?",
+  "opciones": [
+   "Solo una multa leve.",
+   "Sanción pecuniaria grave y depósito inmediato del vehículo.",
+   "Aviso al conductor para que lo contrate."
+  ],
+  "correcta": 1,
+  "explicacion": "Circular sin seguro es una infracción grave que conlleva el depósito del vehículo. LSV art. 65."
+ },
+ {
+  "id": "T02-018",
+  "tipo": "mcq",
+  "pregunta": "¿Qué plazo tiene el vendedor para comunicar la venta de un vehículo?",
+  "opciones": [
+   "10 días.",
+   "30 días.",
+   "15 días."
+  ],
+  "correcta": 0,
+  "explicacion": "El vendedor tiene 10 días para notificar la transmisión. RD 1507/2008."
+ },
+ {
+  "id": "T02-019",
+  "tipo": "mcq",
+  "pregunta": "¿Qué plazo tiene el comprador para realizar el cambio de titularidad?",
+  "opciones": [
+   "10 días.",
+   "20 días.",
+   "30 días."
+  ],
+  "correcta": 2,
+  "explicacion": "El comprador tiene 30 días para realizar el cambio de titularidad. RD 1507/2008."
+ },
+ {
+  "id": "T02-020",
+  "tipo": "mcq",
+  "pregunta": "Con el código armónico 96, ¿cuál es la MMA máxima del conjunto que puede conducir con el permiso B?",
+  "opciones": [
+   "4250 kg.",
+   "3500 kg.",
+   "7500 kg."
+  ],
+  "correcta": 0,
+  "explicacion": "El código 96 permite conjuntos de hasta 4250 kg. RGCond art. 4."
+ },
+ {
+  "id": "T02-021",
+  "tipo": "mcq",
+  "pregunta": "¿Es obligatorio llevar la placa L en la parte posterior izquierda?",
+  "opciones": [
+   "Sí, durante el primer año.",
+   "No es obligatorio.",
+   "Solo si el vehículo tiene menos de 2 años."
+  ],
+  "correcta": 0,
+  "explicacion": "Es obligatorio para los conductores noveles durante el primer año. RGCond art. 38."
+ },
+ {
+  "id": "T02-022",
+  "tipo": "mcq",
+  "pregunta": "Un conductor novel con 8 meses de carné, ¿puede circular sin la placa L?",
+  "opciones": [
+   "Sí, porque ya tiene experiencia.",
+   "No, debe llevarla obligatoriamente durante el primer año.",
+   "Sí, si circula por poblado."
+  ],
+  "correcta": 1,
+  "explicacion": "La placa L es obligatoria durante todo el primer año. RGCond art. 38."
+ },
+ {
+  "id": "T02-023",
+  "tipo": "mcq",
+  "pregunta": "Con el permiso B, ¿puede llevar un remolque no ligero si el conjunto pesa 3200 kg?",
+  "opciones": [
+   "No, nunca puede llevar remolque no ligero.",
+   "Sí, porque el conjunto no supera los 3500 kg.",
+   "No, si supera los 750 kg."
+  ],
+  "correcta": 1,
+  "explicacion": "Es posible llevar un remolque no ligero si la suma no supera los 3500 kg. RGCond art. 4."
+ },
+ {
+  "id": "T02-024",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor novel ha causado un accidente, ¿está obligado a llevar la L?",
+  "opciones": [
+   "No, al ser culpable de un accidente se le retira.",
+   "Sí, la obligación depende de la antigüedad del permiso, no de accidentes.",
+   "Solo si es un accidente grave."
+  ],
+  "correcta": 1,
+  "explicacion": "La obligación de llevar la placa L es independiente de los accidentes causados. RGCond art. 38."
+ },
+ {
+  "id": "T02-025",
+  "tipo": "mcq",
+  "pregunta": "Ha comprado un vehículo, ¿dispone de plazo ilimitado para hacer el cambio de titularidad?",
+  "opciones": [
+   "Sí.",
+   "No, tiene 30 días.",
+   "No, tiene 10 días."
+  ],
+  "correcta": 1,
+  "explicacion": "El plazo para realizar el cambio de titularidad es de 30 días. RD 1507/2008."
+ },
+ {
+  "id": "T02-026",
+  "tipo": "mcq",
+  "pregunta": "Si su seguro obligatorio ha caducado, ¿puede seguir circulando hasta renovarlo?",
+  "opciones": [
+   "Sí, si no circula por autopistas.",
+   "No, es obligatorio tenerlo en vigor en todo momento.",
+   "Sí, durante 15 días tras el vencimiento."
+  ],
+  "correcta": 1,
+  "explicacion": "Es obligatorio tener seguro en vigor para circular. LSV art. 65."
+ },
+ {
+  "id": "T02-027",
+  "tipo": "mcq",
+  "pregunta": "¿El permiso B permite conducir vehículos especiales no agrícolas?",
+  "opciones": [
+   "Sí, si su velocidad máxima no supera los 40 km/h y su MMA no supera los 3500 kg.",
+   "No, nunca.",
+   "Sí, sin restricciones."
+  ],
+  "correcta": 0,
+  "explicacion": "Los vehículos especiales se rigen por límites de velocidad y masa. RGCond art. 4."
+ },
+ {
+  "id": "T02-028",
+  "tipo": "mcq",
+  "pregunta": "¿Está el conductor culpable de un accidente cubierto por su propio seguro obligatorio?",
+  "opciones": [
+   "Sí, cubre todos los daños.",
+   "No, el seguro obligatorio no cubre los daños propios.",
+   "Solo si el seguro es a todo riesgo."
+  ],
+  "correcta": 1,
+  "explicacion": "El seguro obligatorio cubre daños a terceros, no los propios del culpable. LSV art. 65."
+ },
+ {
+  "id": "T02-029",
+  "tipo": "mcq",
+  "pregunta": "Un conductor con más de 2 años de carné, ¿debe seguir llevando la placa L?",
+  "opciones": [
+   "Sí, siempre.",
+   "No, solo durante el primer año.",
+   "Sí, hasta que cumpla 25 años."
+  ],
+  "correcta": 1,
+  "explicacion": "La obligación cesa tras el primer año. RGCond art. 38."
+ },
+ {
+  "id": "T02-030",
+  "tipo": "mcq",
+  "pregunta": "¿Puede transportar a 10 personas en un vehículo si tiene el permiso B?",
+  "opciones": [
+   "Sí, si el conductor es experto.",
+   "No, el máximo es 9.",
+   "Sí, si el vehículo tiene asientos para todos."
+  ],
+  "correcta": 1,
+  "explicacion": "El permiso B no autoriza vehículos de más de 9 plazas. RGCond art. 4."
+ },
+ {
+  "id": "T02-031",
+  "tipo": "mcq",
+  "pregunta": "Para conducir un conjunto de 4000 kg sin código 96, ¿es suficiente el permiso B?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Sí, si el remolque es ligero."
+  ],
+  "correcta": 1,
+  "explicacion": "El límite sin código 96 es 3500 kg. RGCond art. 4."
+ },
+ {
+  "id": "T02-032",
+  "tipo": "mcq",
+  "pregunta": "¿Es necesario comunicar la compra de un vehículo a la Jefatura de Tráfico?",
+  "opciones": [
+   "No, no es obligatorio.",
+   "Sí, en un plazo de 30 días.",
+   "Sí, en un plazo de 10 días."
+  ],
+  "correcta": 1,
+  "explicacion": "La transferencia debe realizarse en 30 días. RD 1507/2008."
+ },
+ {
+  "id": "T02-033",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo es inmovilizado por no tener seguro, ¿es una sanción grave?",
+  "opciones": [
+   "Sí, es una infracción grave.",
+   "No, es una infracción leve.",
+   "No es una sanción."
+  ],
+  "correcta": 0,
+  "explicacion": "Circular sin seguro es grave y conlleva inmovilización. LSV art. 65."
+ },
+ {
+  "id": "T02-034",
+  "tipo": "mcq",
+  "pregunta": "Un conductor novel de 20 años que tiene el permiso B desde hace 18 meses, ¿debe llevar la placa L?",
+  "opciones": [
+   "Sí, por ser menor de 21 años.",
+   "No, ha superado el primer año de vigencia del permiso.",
+   "Sí, hasta que alcance los 2 años de antigüedad."
+  ],
+  "correcta": 1,
+  "explicacion": "La placa L es obligatoria durante el primer año (12 meses). RGCond art. 38."
+ },
+ {
+  "id": "T02-035",
+  "tipo": "mcq",
+  "pregunta": "Con el permiso B, ¿puedo enganchar un remolque no ligero de 1000 kg si la MMA del vehículo tractor es 2000 kg?",
+  "opciones": [
+   "Sí, porque la suma es 3000 kg.",
+   "No, el permiso B solo permite remolques ligeros.",
+   "Sí, porque el remolque es ligero."
+  ],
+  "correcta": 0,
+  "explicacion": "El permiso B permite conjuntos de hasta 3500 kg siempre que el remolque sea superior a 750 kg si la suma no excede 3500. RGCond art. 4."
+ },
+ {
+  "id": "T02-036",
+  "tipo": "mcq",
+  "pregunta": "La tasa de alcoholemia reducida para conductores noveles es de 2 años, ¿es el mismo tiempo que se debe llevar la placa L?",
+  "opciones": [
+   "Sí, ambos son 2 años.",
+   "No, la placa L es 1 año.",
+   "Sí, ambos son 1 año."
+  ],
+  "correcta": 1,
+  "explicacion": "La placa L se lleva 1 año, mientras que la tasa de alcoholemia reducida se aplica durante los 2 primeros años. RGCond art. 38."
+ },
+ {
+  "id": "T02-037",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si conduce un conjunto de vehículos cuya MMA es 3600 kg con el permiso B, sin código 96?",
+  "opciones": [
+   "Es legal.",
+   "Es una infracción grave.",
+   "Es legal si el remolque es ligero."
+  ],
+  "correcta": 1,
+  "explicacion": "Se requiere permiso B+E o código 96 para superar 3500 kg. RGCond art. 4."
+ },
+ {
+  "id": "T02-038",
+  "tipo": "mcq",
+  "pregunta": "Al vender el vehículo, si no comunica la venta en 10 días, ¿qué sucede?",
+  "opciones": [
+   "El comprador tiene más plazo.",
+   "Sigue siendo responsable de las sanciones hasta que se haga el cambio.",
+   "La venta es nula."
+  ],
+  "correcta": 1,
+  "explicacion": "La notificación es crucial para eximirse de responsabilidad. RD 1507/2008."
+ },
+ {
+  "id": "T02-039",
+  "tipo": "mcq",
+  "pregunta": "¿El permiso B permite conducir camiones de 4000 kg de MMA?",
+  "opciones": [
+   "Sí.",
+   "No, la MMA máxima es 3500 kg.",
+   "Solo si transportan personas."
+  ],
+  "correcta": 1,
+  "explicacion": "La MMA máxima es 3500 kg. RGCond art. 4."
+ },
+ {
+  "id": "T02-040",
+  "tipo": "mcq",
+  "pregunta": "Si tiene el permiso B desde hace 14 meses y causa un accidente, ¿está obligado a llevar la placa L?",
+  "opciones": [
+   "Sí, por seguridad.",
+   "No, ya ha cumplido el año de conductor novel.",
+   "Sí, hasta que pasen 2 años."
+  ],
+  "correcta": 1,
+  "explicacion": "La obligación cesa tras 12 meses de antigüedad. RGCond art. 38."
+ },
+ {
+  "id": "T02-041",
+  "tipo": "mcq",
+  "pregunta": "El seguro obligatorio cubre los daños personales causados a terceros, ¿cubre también los daños al vehículo propio?",
+  "opciones": [
+   "Sí.",
+   "No, solo los daños a terceros.",
+   "Solo si el tercero no tiene seguro."
+  ],
+  "correcta": 1,
+  "explicacion": "El seguro obligatorio es de responsabilidad civil hacia terceros. LSV art. 65."
+ },
+ {
+  "id": "T02-042",
+  "tipo": "mcq",
+  "pregunta": "¿Es correcto afirmar que con el permiso B se puede llevar cualquier remolque siempre que el vehículo tractor no exceda de 3500 kg?",
+  "opciones": [
+   "Sí.",
+   "No, la suma del conjunto tiene límites.",
+   "Sí, siempre que el remolque sea ligero."
+  ],
+  "correcta": 1,
+  "explicacion": "El conjunto tiene límites de MMA, no solo el vehículo tractor. RGCond art. 4."
+ },
+ {
+  "id": "T02-043",
+  "tipo": "mcq",
+  "pregunta": "Ante una compra-venta, ¿quién debe realizar el cambio de titularidad?",
+  "opciones": [
+   "El vendedor.",
+   "El comprador.",
+   "Ambos conjuntamente."
+  ],
+  "correcta": 1,
+  "explicacion": "Es responsabilidad del comprador realizar el cambio de nombre. RD 1507/2008."
+ },
+ {
+  "id": "T02-044",
+  "tipo": "mcq",
+  "pregunta": "Un conductor con permiso B, ¿puede conducir un turismo con un remolque no ligero de 1000 kg, siendo la MMA del turismo 2600 kg?",
+  "opciones": [
+   "Sí, la suma es 3600 kg.",
+   "No, la suma es 3600 kg y supera el límite de 3500 kg.",
+   "Sí, porque el turismo no excede 3500 kg."
+  ],
+  "correcta": 1,
+  "explicacion": "El límite de 3500 kg se aplica al conjunto. RGCond art. 4."
+ },
+ {
+  "id": "T02-045",
+  "tipo": "mcq",
+  "pregunta": "¿El permiso B permite conducir vehículos para transporte de personas con 10 plazas?",
+  "opciones": [
+   "Sí, siempre que sea turismo.",
+   "No, el máximo es 9.",
+   "Sí, si son escolares."
+  ],
+  "correcta": 1,
+  "explicacion": "El permiso B no autoriza más de 9 plazas. RGCond art. 4."
+ },
+ {
+  "id": "T03-001",
+  "tipo": "cloze",
+  "pregunta": "Como regla general, se circulará por la derecha y lo más cerca posible del {{c1::borde derecho}} de la calzada.",
+  "explicacion": "Es la norma fundamental de posición en la calzada para garantizar la seguridad y fluidez (RGC art. 29)."
+ },
+ {
+  "id": "T03-002",
+  "tipo": "cloze",
+  "pregunta": "En calzadas de sentido único y fuera de poblado, se circulará por el carril {{c1::derecho}}.",
+  "explicacion": "El resto de carriles se deben utilizar solo cuando las circunstancias lo aconsejen (RGC art. 30)."
+ },
+ {
+  "id": "T03-003",
+  "tipo": "cloze",
+  "pregunta": "El carril reversible está delimitado por marcas dobles {{c1::discontinuas}}.",
+  "explicacion": "El carril reversible permite la circulación en ambos sentidos según las señales (RGC art. 35)."
+ },
+ {
+  "id": "T03-004",
+  "tipo": "cloze",
+  "pregunta": "En un carril reversible, es obligatorio llevar encendida la luz de {{c1::cruce}} día y noche.",
+  "explicacion": "Es una medida de seguridad crítica debido a la naturaleza cambiante del sentido de este carril."
+ },
+ {
+  "id": "T03-005",
+  "tipo": "cloze",
+  "pregunta": "El carril VAO tiene el uso restringido a turismos, motocicletas y vehículos mixtos con {{c1::ocupación mínima}}.",
+  "explicacion": "Su objetivo es fomentar el transporte de alta ocupación para reducir la congestión (RGC art. 40)."
+ },
+ {
+  "id": "T03-006",
+  "tipo": "cloze",
+  "pregunta": "Los vehículos con {{c1::remolque}} tienen prohibida la utilización de carriles VAO.",
+  "explicacion": "La norma busca la agilidad del tráfico, prohibiendo vehículos que puedan limitar la velocidad o maniobrabilidad."
+ },
+ {
+  "id": "T03-007",
+  "tipo": "cloze",
+  "pregunta": "Al circular por un carril habilitado en sentido contrario al habitual, la velocidad máxima permitida es de {{c1::60 a 80 km/h}}.",
+  "explicacion": "Esta limitación de velocidad es obligatoria por seguridad (RGC art. 40)."
+ },
+ {
+  "id": "T03-008",
+  "tipo": "cloze",
+  "pregunta": "Está prohibido {{c1::adelantar}} y atravesar conos al circular por un carril en sentido contrario al habitual.",
+  "explicacion": "La prohibición de adelantar es absoluta en estos carriles por el alto riesgo de colisión frontal."
+ },
+ {
+  "id": "T03-009",
+  "tipo": "mcq",
+  "pregunta": "¿Cómo norma general, por qué parte de la calzada debe circular?",
+  "opciones": [
+   "Por el centro de la calzada.",
+   "Por la derecha y lo más cerca posible del borde derecho.",
+   "Por donde mejor convenga al destino, independientemente de la vía."
+  ],
+  "correcta": 1,
+  "explicacion": "La norma general exige circular por la derecha lo más cerca del borde para facilitar la fluidez y seguridad (RGC art. 29)."
+ },
+ {
+  "id": "T03-010",
+  "tipo": "mcq",
+  "pregunta": "En calzadas de poblado con varios carriles delimitados para el mismo sentido, ¿por qué carril debe circular?",
+  "opciones": [
+   "Obligatoriamente por el carril derecho.",
+   "Por el carril que mejor convenga al destino del conductor.",
+   "Únicamente por el carril izquierdo."
+  ],
+  "correcta": 1,
+  "explicacion": "En poblado, se permite elegir el carril en función del destino (RGC art. 31)."
+ },
+ {
+  "id": "T03-011",
+  "tipo": "mcq",
+  "pregunta": "¿Qué alumbrado debe llevar encendido al circular por un carril reversible?",
+  "opciones": [
+   "Las luces de posición únicamente.",
+   "La luz de cruce día y noche.",
+   "Ninguna luz si es de día."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz de cruce es obligatoria en todo momento en este tipo de carriles (RGC art. 35)."
+ },
+ {
+  "id": "T03-012",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la velocidad permitida en un carril habilitado en sentido contrario al habitual?",
+  "opciones": [
+   "La velocidad máxima de la vía.",
+   "Entre 60 y 80 km/h.",
+   "Mínimo 80 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "La velocidad está limitada por seguridad debido a la excepcionalidad de la circulación (RGC art. 40)."
+ },
+ {
+  "id": "T03-013",
+  "tipo": "mcq",
+  "pregunta": "¿Puede circular un turismo con remolque por un carril VAO?",
+  "opciones": [
+   "Sí, si va con carga completa.",
+   "No, está prohibido.",
+   "Sí, pero solo si no supera los 3.500 kg."
+  ],
+  "correcta": 1,
+  "explicacion": "Los vehículos con remolque tienen prohibido el acceso a los carriles VAO (RGC art. 40)."
+ },
+ {
+  "id": "T03-014",
+  "tipo": "mcq",
+  "pregunta": "Fuera de poblado, en una calzada de sentido único, ¿puede utilizar el carril izquierdo?",
+  "opciones": [
+   "No, nunca.",
+   "Sí, cuando las circunstancias lo aconsejen pero sin entorpecer la marcha.",
+   "Sí, solo para conducir a mayor velocidad."
+  ],
+  "correcta": 1,
+  "explicacion": "Se debe circular por la derecha, pero se permite usar los demás carriles sin entorpecer (RGC art. 30)."
+ },
+ {
+  "id": "T03-015",
+  "tipo": "mcq",
+  "pregunta": "¿Está permitido adelantar en un carril en sentido contrario al habitual?",
+  "opciones": [
+   "Sí, solo si el vehículo de delante circula muy lento.",
+   "No, está prohibido.",
+   "Sí, siempre que se haga con precaución."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición de adelantar en este carril es absoluta por seguridad (RGC art. 40)."
+ },
+ {
+  "id": "T03-016",
+  "tipo": "mcq",
+  "pregunta": "¿Qué vehículos pueden utilizar, como regla general, un carril VAO?",
+  "opciones": [
+   "Todos los vehículos que circulen por la autopista.",
+   "Turismos, motocicletas y vehículos mixtos con ocupación mínima.",
+   "Únicamente turismos sin ocupación mínima."
+  ],
+  "correcta": 1,
+  "explicacion": "El acceso está restringido a vehículos de alta ocupación para cumplir su fin (RGC art. 40)."
+ },
+ {
+  "id": "T03-017",
+  "tipo": "mcq",
+  "pregunta": "Si circula por un carril en sentido contrario al habitual, ¿qué alumbrado debe usar?",
+  "opciones": [
+   "Las luces de corto alcance o cruce obligatoriamente.",
+   "Solo luces de posición.",
+   "Ninguna luz durante el día."
+  ],
+  "correcta": 0,
+  "explicacion": "Es obligatorio usar la luz de cruce (corto alcance) durante todo el día (RGC art. 40)."
+ },
+ {
+  "id": "T03-018",
+  "tipo": "mcq",
+  "pregunta": "¿Qué artículo del RGC regula la posición en la calzada?",
+  "opciones": [
+   "Artículo 29.",
+   "Artículo 40.",
+   "Artículo 35."
+  ],
+  "correcta": 0,
+  "explicacion": "El artículo 29 del Reglamento General de Circulación establece la obligación de circular por la derecha."
+ },
+ {
+  "id": "T03-019",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la causa habitual para habilitar un carril en sentido contrario al habitual?",
+  "opciones": [
+   "Exclusivamente para mantenimiento de la vía.",
+   "Por razones de fluidez o trabajos en la calzada.",
+   "Para uso exclusivo de autobuses."
+  ],
+  "correcta": 1,
+  "explicacion": "Se habilita por necesidades de tráfico o por obras para mejorar la capacidad de la vía (RGC art. 40)."
+ },
+ {
+  "id": "T03-020",
+  "tipo": "mcq",
+  "pregunta": "En autopistas fuera de poblado, ¿se debe circular por el carril derecho aunque los demás estén libres?",
+  "opciones": [
+   "Sí, por norma general.",
+   "No, se puede circular por cualquiera.",
+   "Solo si se circula a baja velocidad."
+  ],
+  "correcta": 0,
+  "explicacion": "La norma obliga a circular por la derecha fuera de poblado en vías de varios carriles (RGC art. 30)."
+ },
+ {
+  "id": "T03-021",
+  "tipo": "mcq",
+  "pregunta": "Circula por una autopista fuera de poblado con tres carriles para el mismo sentido. El carril derecho está libre y usted circula por el central, ¿actúa correctamente?",
+  "opciones": [
+   "Sí, porque es más seguro.",
+   "No, debe circular por el carril derecho siempre que sea posible.",
+   "Sí, porque es el carril intermedio."
+  ],
+  "correcta": 1,
+  "explicacion": "La norma obliga a utilizar el carril derecho fuera de poblado; circular por el central sin necesidad de adelantar es incorrecto (RGC art. 30)."
+ },
+ {
+  "id": "T03-022",
+  "tipo": "mcq",
+  "pregunta": "Circula de día por un carril reversible, ¿está obligado a encender la luz de cruce?",
+  "opciones": [
+   "No, solo de noche.",
+   "Sí, día y noche.",
+   "Solo si hay poca visibilidad."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una medida obligatoria en carriles reversibles en cualquier condición lumínica (RGC art. 35)."
+ },
+ {
+  "id": "T03-023",
+  "tipo": "mcq",
+  "pregunta": "Se aproxima a un carril VAO conduciendo un turismo con una sola persona, ¿puede utilizarlo?",
+  "opciones": [
+   "Sí.",
+   "No, salvo que la autoridad competente lo permita expresamente.",
+   "Sí, siempre."
+  ],
+  "correcta": 1,
+  "explicacion": "El carril VAO requiere una ocupación mínima especificada por la señalización (RGC art. 40)."
+ },
+ {
+  "id": "T03-024",
+  "tipo": "mcq",
+  "pregunta": "En una calle de poblado con tres carriles, quiere girar a la izquierda más adelante, ¿por qué carril debe circular?",
+  "opciones": [
+   "Únicamente por el derecho.",
+   "Por el carril que mejor convenga a mi destino.",
+   "Por el central obligatoriamente."
+  ],
+  "correcta": 1,
+  "explicacion": "En poblado, la norma permite elegir el carril en función de la maniobra a realizar (RGC art. 31)."
+ },
+ {
+  "id": "T03-025",
+  "tipo": "mcq",
+  "pregunta": "Circula por un carril en sentido contrario al habitual. ¿Puede atravesar la línea de conos para incorporarse a su carril original?",
+  "opciones": [
+   "Sí, si hay mucho tráfico.",
+   "No, bajo ningún concepto.",
+   "Sí, si no hay vehículos de frente."
+  ],
+  "correcta": 1,
+  "explicacion": "Atravesar la señalización que delimita estos carriles especiales está prohibido (RGC art. 40)."
+ },
+ {
+  "id": "T03-026",
+  "tipo": "mcq",
+  "pregunta": "Un conductor circula sistemáticamente por el carril central en una autovía teniendo libre el carril derecho. ¿Está cometiendo una infracción?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Solo si va despacio."
+  ],
+  "correcta": 0,
+  "explicacion": "Es una infracción por no cumplir la norma de posición en la calzada, obstaculizando el uso correcto de la vía (RGC art. 30)."
+ },
+ {
+  "id": "T03-027",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si circula por un carril reversible y olvida encender la luz de cruce?",
+  "opciones": [
+   "Nada, es solo una recomendación.",
+   "Comete una infracción.",
+   "Solo es sancionable de noche."
+  ],
+  "correcta": 1,
+  "explicacion": "Al ser obligatorio su uso día y noche, el incumplimiento es sancionable (RGC art. 35)."
+ },
+ {
+  "id": "T03-028",
+  "tipo": "mcq",
+  "pregunta": "Si circula por el carril derecho en una vía de tres carriles y no pretende adelantar, ¿qué debe hacer?",
+  "opciones": [
+   "Continuar por él.",
+   "Cambiarse al central para mayor seguridad.",
+   "Cambiarse al izquierdo para ir más rápido."
+  ],
+  "correcta": 0,
+  "explicacion": "Es la posición correcta según el RGC (art. 30)."
+ },
+ {
+  "id": "T03-029",
+  "tipo": "mcq",
+  "pregunta": "¿Es obligatorio llevar las luces de cruce encendidas al circular por un carril en sentido contrario al habitual?",
+  "opciones": [
+   "No.",
+   "Sí, día y noche.",
+   "Solo si hay niebla."
+  ],
+  "correcta": 1,
+  "explicacion": "El RGC (art. 40) especifica esta obligación por razones de seguridad."
+ },
+ {
+  "id": "T03-030",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo circula por un carril adicional circunstancial, ¿qué velocidad máxima puede alcanzar?",
+  "opciones": [
+   "100 km/h.",
+   "80 km/h.",
+   "120 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "La velocidad en carriles adicionales es de 60 a 80 km/h (RGC art. 40)."
+ },
+ {
+  "id": "T03-031",
+  "tipo": "mcq",
+  "pregunta": "En una autovía con tres carriles, circula por el carril central y el derecho está vacío. Otro conductor le adelanta por la derecha. ¿Ha actuado usted correctamente?",
+  "opciones": [
+   "Sí, él no debería adelantarme por la derecha.",
+   "No, debería circular por el carril derecho.",
+   "Sí, porque tengo derecho a elegir carril."
+  ],
+  "correcta": 1,
+  "explicacion": "El conductor que circula incorrectamente por el carril central obliga a los demás a realizar maniobras peligrosas (RGC art. 30)."
+ },
+ {
+  "id": "T03-032",
+  "tipo": "mcq",
+  "pregunta": "Conduce por un carril en sentido contrario al habitual a plena luz del día y olvida encender la luz de cruce. ¿Cuál es el riesgo principal?",
+  "opciones": [
+   "Aumenta el riesgo de colisión frontal al ser menos visible para los vehículos de frente.",
+   "Ninguno, al ser de día.",
+   "Es sancionable, pero no afecta a la seguridad."
+  ],
+  "correcta": 0,
+  "explicacion": "La luz de cruce es necesaria para mejorar la detección del vehículo por quienes circulan de frente en un escenario de alta peligrosidad (RGC art. 40)."
+ },
+ {
+  "id": "T03-033",
+  "tipo": "mcq",
+  "pregunta": "Circula fuera de poblado por una calzada con dos carriles para el mismo sentido. ¿Qué es lo más correcto?",
+  "opciones": [
+   "Circular por el carril que prefiera.",
+   "Circular siempre por el derecho, salvo para adelantar.",
+   "Circular por el izquierdo para evitar la incorporación de vehículos desde los caminos."
+  ],
+  "correcta": 1,
+  "explicacion": "Esta es la conducta correcta dictada por el artículo 30 del RGC."
+ },
+ {
+  "id": "T03-034",
+  "tipo": "mcq",
+  "pregunta": "En un carril reversible, ¿cuál es el propósito de la doble marca discontinua?",
+  "opciones": [
+   "Indicar que es un carril de sentido único.",
+   "Indicar que el sentido de circulación puede cambiar.",
+   "Delimitar un carril de alta ocupación."
+  ],
+  "correcta": 1,
+  "explicacion": "La señalización doble discontinua es característica de los carriles reversibles (RGC art. 35)."
+ },
+ {
+  "id": "T03-035",
+  "tipo": "mcq",
+  "pregunta": "Si un turismo con una sola persona accede a un carril VAO, ¿qué infracción comete?",
+  "opciones": [
+   "Ninguna, si circula a la velocidad adecuada.",
+   "Infracción por no cumplir los requisitos de ocupación.",
+   "Ninguna, los turismos pueden usarlo siempre."
+  ],
+  "correcta": 1,
+  "explicacion": "El acceso al carril VAO requiere cumplir con el número mínimo de ocupantes exigido (RGC art. 40)."
+ },
+ {
+  "id": "T03-036",
+  "tipo": "mcq",
+  "pregunta": "En poblado, desea girar a la derecha en la próxima intersección y circula por el carril izquierdo de tres que existen para el mismo sentido, ¿es correcto?",
+  "opciones": [
+   "No, debería haberse colocado en el carril derecho con antelación.",
+   "Sí, en poblado se puede girar desde cualquier carril.",
+   "Sí, siempre que se señalice con suficiente antelación."
+  ],
+  "correcta": 0,
+  "explicacion": "Aunque en poblado se puede elegir el carril según el destino, se debe hacer con antelación suficiente y sin maniobras bruscas."
+ },
+ {
+  "id": "T03-037",
+  "tipo": "mcq",
+  "pregunta": "En un carril en sentido contrario al habitual, si el tráfico es muy lento, ¿puede adelantar a un vehículo que circula más despacio?",
+  "opciones": [
+   "Sí, si no hay vehículos en sentido contrario.",
+   "No, la prohibición de adelantar es absoluta.",
+   "Solo si el vehículo de delante está averiado."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición de adelantar en este carril es total, independientemente de la velocidad del vehículo precedente (RGC art. 40)."
+ },
+ {
+  "id": "T03-038",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo de alta ocupación (VAO) tiene una avería en el carril VAO, ¿qué debe hacer?",
+  "opciones": [
+   "Abandonar el carril en cuanto sea posible siguiendo las indicaciones de los agentes.",
+   "Permanecer en el carril hasta que llegue la grúa.",
+   "Circular más despacio por el mismo carril."
+  ],
+  "correcta": 0,
+  "explicacion": "La avería obliga a salir del carril restringido para no obstaculizar la circulación preferente (RGC art. 40)."
+ },
+ {
+  "id": "T03-039",
+  "tipo": "mcq",
+  "pregunta": "Fuera de poblado, circula por el carril central de tres disponibles y pretende adelantar a un vehículo que circula por el carril derecho. ¿Cómo debe proceder?",
+  "opciones": [
+   "Adelantar por el central y volver al derecho.",
+   "Adelantar por el izquierdo, ya que el central está ocupado.",
+   "Adelantar por el carril derecho."
+  ],
+  "correcta": 0,
+  "explicacion": "Se debe adelantar por la izquierda; el central se utiliza para adelantar al que circula por el derecho (RGC art. 30)."
+ },
+ {
+  "id": "T03-040",
+  "tipo": "mcq",
+  "pregunta": "La velocidad en un carril en sentido contrario al habitual, ¿puede ser de 90 km/h si es autopista?",
+  "opciones": [
+   "Sí, por ser autopista.",
+   "No, el límite es de 80 km/h máximo.",
+   "Sí, si la señalización lo permite."
+  ],
+  "correcta": 1,
+  "explicacion": "El límite de velocidad en carriles en sentido contrario al habitual es de 60 a 80 km/h independientemente del tipo de vía (RGC art. 40)."
+ },
+ {
+  "id": "T03-041",
+  "tipo": "mcq",
+  "pregunta": "En poblado, ¿se considera incorrecto circular por el carril izquierdo si el derecho está libre?",
+  "opciones": [
+   "Sí, siempre es incorrecto.",
+   "No, en poblado se puede elegir el carril que convenga al destino.",
+   "Sí, salvo que se vaya a girar."
+  ],
+  "correcta": 1,
+  "explicacion": "El artículo 31 del RGC permite esta libertad de elección en poblado con carriles delimitados."
+ },
+ {
+  "id": "T03-042",
+  "tipo": "mcq",
+  "pregunta": "Un vehículo mixto que transporta carga, ¿puede utilizar un carril VAO?",
+  "opciones": [
+   "Sí, si la ocupación es la mínima requerida.",
+   "No, porque transporta carga.",
+   "Sí, sin restricciones."
+  ],
+  "correcta": 0,
+  "explicacion": "Los vehículos mixtos pueden usarlo si cumplen la ocupación mínima, independientemente de la carga, siempre que no sea un remolque (RGC art. 40)."
+ },
+ {
+  "id": "T03-043",
+  "tipo": "mcq",
+  "pregunta": "La obligatoriedad de encender la luz de cruce en carriles reversibles o sentido contrario al habitual, ¿se aplica a motocicletas?",
+  "opciones": [
+   "Sí, a todos los vehículos.",
+   "No, solo a los turismos.",
+   "No, las motocicletas ya llevan luz fija siempre."
+  ],
+  "correcta": 0,
+  "explicacion": "Es una norma general para todos los vehículos que circulan por dichos carriles especiales (RGC art. 35 y 40)."
+ },
+ {
+  "id": "T03-044",
+  "tipo": "mcq",
+  "pregunta": "Un vehículo circula de forma sistemática por el carril central de una autovía, ¿qué efecto produce?",
+  "opciones": [
+   "Provoca retenciones y aumenta el riesgo de accidentes.",
+   "Ayuda a la fluidez del tráfico.",
+   "No tiene ningún efecto negativo."
+  ],
+  "correcta": 0,
+  "explicacion": "La conducción sistemática por carriles intermedios entorpece la circulación y obliga a realizar adelantamientos indebidos por la derecha (RGC art. 30)."
+ },
+ {
+  "id": "T03-045",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si un vehículo con remolque entra por error en un carril VAO?",
+  "opciones": [
+   "Es una infracción grave.",
+   "No ocurre nada si circula a la velocidad permitida.",
+   "Está permitido en caso de urgencia."
+  ],
+  "correcta": 0,
+  "explicacion": "El acceso de vehículos con remolque al carril VAO está estrictamente prohibido por norma (RGC art. 40)."
+ }
+]

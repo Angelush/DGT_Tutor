@@ -1,0 +1,1483 @@
+Eres un experto jurídico en normativa española de tráfico (RGC, LSV, RGCond, Código Penal). Auditas fichas de Anki para el examen del Permiso B (DGT).
+
+OBJETIVO: identificar SOLO las fichas con PROBLEMAS REALES.
+
+Problemas a marcar:
+1. CIFRAS INCORRECTAS o desactualizadas (km/h, mg/l alcohol, metros, días, puntos, euros, %).
+2. RESPUESTA CORRECTA mal indicada (la opción correcta no es realmente la única correcta).
+3. ARTICULO_FALSO: artículo legal inventado o claramente erróneo.
+4. AMBIGUEDAD: más de una opción es defendiblemente correcta.
+5. CLOZE_ROTO: sintaxis errónea, oculta lo que no debe.
+6. CONTRADICCION: explicación no concuerda con la respuesta marcada.
+7. FUERA_DE_TEMARIO: pregunta no del Permiso B (ej. solo aplicable a moto avanzada).
+
+NO marques pequeños matices de estilo ni redundancias.
+
+FORMATO DE SALIDA: SOLO un array JSON, sin markdown, sin texto fuera. Si no hay problemas, devuelve [].
+
+Esquema de cada elemento:
+{"id":"TXX-NNN","issue":"<tipo>","reason":"<frase>","fix":{"pregunta":"...","opciones":["..."],"correcta":0,"explicacion":"..."}}
+
+El bloque "fix" es OPCIONAL. Incluye SOLO los campos a cambiar. Omite "fix" si no sabes cómo arreglarlo.
+
+== FICHAS A AUDITAR ==
+[
+ {
+  "id": "T16-001",
+  "tipo": "cloze",
+  "pregunta": "Ante un siniestro vial, el protocolo básico de actuación se resume con el acrónimo {{c1::PAS}}, que corresponde a Proteger, Avisar y Socorrer.",
+  "explicacion": "El protocolo PAS es el orden lógico y obligatorio para garantizar la seguridad del lugar y la ayuda eficiente a las víctimas."
+ },
+ {
+  "id": "T16-002",
+  "tipo": "cloze",
+  "pregunta": "El teléfono de emergencias único al que se debe llamar para solicitar ayuda en caso de accidente es el {{c1::112}}.",
+  "explicacion": "El 112 es el número europeo de emergencias, gratuito y operativo en cualquier situación de riesgo."
+ },
+ {
+  "id": "T16-003",
+  "tipo": "cloze",
+  "pregunta": "En caso de que una víctima no respire, se debe realizar la maniobra de Reanimación Cardiopulmonar (RCP) con un ritmo de {{c1::30}} compresiones torácicas y {{c2::2}} insuflaciones de aire.",
+  "explicacion": "El ciclo de 30:2 es el estándar internacional para RCP básica en adultos."
+ },
+ {
+  "id": "T16-004",
+  "tipo": "cloze",
+  "pregunta": "La frecuencia recomendada para las compresiones torácicas durante la RCP debe estar entre {{c1::100}} y {{c2::120}} por minuto.",
+  "explicacion": "Mantener este ritmo es fundamental para asegurar una perfusión sanguínea mínima durante la maniobra."
+ },
+ {
+  "id": "T16-005",
+  "tipo": "cloze",
+  "pregunta": "Como norma general, no se debe {{c1::mover}} a los heridos graves del vehículo accidentado salvo por riesgo inminente de incendio o explosión.",
+  "explicacion": "Manipular a un herido grave puede agravar lesiones internas, especialmente las medulares, por lo que se debe esperar a los servicios de emergencia."
+ },
+ {
+  "id": "T16-006",
+  "tipo": "cloze",
+  "pregunta": "Antes de salir del vehículo para socorrer en la calzada, el conductor debe ponerse el {{c1::chaleco reflectante}} para garantizar su visibilidad.",
+  "explicacion": "Es una medida de seguridad obligatoria para evitar ser atropellado al auxiliar en una vía."
+ },
+ {
+  "id": "T16-007",
+  "tipo": "cloze",
+  "pregunta": "En la evaluación primaria de un accidentado, lo primero que se debe comprobar es su estado de {{c1::consciencia}} y su {{c2::respiración}}.",
+  "explicacion": "Determinar si la víctima está consciente y si respira define si es necesario iniciar maniobras de reanimación."
+ },
+ {
+  "id": "T16-008",
+  "tipo": "cloze",
+  "pregunta": "La omisión del deber de socorro a una víctima en caso de accidente es un delito tipificado en el {{c1::Código Penal}}.",
+  "explicacion": "El artículo 195 del Código Penal establece la obligación legal de prestar auxilio, siempre que no suponga riesgo propio o de terceros."
+ },
+ {
+  "id": "T16-009",
+  "tipo": "mcq",
+  "pregunta": "¿Qué es lo primero que debe hacer al llegar a un lugar donde ha ocurrido un accidente?",
+  "opciones": [
+   "Intentar sacar a los heridos del vehículo inmediatamente.",
+   "Proteger la zona para evitar nuevos accidentes.",
+   "Llamar al 112 y abandonar el lugar."
+  ],
+  "correcta": 1,
+  "explicacion": "La 'P' de Proteger es el primer paso del protocolo PAS, esencial para asegurar la seguridad de las víctimas y de los socorristas."
+ },
+ {
+  "id": "T16-010",
+  "tipo": "mcq",
+  "pregunta": "En el protocolo PAS, ¿qué información debe facilitar al llamar al 112?",
+  "opciones": [
+   "La localización exacta y el número de heridos.",
+   "El nombre de los conductores implicados.",
+   "El estado del motor del vehículo."
+  ],
+  "correcta": 0,
+  "explicacion": "La información crucial para los servicios de emergencia es la ubicación y la magnitud del siniestro para enviar los recursos adecuados."
+ },
+ {
+  "id": "T16-011",
+  "tipo": "mcq",
+  "pregunta": "¿Se debe quitar el casco a un motorista accidentado?",
+  "opciones": [
+   "Sí, para que respire mejor.",
+   "No, salvo por personal entrenado en situaciones muy específicas.",
+   "Sí, siempre que esté consciente."
+  ],
+  "correcta": 1,
+  "explicacion": "Quitar el casco indebidamente puede provocar lesiones medulares irreversibles; es una tarea reservada a profesionales."
+ },
+ {
+  "id": "T16-012",
+  "tipo": "mcq",
+  "pregunta": "¿Qué significa el término 'Socorrer' en el protocolo PAS?",
+  "opciones": [
+   "Trasladar a los heridos en su propio vehículo al hospital.",
+   "Prestar primeros auxilios básicos si se sabe cómo hacerlo.",
+   "Identificar al culpable del accidente."
+  ],
+  "correcta": 1,
+  "explicacion": "Socorrer implica realizar las acciones necesarias para mantener con vida a la víctima sin empeorar su estado, siempre dentro de las capacidades del socorrista."
+ },
+ {
+  "id": "T16-013",
+  "tipo": "mcq",
+  "pregunta": "¿Cuándo es necesario mover a un herido grave del interior de un vehículo?",
+  "opciones": [
+   "Nunca, bajo ninguna circunstancia.",
+   "Solo si hay riesgo inminente de incendio o explosión.",
+   "Siempre, para llevarlo a un lugar más cómodo."
+  ],
+  "correcta": 1,
+  "explicacion": "Mover a un herido puede provocar lesiones fatales; la única excepción es un riesgo externo inmediato superior."
+ },
+ {
+  "id": "T16-014",
+  "tipo": "mcq",
+  "pregunta": "Durante la RCP, ¿cuál es la función de las compresiones torácicas?",
+  "opciones": [
+   "Ventilar los pulmones.",
+   "Mantener una circulación sanguínea artificial.",
+   "Provocar el despertar del paciente."
+  ],
+  "correcta": 1,
+  "explicacion": "Las compresiones sustituyen mecánicamente la función de bombeo del corazón para llevar oxígeno a los órganos vitales."
+ },
+ {
+  "id": "T16-015",
+  "tipo": "mcq",
+  "pregunta": "Para señalizar la zona del accidente, ¿qué elementos se deben usar preferentemente?",
+  "opciones": [
+   "Luces de emergencia y señal V-16 o triángulos.",
+   "Solo los triángulos de preseñalización.",
+   "Linternas de mano."
+  ],
+  "correcta": 0,
+  "explicacion": "La combinación de luces de emergencia y dispositivos de señalización (V-16 o triángulos) es vital para alertar al resto del tráfico."
+ },
+ {
+  "id": "T16-016",
+  "tipo": "mcq",
+  "pregunta": "¿Qué implica la obligación de auxilio recogida en el Código Penal?",
+  "opciones": [
+   "Arriesgar la propia vida si es necesario.",
+   "Prestar auxilio si se puede hacer sin riesgo propio o de terceros.",
+   "Únicamente llamar a la policía."
+  ],
+  "correcta": 1,
+  "explicacion": "La ley exige actuar siempre que no se ponga en peligro al socorrista o a terceros, priorizando la seguridad global."
+ },
+ {
+  "id": "T16-017",
+  "tipo": "mcq",
+  "pregunta": "Si tras la evaluación primaria la víctima está inconsciente pero respira, ¿qué debe hacerse?",
+  "opciones": [
+   "Iniciar RCP inmediatamente.",
+   "Colocarla en posición lateral de seguridad y vigilar la respiración.",
+   "Darle agua para que se despierte."
+  ],
+  "correcta": 1,
+  "explicacion": "Si respira, no se necesita RCP. La posición lateral evita que la lengua obstruya la vía aérea o que el vómito cause asfixia."
+ },
+ {
+  "id": "T16-018",
+  "tipo": "mcq",
+  "pregunta": "Al realizar las insuflaciones en la RCP, ¿qué debe hacer para evitar fugas de aire?",
+  "opciones": [
+   "Pellizcar la nariz de la víctima y sellar su boca con la suya.",
+   "Soplar con la mayor fuerza posible.",
+   "No tapar la nariz."
+  ],
+  "correcta": 0,
+  "explicacion": "El sellado correcto es fundamental para que el aire llegue efectivamente a los pulmones y no se escape por la nariz."
+ },
+ {
+  "id": "T16-019",
+  "tipo": "mcq",
+  "pregunta": "¿Qué debe hacer antes de salir del vehículo para ayudar en un accidente?",
+  "opciones": [
+   "Quitarse el cinturón de seguridad.",
+   "Ponerse el chaleco reflectante.",
+   "Llamar a los servicios de emergencia."
+  ],
+  "correcta": 1,
+  "explicacion": "Ponerse el chaleco es la acción prioritaria para la seguridad personal antes de abandonar el habitáculo del vehículo."
+ },
+ {
+  "id": "T16-020",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es el orden correcto de actuación PAS?",
+  "opciones": [
+   "Avisar, Socorrer, Proteger.",
+   "Proteger, Avisar, Socorrer.",
+   "Socorrer, Proteger, Avisar."
+  ],
+  "correcta": 1,
+  "explicacion": "El protocolo debe seguirse estrictamente en este orden: asegurar la zona (Proteger), solicitar ayuda (Avisar) y atender (Socorrer)."
+ },
+ {
+  "id": "T16-021",
+  "tipo": "mcq",
+  "pregunta": "En un accidente, encuentra a una persona inconsciente que no respira y presenta una herida grave que sangra abundantemente. ¿Qué debe priorizar?",
+  "opciones": [
+   "Detener la hemorragia antes de nada.",
+   "Iniciar la RCP, ya que salvar la vida es prioritario.",
+   "Esperar a que lleguen los profesionales."
+  ],
+  "correcta": 1,
+  "explicacion": "La parada cardiorrespiratoria es una emergencia vital inmediata; sin respiración y circulación, la hemorragia pasa a un segundo plano."
+ },
+ {
+  "id": "T16-022",
+  "tipo": "mcq",
+  "pregunta": "Observa un accidente en una autopista. ¿Dónde debe colocar la señal V-16 o los triángulos?",
+  "opciones": [
+   "Justo detrás del vehículo.",
+   "A una distancia suficiente para alertar a los conductores a tiempo, generalmente 50 metros.",
+   "No es necesario colocarlos si hay muchas luces de emergencia."
+  ],
+  "correcta": 1,
+  "explicacion": "La distancia debe permitir que el resto de conductores reaccionen con antelación, evitando un impacto contra el vehículo accidentado."
+ },
+ {
+  "id": "T16-023",
+  "tipo": "mcq",
+  "pregunta": "Está realizando RCP a una víctima y llega otra persona que dice saber primeros auxilios. ¿Qué debe hacer?",
+  "opciones": [
+   "Dejar que ella continúe sola.",
+   "Coordinarse para alternarse en las compresiones cada 2 minutos para evitar la fatiga.",
+   "Pedirle que se encargue solo de avisar al 112."
+  ],
+  "correcta": 1,
+  "explicacion": "La RCP es físicamente agotadora. Alternar a los socorristas es la mejor forma de mantener la calidad de las compresiones."
+ },
+ {
+  "id": "T16-024",
+  "tipo": "mcq",
+  "pregunta": "Un vehículo está accidentado y empieza a salir humo del motor, pero no hay llamas. ¿Debe sacar a los heridos?",
+  "opciones": [
+   "Sí, ante el riesgo de incendio, debe extraerlos con cuidado extremo.",
+   "No, debe esperar a que lleguen los bomberos.",
+   "Sí, pero solo si no están sujetos por el cinturón."
+  ],
+  "correcta": 0,
+  "explicacion": "El humo es un indicio claro de riesgo de incendio, lo que justifica la extracción de urgencia para salvar la vida de los ocupantes."
+ },
+ {
+  "id": "T16-025",
+  "tipo": "mcq",
+  "pregunta": "Durante la RCP, ¿qué profundidad deben tener las compresiones torácicas en un adulto?",
+  "opciones": [
+   "Aproximadamente 5-6 centímetros.",
+   "No es necesario medirlo, basta con presionar un poco.",
+   "Lo suficiente para hundir completamente el tórax."
+  ],
+  "correcta": 0,
+  "explicacion": "La compresión efectiva requiere una profundidad de 5 a 6 cm para lograr el flujo sanguíneo adecuado."
+ },
+ {
+  "id": "T16-026",
+  "tipo": "mcq",
+  "pregunta": "Al llamar al 112, el operador le pide que describa el estado de los heridos. ¿Qué debe hacer?",
+  "opciones": [
+   "Dar una descripción detallada, aunque no sea experto, para ayudar.",
+   "Decir que no sabe y colgar.",
+   "Mentir sobre la gravedad para que vengan más rápido."
+  ],
+  "correcta": 0,
+  "explicacion": "Proporcionar toda la información disponible, aunque sea básica, permite a los servicios organizar mejor los recursos necesarios."
+ },
+ {
+  "id": "T16-027",
+  "tipo": "mcq",
+  "pregunta": "Tras un accidente de moto, la víctima está tendida en la calzada, consciente pero muy nerviosa. ¿Qué debe hacer con el casco?",
+  "opciones": [
+   "Quitárselo con mucho cuidado para tranquilizarla.",
+   "Mantenerlo puesto y asegurar que no mueva el cuello.",
+   "Pedirle que se lo quite ella misma."
+  ],
+  "correcta": 1,
+  "explicacion": "No se debe quitar el casco ni permitir que la víctima se lo quite, ya que cualquier movimiento del cuello puede ser catastrófico."
+ },
+ {
+  "id": "T16-028",
+  "tipo": "mcq",
+  "pregunta": "Si al realizar las insuflaciones de aire el pecho de la víctima no se eleva, ¿qué debe hacer?",
+  "opciones": [
+   "Soplar con mucha más fuerza.",
+   "Comprobar si hay un objeto extraño en la boca y asegurarse de que la cabeza esté bien inclinada.",
+   "Dejar de realizar insuflaciones y continuar solo con compresiones."
+  ],
+  "correcta": 1,
+  "explicacion": "La falta de elevación indica una obstrucción. Se debe verificar la vía aérea antes de insistir en la ventilación."
+ },
+ {
+  "id": "T16-029",
+  "tipo": "mcq",
+  "pregunta": "Un herido en un accidente le pide desesperadamente agua para beber. ¿Qué debe hacer?",
+  "opciones": [
+   "Darle agua, ya que puede estar deshidratado.",
+   "No darle de beber, ya que podría necesitar una intervención quirúrgica inmediata.",
+   "Darle poca cantidad."
+  ],
+  "correcta": 1,
+  "explicacion": "No se debe dar líquidos ni alimentos a ningún herido grave, pues pueden causar vómitos o complicar una posible anestesia en el hospital."
+ },
+ {
+  "id": "T16-030",
+  "tipo": "mcq",
+  "pregunta": "Está en un accidente y debe señalizar la zona. ¿Qué debe hacer antes de salir del vehículo?",
+  "opciones": [
+   "Encender las luces de emergencia.",
+   "Dejar el motor en marcha.",
+   "Asegurarse de que el freno de mano está quitado."
+  ],
+  "correcta": 0,
+  "explicacion": "Las luces de emergencia son esenciales para avisar al resto de usuarios de la situación de riesgo."
+ },
+ {
+  "id": "T16-031",
+  "tipo": "mcq",
+  "pregunta": "En una RCP, ¿cuándo se deben interrumpir las compresiones torácicas?",
+  "opciones": [
+   "Solo si la víctima se mueve o empieza a respirar, o llega personal sanitario.",
+   "Cada 10 minutos para descansar.",
+   "Nunca, aunque la víctima no responda."
+  ],
+  "correcta": 0,
+  "explicacion": "La RCP solo se detiene cuando hay signos de vida, el socorrista está exhausto o hay relevo profesional."
+ },
+ {
+  "id": "T16-032",
+  "tipo": "mcq",
+  "pregunta": "Si presencia un accidente y no es capaz de realizar primeros auxilios, ¿cuál es su actuación correcta?",
+  "opciones": [
+   "No hacer nada, ya que podría causar más daño.",
+   "Proteger la zona, avisar al 112 y permanecer allí sin mover a los heridos hasta que llegue la ayuda.",
+   "Intentar sacar a los heridos rápido."
+  ],
+  "correcta": 1,
+  "explicacion": "Avisar y proteger es la ayuda mínima indispensable y obligatoria, evitando siempre manipular a las víctimas si no se tiene formación."
+ },
+ {
+  "id": "T16-033",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica el Código Penal respecto a un conductor que, tras un accidente, abandona el lugar sin prestar auxilio?",
+  "opciones": [
+   "Es una infracción administrativa leve.",
+   "Puede constituir un delito de omisión del deber de socorro.",
+   "Es legal siempre que no haya heridos graves."
+  ],
+  "correcta": 1,
+  "explicacion": "El artículo 195 del Código Penal sanciona penalmente a quien no socorre a una persona en peligro manifiesto y grave, pudiendo hacerlo sin riesgo propio."
+ },
+ {
+  "id": "T16-034",
+  "tipo": "mcq",
+  "pregunta": "Ante una hemorragia grave en un brazo, ¿cuál es la primera medida a tomar?",
+  "opciones": [
+   "Hacer un torniquete inmediatamente.",
+   "Aplicar presión directa sobre la herida.",
+   "Elevar el brazo sin presionar."
+  ],
+  "correcta": 1,
+  "explicacion": "La presión directa es el método de elección. El torniquete es una medida de último recurso solo cuando la presión directa falla o en amputaciones."
+ },
+ {
+  "id": "T16-035",
+  "tipo": "mcq",
+  "pregunta": "Un motorista ha sufrido una caída. ¿Cuál de las siguientes afirmaciones es CORRECTA?",
+  "opciones": [
+   "Es conveniente quitarle el casco para comprobar si tiene lesiones en la cabeza.",
+   "No se debe retirar el casco para evitar daños cervicales adicionales.",
+   "Solo se debe retirar el casco si la víctima lo solicita."
+  ],
+  "correcta": 1,
+  "explicacion": "La estabilidad de la columna cervical es prioritaria. Retirar el casco sin técnica profesional suele mover el cuello y agravar las lesiones."
+ },
+ {
+  "id": "T16-036",
+  "tipo": "mcq",
+  "pregunta": "Si un herido grave está en un vehículo accidentado y NO hay riesgo de incendio ni explosión, ¿debe extraerlo?",
+  "opciones": [
+   "Sí, para que los servicios de emergencia lo atiendan más rápido.",
+   "No, debe dejarlo dentro hasta que llegue personal especializado.",
+   "Sí, pero solo si es necesario para practicarle la RCP."
+  ],
+  "correcta": 1,
+  "explicacion": "La regla de oro es no mover al herido a menos que el riesgo exterior sea mortal. La extracción sin técnica adecuada es la causa de muchas lesiones medulares definitivas."
+ },
+ {
+  "id": "T16-037",
+  "tipo": "mcq",
+  "pregunta": "Al presenciar un accidente, ¿está obligado a señalizar la zona?",
+  "opciones": [
+   "Solo si su vehículo es el que ha causado el accidente.",
+   "Sí, como conductor está obligado a colaborar en la seguridad de la vía.",
+   "No, es una tarea exclusiva de los agentes de tráfico."
+  ],
+  "correcta": 1,
+  "explicacion": "La LSV y el RGC establecen la obligación de los usuarios de la vía de colaborar en la seguridad ante una emergencia."
+ },
+ {
+  "id": "T16-038",
+  "tipo": "mcq",
+  "pregunta": "Ante una hemorragia nasal (epistaxis), ¿qué debe hacer?",
+  "opciones": [
+   "Inclinar la cabeza hacia atrás para que la sangre no salga.",
+   "Inclinar la cabeza hacia adelante y presionar el tabique nasal.",
+   "Introducir un algodón en la fosa nasal y esperar."
+  ],
+  "correcta": 1,
+  "explicacion": "Inclinar la cabeza hacia atrás hace que la sangre baje por la garganta, provocando arcadas o vómitos. Hacia adelante permite que salga sin obstruir las vías respiratorias."
+ },
+ {
+  "id": "T16-039",
+  "tipo": "mcq",
+  "pregunta": "Durante una espera de auxilio, ¿es recomendable ofrecer una manta o abrigo al herido?",
+  "opciones": [
+   "No, podría provocarle más nerviosismo.",
+   "Sí, para prevenir la hipotermia, que es un riesgo frecuente en accidentados.",
+   "Solo si el herido lo pide expresamente."
+  ],
+  "correcta": 1,
+  "explicacion": "El shock post-traumático suele ir acompañado de un descenso de temperatura corporal. Prevenir la hipotermia es una parte crucial del socorro."
+ },
+ {
+  "id": "T16-040",
+  "tipo": "mcq",
+  "pregunta": "Si el vehículo accidentado está en una vía rápida, ¿qué precaución adicional debe tomar?",
+  "opciones": [
+   "Caminar por el arcén en sentido contrario al tráfico para hacerse ver.",
+   "No cruzar nunca la calzada y permanecer siempre en un lugar seguro fuera de la zona de rodadura.",
+   "Hacer señales acústicas para detener el tráfico por completo."
+  ],
+  "correcta": 1,
+  "explicacion": "En vías rápidas (autopistas/autovías), el mayor peligro es ser atropellado al intentar cruzar la calzada. La seguridad personal es lo primero."
+ },
+ {
+  "id": "T16-041",
+  "tipo": "mcq",
+  "pregunta": "En la RCP, ¿por qué es importante el ritmo de 100 a 120 compresiones por minuto?",
+  "opciones": [
+   "Porque es el ritmo de la música más popular.",
+   "Porque es el rango donde la perfusión sanguínea es más efectiva.",
+   "Porque es la velocidad máxima a la que se puede mover el corazón."
+  ],
+  "correcta": 1,
+  "explicacion": "La evidencia científica demuestra que este ritmo optimiza la presión arterial generada artificialmente, maximizando la supervivencia."
+ },
+ {
+  "id": "T16-042",
+  "tipo": "mcq",
+  "pregunta": "Un herido se queja de un dolor intenso en la espalda tras un alcance trasero. ¿Qué sospecha?",
+  "opciones": [
+   "Una simple contractura muscular por nerviosismo.",
+   "Una posible lesión medular que exige inmovilidad absoluta.",
+   "Una rotura de costillas sin importancia."
+  ],
+  "correcta": 1,
+  "explicacion": "Ante un accidente con impacto, cualquier dolor de espalda debe tratarse como una posible lesión medular hasta que se demuestre lo contrario."
+ },
+ {
+  "id": "T16-043",
+  "tipo": "mcq",
+  "pregunta": "Al intentar ayudar, el conductor del otro vehículo se muestra agresivo. ¿Qué debe hacer?",
+  "opciones": [
+   "Responder a la agresión para defenderse.",
+   "Anteponer su seguridad personal, alejarse y llamar a la policía desde un lugar seguro.",
+   "Ignorar la agresión y seguir socorriendo al herido."
+  ],
+  "correcta": 1,
+  "explicacion": "El protocolo PAS no exige poner en riesgo la integridad física propia ante situaciones violentas. La policía debe intervenir en estos casos."
+ },
+ {
+  "id": "T16-044",
+  "tipo": "mcq",
+  "pregunta": "Un torniquete solo está indicado en...",
+  "opciones": [
+   "Todas las hemorragias graves en extremidades.",
+   "Amputaciones o cuando la presión directa no es efectiva.",
+   "Heridas pequeñas en las piernas."
+  ],
+  "correcta": 1,
+  "explicacion": "El torniquete corta la circulación totalmente y puede dañar tejidos sanos, por lo que su uso está restringido a casos donde la vida corre riesgo extremo."
+ },
+ {
+  "id": "T16-045",
+  "tipo": "mcq",
+  "pregunta": "¿Qué es la 'evaluación primaria' de un herido?",
+  "opciones": [
+   "Un examen detallado de todas sus fracturas.",
+   "Una comprobación rápida de constantes vitales: consciencia y respiración.",
+   "La limpieza de las heridas superficiales."
+  ],
+  "correcta": 1,
+  "explicacion": "La evaluación primaria busca identificar riesgos de muerte inmediata, no diagnosticar todas las lesiones, lo cual es competencia médica."
+ },
+ {
+  "id": "T17-001",
+  "tipo": "cloze",
+  "pregunta": "Para realizar una conducción eficiente, al arrancar el motor se debe hacer {{c1::sin acelerar}}.",
+  "explicacion": "Acelerar al arrancar el motor es innecesario, consume combustible y aumenta las emisiones sin aportar beneficio mecánico."
+ },
+ {
+  "id": "T17-002",
+  "tipo": "cloze",
+  "pregunta": "En motores de gasolina, tras arrancar el motor se debe iniciar la marcha de {{c1::inmediato}}.",
+  "explicacion": "Los motores de gasolina modernos alcanzan su temperatura de funcionamiento óptima más rápido circulando que al ralentí."
+ },
+ {
+  "id": "T17-003",
+  "tipo": "cloze",
+  "pregunta": "En motores diésel, tras arrancar el motor se recomienda esperar unos {{c1::segundos}} antes de iniciar la marcha.",
+  "explicacion": "Esta breve espera permite que el aceite alcance la presión necesaria para lubricar adecuadamente las partes móviles del motor."
+ },
+ {
+  "id": "T17-004",
+  "tipo": "cloze",
+  "pregunta": "Para una conducción eficiente, se debe circular con las marchas lo más {{c1::largas}} posibles.",
+  "explicacion": "Utilizar marchas largas permite al motor girar a menos revoluciones, reduciendo el consumo de combustible."
+ },
+ {
+  "id": "T17-005",
+  "tipo": "cloze",
+  "pregunta": "En un motor de gasolina, se recomienda cambiar de marcha entre {{c1::2000 y 2500}} rpm.",
+  "explicacion": "Mantenerse en este rango optimiza el equilibrio entre consumo eficiente y potencia disponible."
+ },
+ {
+  "id": "T17-006",
+  "tipo": "cloze",
+  "pregunta": "En un motor diésel, se recomienda cambiar de marcha entre {{c1::1500 y 2000}} rpm.",
+  "explicacion": "Los motores diésel ofrecen más par motor a bajas revoluciones, permitiendo cambios más tempranos que los de gasolina."
+ },
+ {
+  "id": "T17-007",
+  "tipo": "cloze",
+  "pregunta": "Con lluvia, existe un peligroso fenómeno llamado {{c1::aquaplaning}} donde el neumático pierde contacto con el pavimento.",
+  "explicacion": "El aquaplaning ocurre cuando se forma una película de agua entre el neumático y la carretera, provocando la pérdida de adherencia."
+ },
+ {
+  "id": "T17-008",
+  "tipo": "cloze",
+  "pregunta": "Si las ruedas patinan al arrancar en nieve o hielo, se recomienda intentar hacerlo en {{c1::marchas largas}}.",
+  "explicacion": "Arrancar en segunda o tercera marcha reduce el par motor enviado a las ruedas, minimizando el deslizamiento."
+ },
+ {
+  "id": "T17-009",
+  "tipo": "cloze",
+  "pregunta": "Con viento fuerte, existe peligro de desvío de trayectoria, especialmente al {{c1::adelantar}} vehículos voluminosos.",
+  "explicacion": "El efecto pantalla al adelantar a un vehículo grande puede provocar cambios repentinos en la presión del viento sobre su coche."
+ },
+ {
+  "id": "T17-010",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica el artículo 45 del Reglamento General de Circulación sobre la velocidad?",
+  "opciones": [
+   "Que debe adaptarse a las circunstancias de la vía y el vehículo.",
+   "Que debe ser siempre la máxima permitida.",
+   "Que debe ser inferior a 50 km/h en todos los casos."
+  ],
+  "correcta": 0,
+  "explicacion": "El RGC art. 45 establece que el conductor debe adaptar la velocidad a las condiciones de la vía, el tráfico y las circunstancias meteorológicas."
+ },
+ {
+  "id": "T17-011",
+  "tipo": "mcq",
+  "pregunta": "Para una conducción eficiente, ¿cómo debe circular con las marchas?",
+  "opciones": [
+   "Lo más largas posibles y a revoluciones bajas.",
+   "Lo más cortas posibles y a revoluciones altas.",
+   "En punto muerto siempre que sea posible."
+  ],
+  "correcta": 0,
+  "explicacion": "Utilizar marchas largas mantiene el motor a menos revoluciones, lo que reduce el consumo de combustible."
+ },
+ {
+  "id": "T17-012",
+  "tipo": "mcq",
+  "pregunta": "Ante la presencia de lluvia, ¿cuál es la medida preventiva más adecuada?",
+  "opciones": [
+   "Aumentar la velocidad para salir pronto de la lluvia.",
+   "Reducir la velocidad y aumentar la distancia de seguridad.",
+   "Frenar bruscamente para probar la adherencia."
+  ],
+  "correcta": 1,
+  "explicacion": "La reducción de velocidad y el aumento de la distancia de seguridad son esenciales para evitar el aquaplaning y compensar la mayor distancia de frenado."
+ },
+ {
+  "id": "T17-013",
+  "tipo": "mcq",
+  "pregunta": "Al circular con nieve o hielo, si el vehículo patina al arrancar, ¿qué debe hacer?",
+  "opciones": [
+   "Acelerar a fondo para superar el obstáculo.",
+   "Intentar arrancar en marchas largas (segunda o tercera).",
+   "Poner la primera marcha y embragar bruscamente."
+  ],
+  "correcta": 1,
+  "explicacion": "Arrancar en marchas largas ayuda a evitar que las ruedas motrices patinen al tener menos par motor instantáneo."
+ },
+ {
+  "id": "T17-014",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica el artículo 46 del RGC en relación a las condiciones adversas?",
+  "opciones": [
+   "Que se debe moderar la velocidad y, si es preciso, detenerse.",
+   "Que está prohibido circular con lluvia o nieve.",
+   "Que se debe circular obligatoriamente a una velocidad mínima."
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 46 del RGC ordena moderar la velocidad en condiciones climatológicas adversas o cuando las condiciones de la vía lo exijan."
+ },
+ {
+  "id": "T17-015",
+  "tipo": "mcq",
+  "pregunta": "¿Es correcto circular en punto muerto para ahorrar combustible?",
+  "opciones": [
+   "Sí, es la técnica más eficiente.",
+   "No, es peligroso y no ahorra combustible.",
+   "Solo si el motor es de inyección electrónica."
+  ],
+  "correcta": 1,
+  "explicacion": "Circular en punto muerto, además de no ahorrar (el motor sigue consumiendo para mantenerse al ralentí), reduce el control sobre el vehículo."
+ },
+ {
+  "id": "T17-016",
+  "tipo": "mcq",
+  "pregunta": "¿Qué debe hacer si al circular con nieve es obligatorio el uso de cadenas?",
+  "opciones": [
+   "Colocarlas en todas las ruedas del vehículo.",
+   "Colocarlas en las ruedas motrices.",
+   "Colocarlas solo en las ruedas delanteras."
+  ],
+  "correcta": 1,
+  "explicacion": "Las cadenas deben instalarse en las ruedas motrices para garantizar la tracción necesaria."
+ },
+ {
+  "id": "T17-017",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es el rango recomendado para cambiar de marcha en un motor de gasolina?",
+  "opciones": [
+   "Entre 1500 y 2000 rpm.",
+   "Entre 2000 y 2500 rpm.",
+   "Por encima de 3000 rpm."
+  ],
+  "correcta": 1,
+  "explicacion": "Este rango permite una conducción eficiente equilibrando el consumo y el rendimiento del motor de gasolina."
+ },
+ {
+  "id": "T17-018",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es el rango recomendado para cambiar de marcha en un motor diésel?",
+  "opciones": [
+   "Entre 1500 y 2000 rpm.",
+   "Entre 2000 y 2500 rpm.",
+   "Por debajo de 1000 rpm."
+  ],
+  "correcta": 0,
+  "explicacion": "Los motores diésel permiten cambios a menores revoluciones debido a su curva de par motor."
+ },
+ {
+  "id": "T17-019",
+  "tipo": "mcq",
+  "pregunta": "¿Qué factor aumenta el peligro al adelantar a vehículos voluminosos con viento fuerte?",
+  "opciones": [
+   "El aumento de la visibilidad.",
+   "El efecto pantalla y las ráfagas laterales.",
+   "La mayor estabilidad del vehículo al adelantar."
+  ],
+  "correcta": 1,
+  "explicacion": "El vehículo voluminoso protege del viento y, al rebasarlo, el conductor se ve expuesto súbitamente a ráfagas laterales."
+ },
+ {
+  "id": "T17-020",
+  "tipo": "mcq",
+  "pregunta": "¿Por qué es peligroso frenar bruscamente con lluvia?",
+  "opciones": [
+   "Porque puede bloquear las ruedas y provocar el aquaplaning.",
+   "Porque el motor se calienta demasiado.",
+   "Porque aumenta el consumo de combustible."
+  ],
+  "correcta": 0,
+  "explicacion": "El frenado brusco en condiciones de baja adherencia puede llevar al bloqueo de las ruedas y la pérdida total del control."
+ },
+ {
+  "id": "T17-021",
+  "tipo": "mcq",
+  "pregunta": "Con un motor de gasolina, al arrancar, ¿cuándo debe iniciar la marcha?",
+  "opciones": [
+   "Esperar a que el motor esté a temperatura de servicio.",
+   "De inmediato.",
+   "Esperar unos segundos para calentar el aceite."
+  ],
+  "correcta": 1,
+  "explicacion": "Los motores de gasolina están diseñados para empezar a circular inmediatamente tras el arranque."
+ },
+ {
+  "id": "T17-022",
+  "tipo": "mcq",
+  "pregunta": "Circula por una autovía con un turismo de gasolina. ¿A cuántas revoluciones es aconsejable cambiar a una marcha superior para optimizar el consumo?",
+  "opciones": [
+   "A 1200 rpm.",
+   "A 2200 rpm.",
+   "A 3500 rpm."
+  ],
+  "correcta": 1,
+  "explicacion": "2200 rpm está dentro del rango recomendado de 2000-2500 rpm para motores de gasolina."
+ },
+ {
+  "id": "T17-023",
+  "tipo": "mcq",
+  "pregunta": "Conduce por una vía interurbana y comienza a llover con intensidad. ¿Qué acción es la más correcta?",
+  "opciones": [
+   "Reducir la velocidad y aumentar la distancia de seguridad con el vehículo de delante.",
+   "Aumentar la velocidad para reducir el tiempo de exposición a la lluvia.",
+   "Continuar a la misma velocidad pero encendiendo los intermitentes de emergencia."
+  ],
+  "correcta": 0,
+  "explicacion": "Ante lluvia intensa, la prudencia exige reducir velocidad y ampliar la distancia de seguridad por la menor adherencia."
+ },
+ {
+  "id": "T17-024",
+  "tipo": "mcq",
+  "pregunta": "Tiene un turismo con motor diésel. ¿En qué rango de revoluciones debería realizar el cambio de marchas para una conducción eficiente?",
+  "opciones": [
+   "Entre 1000 y 1500 rpm.",
+   "Entre 1500 y 2000 rpm.",
+   "Entre 2500 y 3000 rpm."
+  ],
+  "correcta": 1,
+  "explicacion": "Este es el rango óptimo establecido para motores diésel para mejorar la eficiencia y reducir emisiones."
+ },
+ {
+  "id": "T17-025",
+  "tipo": "mcq",
+  "pregunta": "Va a adelantar a un camión en un día de mucho viento lateral. ¿Qué precaución especial debe tomar?",
+  "opciones": [
+   "Acelerar al máximo para pasar rápidamente.",
+   "Sujetar firmemente el volante y estar preparado para corregir la trayectoria.",
+   "Circular pegado al camión para evitar el viento."
+  ],
+  "correcta": 1,
+  "explicacion": "Es necesario anticipar el cambio en la presión del viento al salir de la zona de protección del camión."
+ },
+ {
+  "id": "T17-026",
+  "tipo": "mcq",
+  "pregunta": "Al arrancar su vehículo, observa que es de motor diésel. ¿Qué debe hacer antes de iniciar la marcha?",
+  "opciones": [
+   "Acelerar varias veces para calentar el motor.",
+   "Esperar unos segundos a que el aceite lubrique el motor.",
+   "Iniciar la marcha inmediatamente."
+  ],
+  "correcta": 1,
+  "explicacion": "En los motores diésel, una breve espera permite que el aceite alcance la presión necesaria para una correcta lubricación."
+ },
+ {
+  "id": "T17-027",
+  "tipo": "mcq",
+  "pregunta": "Si las ruedas patinan sobre hielo al intentar arrancar, ¿qué maniobra es correcta?",
+  "opciones": [
+   "Poner primera velocidad y acelerar suavemente.",
+   "Poner segunda o tercera velocidad y acelerar con mucha suavidad.",
+   "Poner punto muerto y acelerar para que las ruedas ganen inercia."
+  ],
+  "correcta": 1,
+  "explicacion": "Arrancar en marchas largas reduce la fuerza enviada a las ruedas, evitando el patinamiento sobre superficies deslizantes."
+ },
+ {
+  "id": "T17-028",
+  "tipo": "mcq",
+  "pregunta": "¿Qué técnica de conducción ayuda a reducir el consumo de combustible y las emisiones?",
+  "opciones": [
+   "Circular siempre con el motor a altas revoluciones.",
+   "Circular con marchas largas y a revoluciones bajas.",
+   "Circular a mayor velocidad para realizar menos tiempo de viaje."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso de marchas largas mantiene el motor en un régimen de funcionamiento más eficiente."
+ },
+ {
+  "id": "T17-029",
+  "tipo": "mcq",
+  "pregunta": "Ante una situación de aquaplaning, ¿qué debe hacer?",
+  "opciones": [
+   "Frenar intensamente hasta recuperar el control.",
+   "Girar el volante bruscamente para volver a la trayectoria.",
+   "Mantener la dirección firme, no frenar y levantar el pie del acelerador."
+  ],
+  "correcta": 2,
+  "explicacion": "No se debe frenar ni girar bruscamente; se debe reducir la velocidad levantando el pie del acelerador para recuperar adherencia."
+ },
+ {
+  "id": "T17-030",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si circula habitualmente en punto muerto?",
+  "opciones": [
+   "Ahorra combustible y cuida el motor.",
+   "Aumenta la seguridad del vehículo.",
+   "El vehículo es menos controlable y no hay ahorro real de combustible."
+  ],
+  "correcta": 2,
+  "explicacion": "La circulación en punto muerto anula el freno motor, reduciendo el control, y no ahorra combustible debido al ralentí."
+ },
+ {
+  "id": "T17-031",
+  "tipo": "mcq",
+  "pregunta": "Al circular con viento, ¿en qué punto del adelantamiento a un vehículo voluminoso hay mayor riesgo de desvío?",
+  "opciones": [
+   "Al inicio del adelantamiento.",
+   "Al rebasar al vehículo (efecto pantalla).",
+   "Al finalizar el adelantamiento."
+  ],
+  "correcta": 1,
+  "explicacion": "Al rebasar el vehículo, se pierde el efecto protector contra el viento y aparecen repentinamente las ráfagas laterales."
+ },
+ {
+  "id": "T17-032",
+  "tipo": "mcq",
+  "pregunta": "Un motor de gasolina, ¿cuál es la forma correcta de arrancar?",
+  "opciones": [
+   "Acelerando ligeramente.",
+   "Sin acelerar.",
+   "Acelerando a fondo para que el motor coja vueltas."
+  ],
+  "correcta": 1,
+  "explicacion": "Arrancar sin acelerar es la práctica correcta para la eficiencia y vida útil del motor de gasolina."
+ },
+ {
+  "id": "T17-033",
+  "tipo": "mcq",
+  "pregunta": "Si es obligatorio el uso de cadenas, ¿donde debe ponerlas en un turismo de tracción delantera?",
+  "opciones": [
+   "En las ruedas traseras.",
+   "En las ruedas delanteras.",
+   "Es indiferente."
+  ],
+  "correcta": 1,
+  "explicacion": "Las cadenas se instalan en las ruedas motrices, que en este caso son las delanteras."
+ },
+ {
+  "id": "T17-034",
+  "tipo": "mcq",
+  "pregunta": "Usted circula con un turismo diésel y cree que para ahorrar debe circular en punto muerto cuando baja una cuesta. ¿Es correcto?",
+  "opciones": [
+   "Sí, porque el motor deja de consumir al no estar engranado.",
+   "No, es una práctica peligrosa y el motor sigue consumiendo.",
+   "Sí, pero solo si la pendiente tiene una inclinación superior al 5%."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una trampa clásica. Circular en punto muerto no ahorra combustible y es peligroso al perder el freno motor."
+ },
+ {
+  "id": "T17-035",
+  "tipo": "mcq",
+  "pregunta": "Las ruedas de su vehículo patinan sobre nieve densa al intentar iniciar la marcha. ¿Qué hace?",
+  "opciones": [
+   "Acelera con fuerza en primera marcha para salir del sitio.",
+   "Pone primera y desembraga poco a poco.",
+   "Intenta arrancar en marchas largas como segunda o tercera."
+  ],
+  "correcta": 2,
+  "explicacion": "La trampa es insistir en la primera marcha, lo cual genera un exceso de par que provoca más patinamiento."
+ },
+ {
+  "id": "T17-036",
+  "tipo": "mcq",
+  "pregunta": "Para conducir eficientemente un vehículo diésel, usted cambia de marcha a 2600 rpm. ¿Qué opina de esta conducta?",
+  "opciones": [
+   "Es la forma óptima de conducir.",
+   "Es incorrecto; debería cambiar entre 1500 y 2000 rpm.",
+   "Es incorrecto; debería cambiar por encima de 3000 rpm."
+  ],
+  "correcta": 1,
+  "explicacion": "El distractor es una cifra alta para un diésel, que se encuentra fuera del rango recomendado (1500-2000 rpm)."
+ },
+ {
+  "id": "T17-037",
+  "tipo": "mcq",
+  "pregunta": "Ante una ráfaga de viento lateral fuerte durante un adelantamiento, ¿qué debe evitar?",
+  "opciones": [
+   "Sujetar con firmeza el volante.",
+   "Realizar movimientos bruscos de dirección o frenazos.",
+   "Reducir ligeramente la velocidad si es necesario."
+  ],
+  "correcta": 1,
+  "explicacion": "Los movimientos bruscos ante el viento lateral desestabilizan el vehículo peligrosamente."
+ },
+ {
+  "id": "T17-038",
+  "tipo": "mcq",
+  "pregunta": "Para arrancar un motor de gasolina, ¿es conveniente acelerar para que el motor se caliente más rápido?",
+  "opciones": [
+   "Sí, es una técnica de conducción eficiente.",
+   "No, es innecesario y contraproducente.",
+   "Solo en invierno."
+  ],
+  "correcta": 1,
+  "explicacion": "Acelerar en frío aumenta el desgaste y el consumo, sin acelerar el calentamiento del motor de manera eficiente."
+ },
+ {
+  "id": "T17-039",
+  "tipo": "mcq",
+  "pregunta": "Usted circula con lluvia y nota aquaplaning. ¿Cuál es su reacción correcta?",
+  "opciones": [
+   "Frenar fuertemente para recuperar adherencia.",
+   "Girar el volante en sentido contrario a la deriva.",
+   "No frenar, mantener la dirección y levantar el pie del acelerador."
+  ],
+  "correcta": 2,
+  "explicacion": "El distractor es frenar o girar, acciones que agravan la pérdida de control en caso de aquaplaning."
+ },
+ {
+  "id": "T17-040",
+  "tipo": "mcq",
+  "pregunta": "Si tiene que cambiar de marcha en un turismo de gasolina, ¿a qué revoluciones lo hará para ser eficiente?",
+  "opciones": [
+   "A 1200 rpm, para no gastar nada.",
+   "Entre 2000 y 2500 rpm.",
+   "A 4000 rpm, para tener más potencia por si acaso."
+  ],
+  "correcta": 1,
+  "explicacion": "Los otros rangos son ineficientes o perjudiciales (1200 es demasiado bajo y 4000 es innecesariamente alto para eficiencia)."
+ },
+ {
+  "id": "T17-041",
+  "tipo": "mcq",
+  "pregunta": "En una carretera con nieve, ¿debe colocar las cadenas en las cuatro ruedas?",
+  "opciones": [
+   "Sí, es obligatorio por el Reglamento.",
+   "No, solo en las ruedas motrices.",
+   "Es indiferente."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una trampa; el Reglamento exige cadenas en las ruedas motrices, no en las cuatro."
+ },
+ {
+  "id": "T17-042",
+  "tipo": "mcq",
+  "pregunta": "Como norma general, la conducción eficiente y medioambiental recomienda:",
+  "opciones": [
+   "Circular en punto muerto para aprovechar la inercia.",
+   "Circular con marchas largas a bajas revoluciones.",
+   "Circular a altas revoluciones para mejorar la respuesta del motor."
+  ],
+  "correcta": 1,
+  "explicacion": "Circular a altas revoluciones aumenta drásticamente el consumo; la eficiencia está en marchas largas y bajas rpm."
+ },
+ {
+  "id": "T17-043",
+  "tipo": "mcq",
+  "pregunta": "Si adelanta a un vehículo voluminoso con viento lateral, ¿qué debería esperar al rebasarlo?",
+  "opciones": [
+   "Que el viento cese repentinamente.",
+   "Una ráfaga de viento lateral al salir de la zona de protección.",
+   "Que el vehículo adelantado se detenga."
+  ],
+  "correcta": 1,
+  "explicacion": "La trampa es subestimar el cambio en la carga de viento sobre el vehículo al salir de la protección del camión."
+ },
+ {
+  "id": "T17-044",
+  "tipo": "mcq",
+  "pregunta": "Usted circula con un turismo diésel a 1400 rpm. ¿Debería reducir marcha?",
+  "opciones": [
+   "Sí, para mantener el motor dentro del rango eficiente (1500-2000 rpm).",
+   "No, es el rango ideal para diésel.",
+   "No, debería subir a 3000 rpm para limpiar el motor."
+  ],
+  "correcta": 0,
+  "explicacion": "Circular por debajo del rango de par motor óptimo es ineficiente y puede forzar mecánicamente el motor."
+ },
+ {
+  "id": "T17-045",
+  "tipo": "mcq",
+  "pregunta": "Ante una frenada sobre pavimento mojado, ¿es conveniente pisar el pedal a fondo?",
+  "opciones": [
+   "Sí, para que el sistema ABS funcione al máximo.",
+   "No, es preferible frenar de forma progresiva y dosificada.",
+   "Solo si el coche lleva control de estabilidad."
+  ],
+  "correcta": 1,
+  "explicacion": "Frenar a fondo bruscamente, aunque tengas ABS, es una maniobra peligrosa en suelo mojado; lo ideal es la progresividad."
+ },
+ {
+  "id": "T18-001",
+  "tipo": "cloze",
+  "pregunta": "Las infracciones leves en el ámbito administrativo conllevan una sanción de hasta {{c1::100}} euros.",
+  "explicacion": "Según la LSV, las infracciones se clasifican en leves (hasta 100 euros), graves y muy graves."
+ },
+ {
+  "id": "T18-002",
+  "tipo": "cloze",
+  "pregunta": "La cuantía económica asociada a una infracción grave es de {{c1::200}} euros.",
+  "explicacion": "Las infracciones graves están sancionadas con 200 euros y la posible pérdida de puntos."
+ },
+ {
+  "id": "T18-003",
+  "tipo": "cloze",
+  "pregunta": "Las infracciones muy graves conllevan una sanción económica de {{c1::500}} euros o más.",
+  "explicacion": "Las infracciones muy graves suponen una multa de 500 euros o más y una importante detracción de puntos."
+ },
+ {
+  "id": "T18-004",
+  "tipo": "cloze",
+  "pregunta": "Un conductor novel comienza con un saldo inicial de {{c1::8}} puntos.",
+  "explicacion": "El saldo inicial asignado a los conductores noveles según la normativa es de 8 puntos."
+ },
+ {
+  "id": "T18-005",
+  "tipo": "cloze",
+  "pregunta": "Tras dos años sin cometer infracciones, el saldo de puntos de un conductor novel pasa a ser {{c1::12}} puntos.",
+  "explicacion": "Si no se cometen infracciones, el saldo aumenta progresivamente hasta alcanzar el estándar de 12 puntos."
+ },
+ {
+  "id": "T18-006",
+  "tipo": "cloze",
+  "pregunta": "El número máximo de puntos que puede llegar a tener un conductor es {{c1::15}} puntos.",
+  "explicacion": "Los conductores pueden acumular puntos por buena conducción hasta un máximo de 15."
+ },
+ {
+  "id": "T18-007",
+  "tipo": "cloze",
+  "pregunta": "Conducir sujetando con la mano un dispositivo de telefonía móvil supone la detracción de {{c1::6}} puntos.",
+  "explicacion": "Esta infracción grave castiga duramente el uso del móvil por el riesgo que conlleva."
+ },
+ {
+  "id": "T18-008",
+  "tipo": "cloze",
+  "pregunta": "No hacer uso del cinturón de seguridad o del sistema de retención infantil (SRI) supone la pérdida de {{c1::4}} puntos.",
+  "explicacion": "La normativa de seguridad vial penaliza con 4 puntos la no utilización de estos sistemas obligatorios."
+ },
+ {
+  "id": "T18-009",
+  "tipo": "cloze",
+  "pregunta": "Constituye delito contra la seguridad vial conducir con una tasa de alcohol en aire espirado superior a {{c1::0,60}} mg/l.",
+  "explicacion": "Superar esta tasa conlleva responsabilidad penal directa según el Código Penal."
+ },
+ {
+  "id": "T18-010",
+  "tipo": "cloze",
+  "pregunta": "Es delito superar en más de {{c1::60}} km/h el límite de velocidad en una vía urbana.",
+  "explicacion": "El Código Penal establece límites específicos de velocidad por encima de los cuales el hecho es delito."
+ },
+ {
+  "id": "T18-011",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la cuantía de la sanción económica para una infracción grave de tráfico?",
+  "opciones": [
+   "100 euros.",
+   "200 euros.",
+   "500 euros."
+  ],
+  "correcta": 1,
+  "explicacion": "Las infracciones graves se sancionan con 200 euros de multa."
+ },
+ {
+  "id": "T18-012",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si un conductor novel no comete infracciones durante los dos primeros años de permiso?",
+  "opciones": [
+   "Su saldo de puntos pasa a 12.",
+   "Su saldo de puntos se mantiene en 8.",
+   "Recibe automáticamente 15 puntos."
+  ],
+  "correcta": 0,
+  "explicacion": "Tras dos años sin infracciones, el conductor novel alcanza el saldo general de 12 puntos."
+ },
+ {
+  "id": "T18-013",
+  "tipo": "mcq",
+  "pregunta": "¿Cuántos puntos se detraen por conducir utilizando manualmente un dispositivo de telefonía móvil?",
+  "opciones": [
+   "3 puntos.",
+   "4 puntos.",
+   "6 puntos."
+  ],
+  "correcta": 2,
+  "explicacion": "La infracción por uso del móvil implica la pérdida de 6 puntos."
+ },
+ {
+  "id": "T18-014",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es el saldo máximo de puntos que puede obtener un conductor por buen comportamiento?",
+  "opciones": [
+   "12 puntos.",
+   "14 puntos.",
+   "15 puntos."
+  ],
+  "correcta": 2,
+  "explicacion": "Un conductor puede acumular hasta un máximo de 15 puntos."
+ },
+ {
+  "id": "T18-015",
+  "tipo": "mcq",
+  "pregunta": "¿Qué detracción de puntos conlleva no utilizar el cinturón de seguridad?",
+  "opciones": [
+   "3 puntos.",
+   "4 puntos.",
+   "6 puntos."
+  ],
+  "correcta": 1,
+  "explicacion": "No usar el cinturón de seguridad supone la detracción de 4 puntos."
+ },
+ {
+  "id": "T18-016",
+  "tipo": "mcq",
+  "pregunta": "¿A partir de qué tasa de alcohol en aire espirado se considera delito penal la conducción?",
+  "opciones": [
+   "0,25 mg/l.",
+   "0,50 mg/l.",
+   "0,60 mg/l."
+  ],
+  "correcta": 2,
+  "explicacion": "Superar los 0,60 mg/l en aire espirado constituye delito contra la seguridad vial."
+ },
+ {
+  "id": "T18-017",
+  "tipo": "mcq",
+  "pregunta": "En una vía interurbana, ¿cuántos km/h por encima del límite hay que superar para que sea delito de velocidad?",
+  "opciones": [
+   "Más de 60 km/h.",
+   "Más de 80 km/h.",
+   "Más de 100 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "En vías interurbanas, superar el límite genérico en más de 80 km/h es delito."
+ },
+ {
+  "id": "T18-018",
+  "tipo": "mcq",
+  "pregunta": "¿Cómo se clasifican las infracciones de tráfico según su gravedad?",
+  "opciones": [
+   "Leves, moderadas y graves.",
+   "Leves, graves y muy graves.",
+   "Leves, graves y delitos."
+  ],
+  "correcta": 1,
+  "explicacion": "La Ley de Seguridad Vial clasifica las infracciones administrativas en leves, graves y muy graves."
+ },
+ {
+  "id": "T18-019",
+  "tipo": "mcq",
+  "pregunta": "¿Qué cuantía de multa corresponde a una infracción muy grave?",
+  "opciones": [
+   "200 euros.",
+   "300 euros.",
+   "500 euros o más."
+  ],
+  "correcta": 2,
+  "explicacion": "Las infracciones muy graves conllevan una sanción mínima de 500 euros."
+ },
+ {
+  "id": "T18-020",
+  "tipo": "mcq",
+  "pregunta": "¿El Código Penal regula los delitos contra la seguridad vial?",
+  "opciones": [
+   "Sí, artículos 379 y siguientes.",
+   "No, se regulan solo en la Ley de Seguridad Vial.",
+   "Solo cuando hay accidentes con heridos."
+  ],
+  "correcta": 0,
+  "explicacion": "El Código Penal contempla delitos contra la seguridad vial, incluyendo exceso de velocidad y tasas de alcohol."
+ },
+ {
+  "id": "T18-021",
+  "tipo": "mcq",
+  "pregunta": "Un conductor novel es sancionado por una infracción grave y le detraen puntos. ¿Qué sucede con su saldo inicial?",
+  "opciones": [
+   "Se mantiene en 8, pero se suspende el permiso.",
+   "Se reduce conforme a la infracción cometida.",
+   "Se reinicia automáticamente a 12 puntos."
+  ],
+  "correcta": 1,
+  "explicacion": "La detracción de puntos se aplica sobre el saldo vigente del conductor."
+ },
+ {
+  "id": "T18-022",
+  "tipo": "mcq",
+  "pregunta": "Si circula con un pasajero que no lleva el cinturón de seguridad, ¿quién es el responsable de la infracción?",
+  "opciones": [
+   "El pasajero, siempre.",
+   "El conductor, salvo que el pasajero sea menor de edad.",
+   "El conductor, como norma general."
+  ],
+  "correcta": 2,
+  "explicacion": "Como norma general, el conductor es responsable de que los ocupantes utilicen los sistemas de retención."
+ },
+ {
+  "id": "T18-023",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor es detectado superando en 70 km/h el límite de velocidad en una vía interurbana donde el límite es 90 km/h, ¿es delito?",
+  "opciones": [
+   "Sí, porque es un exceso peligroso.",
+   "No, es una infracción grave.",
+   "Sí, al superar el límite genérico en más de 80 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "Para ser delito en vía interurbana, debe superar el límite en más de 80 km/h; 70 km/h es infracción grave."
+ },
+ {
+  "id": "T18-024",
+  "tipo": "mcq",
+  "pregunta": "Un conductor que tiene 12 puntos comete una infracción que le resta 6 puntos. ¿Cuál es su nuevo saldo?",
+  "opciones": [
+   "6 puntos.",
+   "8 puntos.",
+   "0 puntos."
+  ],
+  "correcta": 0,
+  "explicacion": "La detracción resta los puntos correspondientes del saldo actual del conductor."
+ },
+ {
+  "id": "T18-025",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si una infracción grave conlleva la detracción de más puntos de los que tiene el conductor?",
+  "opciones": [
+   "El saldo se queda en 0 puntos.",
+   "El saldo se vuelve negativo.",
+   "El saldo no se puede reducir más."
+  ],
+  "correcta": 0,
+  "explicacion": "El saldo de puntos no puede ser negativo, por lo que se queda en cero."
+ },
+ {
+  "id": "T18-026",
+  "tipo": "mcq",
+  "pregunta": "Al conducir, un agente le requiere para una prueba de alcoholemia. ¿Qué sucede si se niega a realizarla?",
+  "opciones": [
+   "Es una infracción administrativa grave.",
+   "Es un delito contra la seguridad vial.",
+   "Solo se sanciona si hay un accidente."
+  ],
+  "correcta": 1,
+  "explicacion": "La negativa a someterse a las pruebas de detección de alcohol o drogas constituye un delito penal."
+ },
+ {
+  "id": "T18-027",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor novel comete una infracción grave a los 6 meses de obtener el permiso, ¿cuándo alcanzará los 12 puntos?",
+  "opciones": [
+   "A los 2 años de obtener el permiso.",
+   "A los 2 años desde que cometió la infracción.",
+   "Nunca alcanzará los 12 puntos."
+  ],
+  "correcta": 1,
+  "explicacion": "El plazo de 2 años sin infracciones para aumentar el saldo de puntos empieza a contar desde la comisión de la última infracción."
+ },
+ {
+  "id": "T18-028",
+  "tipo": "mcq",
+  "pregunta": "La sanción económica por una infracción grave, ¿puede ser reducida?",
+  "opciones": [
+   "Sí, por pronto pago (50%).",
+   "No, las sanciones de tráfico son fijas.",
+   "Solo si no se han detraído puntos."
+  ],
+  "correcta": 0,
+  "explicacion": "El pago voluntario de la multa dentro del plazo legal permite una reducción del 50% en el importe económico."
+ },
+ {
+  "id": "T18-029",
+  "tipo": "mcq",
+  "pregunta": "Conducir superando en 70 km/h el límite de velocidad en una vía urbana es:",
+  "opciones": [
+   "Una infracción grave.",
+   "Una infracción muy grave.",
+   "Un delito penal."
+  ],
+  "correcta": 2,
+  "explicacion": "En vía urbana, superar el límite en más de 60 km/h constituye un delito."
+ },
+ {
+  "id": "T18-030",
+  "tipo": "mcq",
+  "pregunta": "¿Qué infracción administrativa de las siguientes conlleva la detracción de 6 puntos?",
+  "opciones": [
+   "Conducir con el permiso caducado.",
+   "Conducir sujetando el móvil con la mano.",
+   "No respetar una señal de stop."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso manual del móvil implica la pérdida de 6 puntos."
+ },
+ {
+  "id": "T18-031",
+  "tipo": "mcq",
+  "pregunta": "Al pagar la multa de una infracción grave con descuento por pronto pago, ¿se recuperan los puntos detraídos?",
+  "opciones": [
+   "Sí, al pagar la multa se considera subsanada la infracción.",
+   "No, el pago de la multa pone fin al procedimiento administrativo sancionador, pero no recupera los puntos.",
+   "Sí, si la infracción es grave, pero no si es muy grave."
+  ],
+  "correcta": 1,
+  "explicacion": "El pronto pago solo reduce la cuantía económica; los puntos se pierden independientemente del pago."
+ },
+ {
+  "id": "T18-032",
+  "tipo": "mcq",
+  "pregunta": "Un conductor da una tasa de 0,55 mg/l de alcohol en aire espirado. ¿Es delito?",
+  "opciones": [
+   "Sí, porque supera los 0,50 mg/l.",
+   "No, aunque es una infracción administrativa grave.",
+   "Sí, cualquier tasa positiva es delito para conductores noveles."
+  ],
+  "correcta": 1,
+  "explicacion": "El límite para delito penal es superior a 0,60 mg/l. 0,55 es infracción administrativa grave."
+ },
+ {
+  "id": "T18-033",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor pierde todos sus puntos, ¿qué debe hacer para volver a conducir?",
+  "opciones": [
+   "Esperar 6 meses y solicitar un duplicado.",
+   "Realizar un curso de sensibilización y superar un examen teórico.",
+   "Pagar una multa adicional y esperar 1 año."
+  ],
+  "correcta": 1,
+  "explicacion": "La pérdida total de puntos conlleva la pérdida de vigencia del permiso, requiriendo curso y examen para su obtención."
+ },
+ {
+  "id": "T18-034",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si un conductor es reincidente en una tasa de alcoholemia superior a 0,25 mg/l pero inferior a 0,60 mg/l?",
+  "opciones": [
+   "Se convierte automáticamente en delito.",
+   "Sigue siendo infracción administrativa, pero se sanciona con el doble de cuantía.",
+   "Se le detraen más puntos que a un conductor novel."
+  ],
+  "correcta": 1,
+  "explicacion": "La reincidencia administrativa aumenta la cuantía de la sanción económica, pero no cambia la naturaleza del hecho a delito."
+ },
+ {
+  "id": "T18-035",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor es sancionado con 200 euros por una infracción grave, ¿significa que siempre pierde puntos?",
+  "opciones": [
+   "No, solo si la infracción figura en el anexo de infracciones que detraen puntos.",
+   "Sí, todas las infracciones graves detraen puntos.",
+   "Solo si el conductor es novel."
+  ],
+  "correcta": 0,
+  "explicacion": "No todas las infracciones graves llevan aparejada detracción de puntos, solo las especificadas en la ley."
+ },
+ {
+  "id": "T18-036",
+  "tipo": "mcq",
+  "pregunta": "Un conductor circula a 140 km/h en una autovía (límite 120). ¿Es un delito contra la seguridad vial?",
+  "opciones": [
+   "Sí, porque excede el límite.",
+   "No, es una infracción administrativa.",
+   "Solo es delito si circula por la noche."
+  ],
+  "correcta": 1,
+  "explicacion": "Circular a 140 km/h en autovía es una infracción administrativa, no un delito, al no alcanzar los umbrales del Código Penal."
+ },
+ {
+  "id": "T18-037",
+  "tipo": "mcq",
+  "pregunta": "La detracción de 6 puntos por usar el móvil al volante, ¿se aplica si el vehículo está detenido en un semáforo?",
+  "opciones": [
+   "No, porque el vehículo está inmovilizado.",
+   "Sí, la normativa considera la detracción independientemente de si el vehículo está en marcha o detenido en un semáforo.",
+   "Solo se aplica si el motor está encendido."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición de usar el móvil se aplica mientras el conductor esté al volante, incluso parado en semáforos o atascos."
+ },
+ {
+  "id": "T18-038",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si un conductor obtiene 15 puntos y luego comete una infracción grave?",
+  "opciones": [
+   "Se le descuentan los puntos correspondientes del saldo.",
+   "Se mantiene en 15 puntos por ser un conductor experto.",
+   "Se reinicia a 8 puntos."
+  ],
+  "correcta": 0,
+  "explicacion": "Independientemente de los puntos acumulados, cualquier infracción que detraiga puntos los restará del saldo actual."
+ },
+ {
+  "id": "T18-039",
+  "tipo": "mcq",
+  "pregunta": "¿Pueden detraerse puntos por infracciones cometidas circulando en bicicleta?",
+  "opciones": [
+   "Sí, si se conduce por una vía abierta al tráfico.",
+   "No, la detracción de puntos es exclusiva para conductores de vehículos a motor que requieren permiso de conducir.",
+   "Solo si el ciclista tiene permiso de conducir B."
+  ],
+  "correcta": 1,
+  "explicacion": "La pérdida de puntos es una medida que afecta a los titulares de permisos de conducir por infracciones cometidas con vehículos a motor."
+ },
+ {
+  "id": "T18-040",
+  "tipo": "mcq",
+  "pregunta": "Un conductor novel con 8 puntos pierde 4 puntos por una infracción grave. ¿Cómo queda su situación para aumentar el saldo a 12?",
+  "opciones": [
+   "Sigue contando el plazo desde que obtuvo el permiso.",
+   "El plazo de 2 años se reinicia desde la fecha de la infracción.",
+   "Ya no podrá alcanzar los 12 puntos."
+  ],
+  "correcta": 1,
+  "explicacion": "El plazo para aumentar el saldo de puntos vuelve a cero tras la comisión de cualquier infracción."
+ },
+ {
+  "id": "T18-041",
+  "tipo": "mcq",
+  "pregunta": "¿Existe alguna forma de recuperar puntos sin esperar los plazos legales?",
+  "opciones": [
+   "No, solo mediante el paso del tiempo o cursos.",
+   "Sí, pagando el importe íntegro de la multa sin descuento.",
+   "Sí, mediante un recurso administrativo exitoso."
+  ],
+  "correcta": 2,
+  "explicacion": "Si el recurso prospera y se anula la sanción, no se detraen puntos."
+ },
+ {
+  "id": "T18-042",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor es sancionado por aparcar en una zona de carga y descarga, ¿se le detraen puntos?",
+  "opciones": [
+   "Sí, es una infracción grave.",
+   "No, es una infracción que no conlleva detracción de puntos.",
+   "Sí, si obstaculiza gravemente la circulación."
+  ],
+  "correcta": 1,
+  "explicacion": "El aparcamiento indebido, salvo excepciones muy específicas de seguridad, no conlleva pérdida de puntos."
+ },
+ {
+  "id": "T18-043",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si usted comete varias infracciones que detraen puntos en un mismo día?",
+  "opciones": [
+   "Se suman todas las detracciones de puntos.",
+   "Solo se resta la detracción de la infracción más grave.",
+   "Solo se restan un máximo de 8 puntos."
+  ],
+  "correcta": 0,
+  "explicacion": "Se restan los puntos de cada una de las infracciones cometidas, salvo en los casos de infracciones que sean el resultado de una única acción continua."
+ },
+ {
+  "id": "T18-044",
+  "tipo": "mcq",
+  "pregunta": "Si usted tiene 10 puntos y comete una infracción que detrae 6 puntos, ¿cómo queda su saldo?",
+  "opciones": [
+   "4 puntos.",
+   "2 puntos.",
+   "0 puntos."
+  ],
+  "correcta": 0,
+  "explicacion": "10 - 6 = 4."
+ },
+ {
+  "id": "T18-045",
+  "tipo": "mcq",
+  "pregunta": "Un conductor novel comete una infracción grave y le detraen 4 puntos. ¿Sigue siendo conductor novel?",
+  "opciones": [
+   "No, la infracción grave le quita la condición de novel.",
+   "Sí, la condición de novel depende del tiempo transcurrido desde la obtención del permiso, no del saldo de puntos.",
+   "Sí, siempre que no haya perdido todos los puntos."
+  ],
+  "correcta": 1,
+  "explicacion": "La condición de novel se mantiene durante los dos primeros años de posesión del permiso, independientemente de los puntos."
+ }
+]

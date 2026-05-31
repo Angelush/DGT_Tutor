@@ -1,0 +1,647 @@
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed: You have exhausted your capacity on this model. Your quota will reset after 0s.. Retrying after 5074ms...
+[
+  {
+    "id": "T05-001",
+    "nivel": 1,
+    "subtema_id": "T05.1",
+    "tipo": "cloze",
+    "pregunta": "En las intersecciones no señalizadas, la norma general establece ceder el paso a los vehículos que se aproximan por la {{c1::derecha}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Es la regla general de prioridad en ausencia de señalización vertical o marcas viales (RGC art. 56).",
+    "tags": ["nivel::1", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-002",
+    "nivel": 1,
+    "subtema_id": "T05.1",
+    "tipo": "cloze",
+    "pregunta": "Los vehículos que circulan por una vía {{c1::pavimentada}} tienen prioridad frente a los que acceden desde una vía sin pavimentar.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Esta jerarquía se establece para priorizar vías con mejores condiciones de seguridad y firme (RGC art. 57).",
+    "tags": ["nivel::1", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-003",
+    "nivel": 1,
+    "subtema_id": "T05.1",
+    "tipo": "cloze",
+    "pregunta": "Los vehículos que circulan por {{c1::raíles}} tienen prioridad de paso sobre los demás usuarios de la vía.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Debido a su imposibilidad de maniobra evasiva, tienen prioridad absoluta (RGC art. 57).",
+    "tags": ["nivel::1", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-004",
+    "nivel": 1,
+    "subtema_id": "T05.1",
+    "tipo": "cloze",
+    "pregunta": "En las glorietas, los vehículos que circulan por el {{c1::interior}} tienen prioridad sobre los que pretenden acceder a ella.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El vehículo dentro de la glorieta tiene siempre la prioridad (RGC art. 57).",
+    "tags": ["nivel::1", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-005",
+    "nivel": 1,
+    "subtema_id": "T05.2",
+    "tipo": "cloze",
+    "pregunta": "Los conductores deben ceder el paso a los peatones en los pasos debidamente {{c1::señalizados}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El peatón tiene prioridad absoluta en pasos de peatones debidamente marcados (RGC art. 64).",
+    "tags": ["nivel::1", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-006",
+    "nivel": 1,
+    "subtema_id": "T05.2",
+    "tipo": "cloze",
+    "pregunta": "Si un conductor gira para entrar en otra vía y hay peatones {{c1::cruzándola}}, debe cederles el paso.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Aunque no haya paso de peatones, si están cruzando la calzada en la vía a la que se accede, tienen prioridad (RGC art. 64).",
+    "tags": ["nivel::1", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-007",
+    "nivel": 1,
+    "subtema_id": "T05.2",
+    "tipo": "cloze",
+    "pregunta": "Los ciclistas tienen prioridad cuando circulan por un {{c1::carril}} bici, paso para ciclistas o arcén señalizado.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Son zonas reservadas específicamente para su tránsito protegido (RGC art. 64).",
+    "tags": ["nivel::1", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-008",
+    "nivel": 1,
+    "subtema_id": "T05.2",
+    "tipo": "cloze",
+    "pregunta": "Cuando el primer ciclista de un {{c1::grupo}} entra en una intersección, todo el grupo tiene prioridad como si fuera un único vehículo.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El grupo se considera una sola unidad funcional para efectos de prioridad (RGC art. 65).",
+    "tags": ["nivel::1", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-009",
+    "nivel": 2,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "En una intersección sin señalización alguna, ¿quién tiene prioridad?",
+    "opciones": [
+      "El vehículo que circula más rápido.",
+      "El vehículo que se aproxima por la derecha.",
+      "El vehículo de mayor tamaño."
+    ],
+    "correcta": 1,
+    "explicacion": "La regla general es ceder el paso a la derecha en ausencia de señales (RGC art. 56).",
+    "tags": ["nivel::2", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-010",
+    "nivel": 2,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Un vehículo que circula por una vía sin pavimentar se acerca a un cruce con una vía pavimentada. ¿Qué debe hacer?",
+    "opciones": [
+      "Tiene prioridad si viene por la derecha.",
+      "Debe ceder el paso al vehículo de la vía pavimentada.",
+      "Tiene prioridad absoluta por circular en línea recta."
+    ],
+    "correcta": 1,
+    "explicacion": "Los vehículos en vías pavimentadas tienen siempre prioridad sobre los que vienen de vías sin pavimentar (RGC art. 57).",
+    "tags": ["nivel::2", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-011",
+    "nivel": 2,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Al aproximarse a una glorieta, ¿qué norma de prioridad debe observar?",
+    "opciones": [
+      "Ceder el paso a los que acceden por la derecha.",
+      "Ceder el paso a los que circulan por dentro de la glorieta.",
+      "Tiene prioridad si el vehículo de dentro es más lento."
+    ],
+    "correcta": 1,
+    "explicacion": "Los vehículos que ya están dentro de la vía circular tienen prioridad (RGC art. 57).",
+    "tags": ["nivel::2", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-012",
+    "nivel": 2,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Un tranvía circula por una intersección. ¿Tiene prioridad sobre los demás vehículos?",
+    "opciones": [
+      "Sí, porque circulan sobre raíles.",
+      "No, si vienen por la izquierda.",
+      "Solo si hay señales que lo indiquen."
+    ],
+    "correcta": 0,
+    "explicacion": "Los vehículos que circulan por raíles tienen prioridad de paso (RGC art. 57).",
+    "tags": ["nivel::2", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-013",
+    "nivel": 2,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "¿Cuándo deben los conductores ceder el paso a los peatones en un giro para entrar en otra vía?",
+    "opciones": [
+      "Solo si hay un paso de peatones pintado.",
+      "Cuando estén cruzando la vía a la que se pretende entrar.",
+      "Nunca, el conductor siempre tiene prioridad al girar."
+    ],
+    "correcta": 1,
+    "explicacion": "Es obligatorio ceder el paso a peatones que estén cruzando la calzada de la vía a la que se accede (RGC art. 64).",
+    "tags": ["nivel::2", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-014",
+    "nivel": 2,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Un grupo de ciclistas se acerca a una intersección. ¿Cómo se aplica la prioridad?",
+    "opciones": [
+      "Cada ciclista debe respetar la prioridad individualmente.",
+      "Todo el grupo tiene prioridad si el primero ya entró en la intersección.",
+      "El grupo debe dividirse para no entorpecer el tráfico."
+    ],
+    "correcta": 1,
+    "explicacion": "El grupo de ciclistas actúa como una unidad, ganando prioridad en cuanto el primero accede a la intersección (RGC art. 65).",
+    "tags": ["nivel::2", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-015",
+    "nivel": 2,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "En un paso para ciclistas debidamente señalizado, ¿qué debe hacer?",
+    "opciones": [
+      "Pasar rápido para no interrumpir el tráfico.",
+      "Ceder el paso a los ciclistas que lo utilicen.",
+      "Tienen prioridad solo si son menores de edad."
+    ],
+    "correcta": 1,
+    "explicacion": "Los ciclistas tienen prioridad en los pasos específicos señalizados (RGC art. 64).",
+    "tags": ["nivel::2", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-016",
+    "nivel": 2,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Ante una señal de 'Ceda el paso', ¿qué es obligatorio hacer?",
+    "opciones": [
+      "Detenerse siempre, aunque no venga nadie.",
+      "Disminuir la velocidad y ceder el paso si hay vehículos en la vía transversal.",
+      "Acelerar para pasar antes de que lleguen otros vehículos."
+    ],
+    "correcta": 1,
+    "explicacion": "La señal de Ceda el paso obliga a reducir la velocidad y ceder el paso, deteniéndose solo si es necesario (RGC art. 56).",
+    "tags": ["nivel::2", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-017",
+    "nivel": 2,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Si en una intersección hay una señal de 'Stop', ¿qué debe hacer?",
+    "opciones": [
+      "Detenerse siempre y ceder el paso a los vehículos de la vía transversal.",
+      "Pasar si no hay riesgo de colisión inminente.",
+      "Reducir la velocidad pero no es necesario detenerse totalmente."
+    ],
+    "correcta": 0,
+    "explicacion": "El 'Stop' obliga a la detención total y a ceder el paso (RGC art. 56).",
+    "tags": ["nivel::2", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-018",
+    "nivel": 2,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "¿Están obligados los conductores a ceder el paso a los peatones que esperan en el bordillo para cruzar?",
+    "opciones": [
+      "No, solo cuando ya han comenzado a cruzar.",
+      "Sí, siempre que muestren intención clara de cruzar.",
+      "Solo si el peatón es una persona mayor."
+    ],
+    "correcta": 1,
+    "explicacion": "Debe cederse el paso a peatones que hayan iniciado el cruce o muestren intención clara de hacerlo (RGC art. 64).",
+    "tags": ["nivel::2", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-019",
+    "nivel": 2,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si dos vehículos llegan simultáneamente a un cruce sin señalizar desde calles distintas?",
+    "opciones": [
+      "Tiene prioridad el que circula más rápido.",
+      "Tiene prioridad el que se acerca por la derecha.",
+      "Ambos deben detenerse y decidir quién pasa."
+    ],
+    "correcta": 1,
+    "explicacion": "La regla de la derecha es absoluta en intersecciones sin señalización (RGC art. 56).",
+    "tags": ["nivel::2", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-020",
+    "nivel": 2,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "¿Quién tiene prioridad de paso en una intersección entre un vehículo y un animal que circula por una cañada señalizada?",
+    "opciones": [
+      "El vehículo, por ser más rápido.",
+      "El animal, por circular por una vía destinada a su tránsito.",
+      "Depende de quién llegue primero al cruce."
+    ],
+    "correcta": 1,
+    "explicacion": "Los animales que transitan por cañadas señalizadas tienen prioridad de paso (RGC art. 57).",
+    "tags": ["nivel::2", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-021",
+    "nivel": 3,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Circula por una vía pavimentada y llega a un cruce con una vía sin pavimentar. Se acerca otro vehículo por la derecha desde la vía sin pavimentar. ¿Quién pasa?",
+    "opciones": [
+      "Usted, por circular por la vía pavimentada.",
+      "El otro vehículo, porque se aproxima por la derecha.",
+      "Debe ceder el paso el que sea más lento."
+    ],
+    "correcta": 0,
+    "explicacion": "La prioridad por vía pavimentada prevalece sobre la regla general de la derecha (RGC art. 57).",
+    "tags": ["nivel::3", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-022",
+    "nivel": 3,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Un grupo de ciclistas está cruzando una rotonda. El primero ha entrado, pero el resto aún no. ¿Debe entrar en la rotonda?",
+    "opciones": [
+      "Sí, si tiene espacio suficiente.",
+      "No, debe esperar a que pase todo el grupo.",
+      "Solo si no obstruye al primer ciclista."
+    ],
+    "correcta": 1,
+    "explicacion": "Todo el grupo tiene prioridad si el primero ya entró (RGC art. 65).",
+    "tags": ["nivel::3", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-023",
+    "nivel": 3,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Llega a una intersección donde un vehículo circula por raíles. ¿Cuándo puede pasar?",
+    "opciones": [
+      "Si el vehículo sobre raíles va lento.",
+      "Solo cuando el vehículo sobre raíles haya pasado completamente.",
+      "Si el vehículo sobre raíles le hace señales de que pase."
+    ],
+    "correcta": 1,
+    "explicacion": "Los vehículos sobre raíles tienen prioridad absoluta (RGC art. 57).",
+    "tags": ["nivel::3", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-024",
+    "nivel": 3,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "En una glorieta, un vehículo pretende salir y otro pretende entrar. ¿Cuál es la prioridad?",
+    "opciones": [
+      "El que pretende entrar, por ser la vía principal.",
+      "El que circula dentro de la glorieta.",
+      "Tiene prioridad el que circula a mayor velocidad."
+    ],
+    "correcta": 1,
+    "explicacion": "El que circula dentro de la glorieta tiene prioridad sobre los que entran (RGC art. 57).",
+    "tags": ["nivel::3", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-025",
+    "nivel": 3,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Gira a la derecha para entrar en una calle estrecha y ve a un peatón cruzando por la calzada sin paso de peatones. ¿Qué hace?",
+    "opciones": [
+      "Avisa con la bocina y sigue, no tiene prioridad.",
+      "Se detiene y cede el paso al peatón.",
+      "Pasa rápidamente antes de que llegue al vehículo."
+    ],
+    "correcta": 1,
+    "explicacion": "Es obligatorio ceder el paso a peatones al girar para entrar en otra vía (RGC art. 64).",
+    "tags": ["nivel::3", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-026",
+    "nivel": 3,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "En una intersección sin señalizar, ¿cuándo pierde un conductor la prioridad que le daría venir por la derecha?",
+    "opciones": [
+      "Nunca.",
+      "Si circula por una vía sin pavimentar y el otro vehículo por una pavimentada.",
+      "Si el otro vehículo es de mayor tamaño."
+    ],
+    "correcta": 1,
+    "explicacion": "La pavimentación de la vía prevalece sobre la derecha (RGC art. 57).",
+    "tags": ["nivel::3", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-027",
+    "nivel": 3,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Un ciclista circula por el arcén en un grupo. Al llegar a un cruce, ¿tienen prioridad?",
+    "opciones": [
+      "No, los ciclistas nunca tienen prioridad.",
+      "Sí, si el grupo ya ha iniciado el cruce.",
+      "Solo si el arcén es exclusivo para ellos."
+    ],
+    "correcta": 1,
+    "explicacion": "El grupo de ciclistas gana prioridad como unidad (RGC art. 65).",
+    "tags": ["nivel::3", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-028",
+    "nivel": 3,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Si usted circula dentro de una glorieta, ¿qué debe hacer ante un vehículo que quiere entrar?",
+    "opciones": [
+      "Cederle el paso para facilitar su incorporación.",
+      "Continuar su marcha, ya que usted tiene prioridad.",
+      "Acelerar para evitar que entre."
+    ],
+    "correcta": 1,
+    "explicacion": "El vehículo en la glorieta tiene la prioridad (RGC art. 57).",
+    "tags": ["nivel::3", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-029",
+    "nivel": 3,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Ante una señal de 'Stop', debe detenerse totalmente. ¿Dónde debe hacerlo?",
+    "opciones": [
+      "Donde mejor vea el tráfico.",
+      "Antes de la línea de detención o, si no existe, antes de la intersección.",
+      "A mitad del cruce para asegurar la visibilidad."
+    ],
+    "correcta": 1,
+    "explicacion": "Es la forma correcta y legal de realizar la detención en un Stop (RGC art. 56).",
+    "tags": ["nivel::3", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-030",
+    "nivel": 3,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué debe hacer si un peatón se encuentra cruzando la calzada por un paso de peatones regulado por semáforo en rojo para ellos?",
+    "opciones": [
+      "Tiene prioridad, puede pasar.",
+      "Debe cederle el paso aunque el semáforo para él esté en rojo.",
+      "Acelerar para que no se detenga el tráfico."
+    ],
+    "correcta": 1,
+    "explicacion": "Aunque infrinjan la norma, la seguridad del peatón prevalece (RGC art. 64).",
+    "tags": ["nivel::3", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-031",
+    "nivel": 3,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Se aproxima a una intersección sin señalizar. Por la derecha viene un vehículo de policía sin señales de emergencia. ¿Quién pasa?",
+    "opciones": [
+      "Usted, porque la policía no tiene prioridad.",
+      "El vehículo de policía, porque se aproxima por la derecha.",
+      "El vehículo de policía, porque siempre tienen prioridad."
+    ],
+    "correcta": 1,
+    "explicacion": "Al no llevar señales de emergencia, se aplican las normas generales de prioridad (RGC art. 56).",
+    "tags": ["nivel::3", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-032",
+    "nivel": 3,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Un grupo de ciclistas va a cruzar una vía. ¿Es obligatorio ceder el paso a todo el grupo?",
+    "opciones": [
+      "Sí, una vez que el primer ciclista ha entrado en el cruce.",
+      "No, solo al primero.",
+      "Sí, si el grupo es de más de diez ciclistas."
+    ],
+    "correcta": 0,
+    "explicacion": "Todo el grupo se considera una unidad y tiene prioridad (RGC art. 65).",
+    "tags": ["nivel::3", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-033",
+    "nivel": 4,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Un grupo de ciclistas cruza una intersección. Usted circula con su turismo y ve que, tras el paso del tercer ciclista, hay un hueco. ¿Puede pasar?",
+    "opciones": [
+      "Sí, siempre que no entorpezca a los siguientes.",
+      "No, debe esperar a que pase todo el grupo, pues actúan como una unidad.",
+      "Sí, la prioridad es solo del primer ciclista."
+    ],
+    "correcta": 1,
+    "explicacion": "Trampa: El grupo es una unidad, no debe cortarse el paso (RGC art. 65).",
+    "tags": ["nivel::4", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-034",
+    "nivel": 4,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Se acerca a una glorieta. Un vehículo circula por dentro, pero usted llega a la entrada por su derecha. ¿Quién tiene prioridad?",
+    "opciones": [
+      "Usted, porque llega por la derecha del vehículo que está dentro.",
+      "El vehículo que circula dentro de la glorieta.",
+      "Depende de quién entre primero en la intersección."
+    ],
+    "correcta": 1,
+    "explicacion": "Trampa clásica: La prioridad del vehículo dentro de la glorieta es absoluta, no aplica la regla de la derecha (RGC art. 57).",
+    "tags": ["nivel::4", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-035",
+    "nivel": 4,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Al girar para entrar en una calle, hay peatones cruzando. ¿Tiene prioridad?",
+    "opciones": [
+      "Solo si hay paso de peatones.",
+      "Sí, los peatones tienen prioridad incluso sin paso de peatones.",
+      "No, usted tiene prioridad al ser un vehículo."
+    ],
+    "correcta": 1,
+    "explicacion": "El conductor debe ceder el paso siempre que haya peatones cruzando la vía a la que accede (RGC art. 64).",
+    "tags": ["nivel::4", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-036",
+    "nivel": 4,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Circula por una vía sin pavimentar y llega a una intersección con una vía pavimentada. Se acerca un ciclista por la derecha desde la vía pavimentada. ¿Quién tiene prioridad?",
+    "opciones": [
+      "Usted, por ser un vehículo de motor.",
+      "El ciclista, por circular por una vía pavimentada.",
+      "Ninguno, se debe negociar."
+    ],
+    "correcta": 1,
+    "explicacion": "La prioridad de la vía pavimentada es sobre el tipo de vía, no sobre el tipo de usuario (RGC art. 57).",
+    "tags": ["nivel::4", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-037",
+    "nivel": 4,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "En una intersección con señal de Stop, el primer ciclista de un grupo ha pasado. ¿Puede usted entrar?",
+    "opciones": [
+      "Sí, ya pasó el primer ciclista.",
+      "No, el grupo debe pasar entero.",
+      "Solo si el grupo circula despacio."
+    ],
+    "correcta": 1,
+    "explicacion": "Trampa: El grupo es una sola unidad (RGC art. 65).",
+    "tags": ["nivel::4", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-038",
+    "nivel": 4,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Llega a un cruce sin señalizar. Se aproxima un vehículo por la izquierda que pretende girar a su derecha, y usted va recto. ¿Quién tiene prioridad?",
+    "opciones": [
+      "Usted, por ir recto.",
+      "El vehículo de la izquierda, porque va a girar.",
+      "Usted, porque el vehículo viene por la izquierda."
+    ],
+    "correcta": 2,
+    "explicacion": "Trampa: La regla de la derecha es la única norma que rige sin señales; la dirección no importa (RGC art. 56).",
+    "tags": ["nivel::4", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-039",
+    "nivel": 4,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Un peatón se dispone a cruzar por un paso de peatones, pero está lejos del bordillo. ¿Es obligatorio detenerse?",
+    "opciones": [
+      "No, solo si ha iniciado el cruce.",
+      "Sí, si tiene intención clara de cruzar.",
+      "Nunca es obligatorio si está lejos."
+    ],
+    "correcta": 1,
+    "explicacion": "La norma exige ceder el paso si muestran intención clara (RGC art. 64).",
+    "tags": ["nivel::4", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-040",
+    "nivel": 4,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Un vehículo de emergencia sin señales sonoras pero con rotativo luminoso circula por una vía transversal. ¿Tiene prioridad en un cruce sin señalizar?",
+    "opciones": [
+      "Sí, siempre tiene prioridad.",
+      "No, debe cumplir las normas generales si no lleva señales sonoras.",
+      "Depende de la urgencia del servicio."
+    ],
+    "correcta": 1,
+    "explicacion": "Trampa: Para tener prioridad, deben llevar tanto señales luminosas como sonoras (RGC art. 56).",
+    "tags": ["nivel::4", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-041",
+    "nivel": 4,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "En una intersección, un vehículo que circula por raíles se acerca. ¿Tiene prioridad si llega a la vez que usted?",
+    "opciones": [
+      "No, porque usted llega por la derecha.",
+      "Sí, tienen prioridad absoluta.",
+      "No, porque es un vehículo especial."
+    ],
+    "correcta": 1,
+    "explicacion": "Los vehículos sobre raíles tienen prioridad absoluta (RGC art. 57).",
+    "tags": ["nivel::4", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-042",
+    "nivel": 4,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Un ciclista circula por el arcén en sentido contrario a la marcha. ¿Tiene prioridad en un cruce?",
+    "opciones": [
+      "Sí, los ciclistas siempre tienen prioridad.",
+      "No, los ciclistas deben circular en el sentido de la marcha.",
+      "Sí, si el ciclista es un menor de edad."
+    ],
+    "correcta": 1,
+    "explicacion": "Aunque circulen mal, la norma de prioridad no se aplica a quienes infringen las reglas de circulación básica (RGC art. 64/65).",
+    "tags": ["nivel::4", "subtema::T05_2"]
+  },
+  {
+    "id": "T05-043",
+    "nivel": 4,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "En una glorieta, usted circula por el carril interior y pretende salir, mientras otro vehículo circula por el carril exterior de la glorieta. ¿Quién tiene prioridad?",
+    "opciones": [
+      "Usted, por ir por dentro.",
+      "El vehículo del carril exterior, porque usted lo cruza.",
+      "Es indiferente, ambos tienen la misma prioridad."
+    ],
+    "correcta": 1,
+    "explicacion": "Para cambiar de carril o salir, debe ceder el paso a quien circula por el carril al que se pretende acceder (RGC art. 57).",
+    "tags": ["nivel::4", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-044",
+    "nivel": 4,
+    "subtema_id": "T05.1",
+    "tipo": "mcq",
+    "pregunta": "Usted circula por una vía pavimentada y llega a un cruce con una vía pavimentada. Se acerca un vehículo por la izquierda y otro por la derecha. ¿Qué debe hacer?",
+    "opciones": [
+      "Ceder el paso a ambos.",
+      "Ceder el paso al que viene por la derecha.",
+      "Pasar, porque usted va recto."
+    ],
+    "correcta": 1,
+    "explicacion": "La norma de la derecha es clara en intersecciones sin señales (RGC art. 56).",
+    "tags": ["nivel::4", "subtema::T05_1"]
+  },
+  {
+    "id": "T05-045",
+    "nivel": 4,
+    "subtema_id": "T05.2",
+    "tipo": "mcq",
+    "pregunta": "Al girar para entrar en una calle, hay un ciclista cruzando por un carril bici. ¿Qué debe hacer?",
+    "opciones": [
+      "Pasar primero, ya que usted gira.",
+      "Ceder el paso al ciclista.",
+      "Avisar al ciclista con el claxon."
+    ],
+    "correcta": 1,
+    "explicacion": "Los ciclistas tienen prioridad en carriles bici (RGC art. 64).",
+    "tags": ["nivel::4", "subtema::T05_2"]
+  }
+]

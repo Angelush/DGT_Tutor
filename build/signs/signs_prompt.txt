@@ -1,0 +1,33 @@
+Eres un experto en señalización vial española según el Reglamento General de Circulación (RGC) y el Catálogo Oficial de Señales de la DGT.
+
+Necesito un MANIFIESTO COMPLETO de las señales verticales y marcas viales españolas en formato CSV.
+
+DEVUELVE EXACTAMENTE UN ÚNICO CSV, sin texto ni markdown alrededor, sin fences. Cabecera obligatoria:
+
+codigo,nombre,categoria,wikimedia_filename,significado
+
+Donde:
+- codigo: código oficial DGT (ej. "P-1", "P-1a", "R-101", "S-13", "M-2", etc.).
+- nombre: nombre oficial breve (ej. "Curva peligrosa hacia la derecha").
+- categoria: una de: "Advertencia de peligro" (P-), "Reglamentación - Prioridad" (R-1 a R-5), "Reglamentación - Prohibición" (R-100 a R-310), "Reglamentación - Obligación" (R-400 a R-419), "Reglamentación - Fin de prohibición" (R-500 a R-507), "Indicación general" (S-), "Carriles" (S-50 a S-58), "Servicio" (S-100 a S-129), "Orientación" (S-200 a S-399), "Marca vial" (M-).
+- wikimedia_filename: el nombre EXACTO del archivo en Wikimedia Commons (ej. "Spain traffic signal p-1.svg"). Si no estás 100% seguro del nombre, usa el patrón estándar: "Spain traffic signal <codigo en minúsculas>.svg" (ej. p-1, r-101, s-13).
+- significado: una frase de máximo 100 caracteres con el significado.
+
+REQUISITOS:
+1. Cubre TODAS las señales estándar del catálogo DGT vigente:
+   - Advertencia de peligro: P-1 a P-50 (todas las variantes a/b/c que existan).
+   - Prioridad: R-1, R-2, R-3, R-4, R-5, R-6.
+   - Prohibición: R-100 a R-310 (incluye R-101, R-102, R-103, R-200, R-201, R-202, R-203, R-204, R-205, R-301, R-303, R-305, R-307, R-308, R-310, etc.).
+   - Obligación: R-400 a R-419 (R-400a/b/c/d/e, R-401a/b/c, R-402, R-407a/b/c, etc.).
+   - Fin de prohibición: R-500 a R-507.
+   - Indicación: S-1, S-2, S-3, S-4, S-5, S-6, S-7, S-11, S-13, S-14a/b, S-15a/b, S-17, S-18, S-19, S-20, S-21, S-23, S-26, S-28, S-30, S-31, S-32.
+   - Carriles: S-50, S-51, S-52, S-53, S-54, S-55, S-56, S-57, S-58, S-60, S-61, S-62, S-64.
+   - Servicio: S-100, S-101, S-102, S-103, S-104, S-105, S-106, S-107, S-108, S-109, S-110, S-111, S-112, S-113, S-114, S-115, S-118, S-122, S-123, S-125, S-126, S-128, S-129.
+   - Marcas viales: M-1.1, M-1.2, M-1.3, M-2.1, M-2.2, M-2.3, M-2.6, M-4.1, M-4.2, M-4.3, M-4.4, M-5.2, M-7.2, M-7.3 (longitudinales, transversales, flechas, símbolos clave).
+2. ESCAPA correctamente los campos: si un campo contiene coma o comillas, envuélvelo entre comillas dobles y duplica las comillas internas.
+3. UNA fila por señal. Sin filas vacías.
+4. ESPAÑOL DE ESPAÑA. Sin tildes en el campo wikimedia_filename (Wikimedia usa ASCII).
+
+Objetivo: ~250-350 filas. NO inventes códigos que no existan. Si dudas, omite.
+
+SOLO el CSV (cabecera + filas). Nada más.

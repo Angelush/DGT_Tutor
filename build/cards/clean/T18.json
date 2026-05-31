@@ -1,0 +1,772 @@
+[
+  {
+    "id": "T18-001",
+    "nivel": 1,
+    "subtema_id": "T18.1",
+    "tipo": "cloze",
+    "pregunta": "Las infracciones leves en el ámbito administrativo conllevan una sanción de hasta {{c1::100}} euros.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Según la LSV, las infracciones se clasifican en leves (hasta 100 euros), graves y muy graves.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-002",
+    "nivel": 1,
+    "subtema_id": "T18.1",
+    "tipo": "cloze",
+    "pregunta": "La cuantía económica asociada a una infracción grave es de {{c1::200}} euros.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Las infracciones graves están sancionadas con 200 euros y la posible pérdida de puntos.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-003",
+    "nivel": 1,
+    "subtema_id": "T18.1",
+    "tipo": "cloze",
+    "pregunta": "Las infracciones muy graves conllevan una sanción económica de {{c1::500}} euros o más.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Las infracciones muy graves suponen una multa de 500 euros o más y una importante detracción de puntos.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-004",
+    "nivel": 1,
+    "subtema_id": "T18.1",
+    "tipo": "cloze",
+    "pregunta": "Un conductor novel comienza con un saldo inicial de {{c1::8}} puntos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El saldo inicial asignado a los conductores noveles según la normativa es de 8 puntos.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-005",
+    "nivel": 1,
+    "subtema_id": "T18.1",
+    "tipo": "cloze",
+    "pregunta": "Tras dos años sin cometer infracciones, el saldo de puntos de un conductor novel pasa a ser {{c1::12}} puntos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Si no se cometen infracciones, el saldo aumenta progresivamente hasta alcanzar el estándar de 12 puntos.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-006",
+    "nivel": 1,
+    "subtema_id": "T18.1",
+    "tipo": "cloze",
+    "pregunta": "El número máximo de puntos que puede llegar a tener un conductor es {{c1::15}} puntos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Los conductores pueden acumular puntos por buena conducción hasta un máximo de 15.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-007",
+    "nivel": 1,
+    "subtema_id": "T18.1",
+    "tipo": "cloze",
+    "pregunta": "Conducir sujetando con la mano un dispositivo de telefonía móvil supone la detracción de {{c1::6}} puntos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Esta infracción grave castiga duramente el uso del móvil por el riesgo que conlleva.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-008",
+    "nivel": 1,
+    "subtema_id": "T18.1",
+    "tipo": "cloze",
+    "pregunta": "No hacer uso del cinturón de seguridad o del sistema de retención infantil (SRI) supone la pérdida de {{c1::4}} puntos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La normativa de seguridad vial penaliza con 4 puntos la no utilización de estos sistemas obligatorios.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-009",
+    "nivel": 1,
+    "subtema_id": "T18.2",
+    "tipo": "cloze",
+    "pregunta": "Constituye delito contra la seguridad vial conducir con una tasa de alcohol en aire espirado superior a {{c1::0,60}} mg/l.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Superar esta tasa conlleva responsabilidad penal directa según el Código Penal.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-010",
+    "nivel": 1,
+    "subtema_id": "T18.2",
+    "tipo": "cloze",
+    "pregunta": "Es delito superar en más de {{c1::60}} km/h el límite de velocidad en una vía urbana.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El Código Penal establece límites específicos de velocidad por encima de los cuales el hecho es delito.",
+    "tags": [
+      "nivel::1",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-011",
+    "nivel": 2,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la cuantía de la sanción económica para una infracción grave de tráfico?",
+    "opciones": [
+      "100 euros.",
+      "200 euros.",
+      "500 euros."
+    ],
+    "correcta": 1,
+    "explicacion": "Las infracciones graves se sancionan con 200 euros de multa.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-012",
+    "nivel": 2,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si un conductor novel no comete infracciones durante los dos primeros años de permiso?",
+    "opciones": [
+      "Su saldo de puntos pasa a 12.",
+      "Su saldo de puntos se mantiene en 8.",
+      "Recibe automáticamente 15 puntos."
+    ],
+    "correcta": 0,
+    "explicacion": "Tras dos años sin infracciones, el conductor novel alcanza el saldo general de 12 puntos.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-013",
+    "nivel": 2,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuántos puntos se detraen por conducir utilizando manualmente un dispositivo de telefonía móvil?",
+    "opciones": [
+      "3 puntos.",
+      "4 puntos.",
+      "6 puntos."
+    ],
+    "correcta": 2,
+    "explicacion": "La infracción por uso del móvil implica la pérdida de 6 puntos.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-014",
+    "nivel": 2,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es el saldo máximo de puntos que puede obtener un conductor por buen comportamiento?",
+    "opciones": [
+      "12 puntos.",
+      "14 puntos.",
+      "15 puntos."
+    ],
+    "correcta": 2,
+    "explicacion": "Un conductor puede acumular hasta un máximo de 15 puntos.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-015",
+    "nivel": 2,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué detracción de puntos conlleva no utilizar el cinturón de seguridad?",
+    "opciones": [
+      "3 puntos.",
+      "4 puntos.",
+      "6 puntos."
+    ],
+    "correcta": 1,
+    "explicacion": "No usar el cinturón de seguridad supone la detracción de 4 puntos.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-016",
+    "nivel": 2,
+    "subtema_id": "T18.2",
+    "tipo": "mcq",
+    "pregunta": "¿A partir de qué tasa de alcohol en aire espirado se considera delito penal la conducción?",
+    "opciones": [
+      "0,25 mg/l.",
+      "0,50 mg/l.",
+      "0,60 mg/l."
+    ],
+    "correcta": 2,
+    "explicacion": "Superar los 0,60 mg/l en aire espirado constituye delito contra la seguridad vial.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-017",
+    "nivel": 2,
+    "subtema_id": "T18.2",
+    "tipo": "mcq",
+    "pregunta": "En una vía interurbana, ¿cuántos km/h por encima del límite hay que superar para que sea delito de velocidad?",
+    "opciones": [
+      "Más de 60 km/h.",
+      "Más de 80 km/h.",
+      "Más de 100 km/h."
+    ],
+    "correcta": 1,
+    "explicacion": "En vías interurbanas, superar el límite genérico en más de 80 km/h es delito.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-018",
+    "nivel": 2,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cómo se clasifican las infracciones de tráfico según su gravedad?",
+    "opciones": [
+      "Leves, moderadas y graves.",
+      "Leves, graves y muy graves.",
+      "Leves, graves y delitos."
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley de Seguridad Vial clasifica las infracciones administrativas en leves, graves y muy graves.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-019",
+    "nivel": 2,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué cuantía de multa corresponde a una infracción muy grave?",
+    "opciones": [
+      "200 euros.",
+      "300 euros.",
+      "500 euros o más."
+    ],
+    "correcta": 2,
+    "explicacion": "Las infracciones muy graves conllevan una sanción mínima de 500 euros.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-020",
+    "nivel": 2,
+    "subtema_id": "T18.2",
+    "tipo": "mcq",
+    "pregunta": "¿El Código Penal regula los delitos contra la seguridad vial?",
+    "opciones": [
+      "Sí, artículos 379 y siguientes.",
+      "No, se regulan solo en la Ley de Seguridad Vial.",
+      "Solo cuando hay accidentes con heridos."
+    ],
+    "correcta": 0,
+    "explicacion": "El Código Penal contempla delitos contra la seguridad vial, incluyendo exceso de velocidad y tasas de alcohol.",
+    "tags": [
+      "nivel::2",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-021",
+    "nivel": 3,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Un conductor novel es sancionado por una infracción grave y le detraen puntos. ¿Qué sucede con su saldo inicial?",
+    "opciones": [
+      "Se mantiene en 8, pero se suspende el permiso.",
+      "Se reduce conforme a la infracción cometida.",
+      "Se reinicia automáticamente a 12 puntos."
+    ],
+    "correcta": 1,
+    "explicacion": "La detracción de puntos se aplica sobre el saldo vigente del conductor.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-022",
+    "nivel": 3,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Si circula con un pasajero que no lleva el cinturón de seguridad, ¿quién es el responsable de la infracción?",
+    "opciones": [
+      "El pasajero que no lo utiliza.",
+      "El conductor, en todo caso.",
+      "El titular del vehículo."
+    ],
+    "correcta": 0,
+    "explicacion": "La responsabilidad por no utilizar el cinturón de seguridad es personal del autor de la infracción (el pasajero). El conductor solo responde por el uso de SRI con menores.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-023",
+    "nivel": 3,
+    "subtema_id": "T18.2",
+    "tipo": "mcq",
+    "pregunta": "Si un conductor es detectado superando en 70 km/h el límite de velocidad en una vía interurbana donde el límite es 90 km/h, ¿es delito?",
+    "opciones": [
+      "Sí, porque es un exceso peligroso.",
+      "No, es una infracción grave.",
+      "Sí, al superar el límite genérico en más de 80 km/h."
+    ],
+    "correcta": 1,
+    "explicacion": "Para ser delito en vía interurbana, debe superar el límite en más de 80 km/h; 70 km/h es infracción grave.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-024",
+    "nivel": 3,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Un conductor que tiene 12 puntos comete una infracción que le resta 6 puntos. ¿Cuál es su nuevo saldo?",
+    "opciones": [
+      "6 puntos.",
+      "8 puntos.",
+      "0 puntos."
+    ],
+    "correcta": 0,
+    "explicacion": "La detracción resta los puntos correspondientes del saldo actual del conductor.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-025",
+    "nivel": 3,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si una infracción grave conlleva la detracción de más puntos de los que tiene el conductor?",
+    "opciones": [
+      "El saldo se queda en 0 puntos.",
+      "El saldo se vuelve negativo.",
+      "El saldo no se puede reducir más."
+    ],
+    "correcta": 0,
+    "explicacion": "El saldo de puntos no puede ser negativo, por lo que se queda en cero.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-026",
+    "nivel": 3,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Al conducir, un agente le requiere para una prueba de alcoholemia. ¿Qué sucede si se niega a realizarla?",
+    "opciones": [
+      "Es una infracción administrativa grave.",
+      "Es un delito contra la seguridad vial.",
+      "Solo se sanciona si hay un accidente."
+    ],
+    "correcta": 1,
+    "explicacion": "La negativa a someterse a las pruebas de detección de alcohol o drogas constituye un delito penal.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-027",
+    "nivel": 3,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Si un conductor novel comete una infracción grave a los 6 meses de obtener el permiso, ¿cuándo alcanzará los 12 puntos?",
+    "opciones": [
+      "A los 2 años de obtener el permiso.",
+      "A los 2 años desde que cometió la infracción.",
+      "Nunca alcanzará los 12 puntos."
+    ],
+    "correcta": 1,
+    "explicacion": "El plazo de 2 años sin infracciones para aumentar el saldo de puntos empieza a contar desde la comisión de la última infracción.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-028",
+    "nivel": 3,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "La sanción económica por una infracción grave, ¿puede ser reducida?",
+    "opciones": [
+      "Sí, por pronto pago (50%).",
+      "No, las sanciones de tráfico son fijas.",
+      "Solo si no se han detraído puntos."
+    ],
+    "correcta": 0,
+    "explicacion": "El pago voluntario de la multa dentro del plazo legal permite una reducción del 50% en el importe económico.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-029",
+    "nivel": 3,
+    "subtema_id": "T18.2",
+    "tipo": "mcq",
+    "pregunta": "Conducir superando en 70 km/h el límite de velocidad en una vía urbana es:",
+    "opciones": [
+      "Una infracción grave.",
+      "Una infracción muy grave.",
+      "Un delito penal."
+    ],
+    "correcta": 2,
+    "explicacion": "En vía urbana, superar el límite en más de 60 km/h constituye un delito.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-030",
+    "nivel": 3,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué infracción administrativa de las siguientes conlleva la detracción de 6 puntos?",
+    "opciones": [
+      "Conducir con el permiso caducado.",
+      "Conducir sujetando el móvil con la mano.",
+      "No respetar una señal de stop."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso manual del móvil implica la pérdida de 6 puntos.",
+    "tags": [
+      "nivel::3",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-031",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Al pagar la multa de una infracción grave con descuento por pronto pago, ¿se recuperan los puntos detraídos?",
+    "opciones": [
+      "Sí, al pagar la multa se considera subsanada la infracción.",
+      "No, el pago de la multa pone fin al procedimiento administrativo sancionador, pero no recupera los puntos.",
+      "Sí, si la infracción es grave, pero no si es muy grave."
+    ],
+    "correcta": 1,
+    "explicacion": "El pronto pago solo reduce la cuantía económica; los puntos se pierden independientemente del pago.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-032",
+    "nivel": 4,
+    "subtema_id": "T18.2",
+    "tipo": "mcq",
+    "pregunta": "Un conductor da una tasa de 0,55 mg/l de alcohol en aire espirado. ¿Es delito?",
+    "opciones": [
+      "Sí, porque supera los 0,50 mg/l.",
+      "No, aunque es una infracción administrativa muy grave.",
+      "Sí, cualquier tasa positiva es delito para conductores noveles."
+    ],
+    "correcta": 1,
+    "explicacion": "Superar la tasa de alcohol permitida es una infracción muy grave. El delito penal requiere superar los 0,60 mg/l en aire o 1,2 g/l en sangre.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-033",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Si un conductor pierde todos sus puntos, ¿qué debe hacer para volver a conducir?",
+    "opciones": [
+      "Esperar 6 meses y solicitar un duplicado.",
+      "Realizar un curso de sensibilización y superar un examen teórico.",
+      "Pagar una multa adicional y esperar 1 año."
+    ],
+    "correcta": 1,
+    "explicacion": "La pérdida total de puntos conlleva la pérdida de vigencia del permiso, requiriendo curso y examen para su obtención.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-034",
+    "nivel": 4,
+    "subtema_id": "T18.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si un conductor es reincidente en una tasa de alcoholemia superior a 0,25 mg/l pero inferior a 0,60 mg/l?",
+    "opciones": [
+      "Se convierte automáticamente en delito.",
+      "Sigue siendo infracción administrativa, pero se sanciona con el doble de cuantía.",
+      "Se le detraen más puntos que a un conductor novel."
+    ],
+    "correcta": 1,
+    "explicacion": "La reincidencia administrativa aumenta la cuantía de la sanción económica, pero no cambia la naturaleza del hecho a delito.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-035",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Si un conductor es sancionado con 200 euros por una infracción grave, ¿significa que siempre pierde puntos?",
+    "opciones": [
+      "No, solo si la infracción figura en el anexo de infracciones que detraen puntos.",
+      "Sí, todas las infracciones graves detraen puntos.",
+      "Solo si el conductor es novel."
+    ],
+    "correcta": 0,
+    "explicacion": "No todas las infracciones graves llevan aparejada detracción de puntos, solo las especificadas en la ley.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-036",
+    "nivel": 4,
+    "subtema_id": "T18.2",
+    "tipo": "mcq",
+    "pregunta": "Un conductor circula a 140 km/h en una autovía (límite 120). ¿Es un delito contra la seguridad vial?",
+    "opciones": [
+      "Sí, porque excede el límite.",
+      "No, es una infracción administrativa.",
+      "Solo es delito si circula por la noche."
+    ],
+    "correcta": 1,
+    "explicacion": "Circular a 140 km/h en autovía es una infracción administrativa, no un delito, al no alcanzar los umbrales del Código Penal.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_2"
+    ]
+  },
+  {
+    "id": "T18-037",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "La detracción de 6 puntos por usar el móvil al volante, ¿se aplica si el vehículo está detenido en un semáforo?",
+    "opciones": [
+      "No, porque el vehículo está inmovilizado.",
+      "Sí, la normativa considera la detracción independientemente de si el vehículo está en marcha o detenido en un semáforo.",
+      "Solo se aplica si el motor está encendido."
+    ],
+    "correcta": 1,
+    "explicacion": "La prohibición de usar el móvil se aplica mientras el conductor esté al volante, incluso parado en semáforos o atascos.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-038",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si un conductor obtiene 15 puntos y luego comete una infracción grave?",
+    "opciones": [
+      "Se le descuentan los puntos correspondientes del saldo.",
+      "Se mantiene en 15 puntos por ser un conductor experto.",
+      "Se reinicia a 8 puntos."
+    ],
+    "correcta": 0,
+    "explicacion": "Independientemente de los puntos acumulados, cualquier infracción que detraiga puntos los restará del saldo actual.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-039",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Pueden detraerse puntos por infracciones cometidas circulando en bicicleta?",
+    "opciones": [
+      "Sí, si se conduce por una vía abierta al tráfico.",
+      "No, la detracción de puntos es exclusiva para conductores de vehículos a motor que requieren permiso de conducir.",
+      "Solo si el ciclista tiene permiso de conducir B."
+    ],
+    "correcta": 1,
+    "explicacion": "La pérdida de puntos es una medida que afecta a los titulares de permisos de conducir por infracciones cometidas con vehículos a motor.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-040",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Un conductor novel con 8 puntos pierde 4 puntos por una infracción grave. ¿Cómo queda su situación para aumentar el saldo a 12?",
+    "opciones": [
+      "Sigue contando el plazo desde que obtuvo el permiso.",
+      "El plazo de 2 años se reinicia desde la fecha de la infracción.",
+      "Ya no podrá alcanzar los 12 puntos."
+    ],
+    "correcta": 1,
+    "explicacion": "El plazo para aumentar el saldo de puntos vuelve a cero tras la comisión de cualquier infracción.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-041",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Existe alguna forma de recuperar puntos sin esperar los plazos legales?",
+    "opciones": [
+      "No, solo mediante el paso del tiempo o cursos.",
+      "Sí, pagando el importe íntegro de la multa sin descuento.",
+      "Sí, mediante un recurso administrativo exitoso."
+    ],
+    "correcta": 2,
+    "explicacion": "Si el recurso prospera y se anula la sanción, no se detraen puntos.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-042",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Si un conductor es sancionado por aparcar en una zona de carga y descarga, ¿se le detraen puntos?",
+    "opciones": [
+      "Sí, es una infracción grave.",
+      "No, es una infracción que no conlleva detracción de puntos.",
+      "Sí, si obstaculiza gravemente la circulación."
+    ],
+    "correcta": 1,
+    "explicacion": "El aparcamiento indebido, salvo excepciones muy específicas de seguridad, no conlleva pérdida de puntos.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-043",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si usted comete varias infracciones que detraen puntos en un mismo día?",
+    "opciones": [
+      "Se suman todos los puntos sin límite.",
+      "Solo se detraen los puntos de la infracción más grave.",
+      "Se restan los puntos de cada infracción con un límite máximo de 8 al día, salvo infracciones muy graves específicas."
+    ],
+    "correcta": 2,
+    "explicacion": "Como norma general, la detracción máxima diaria es de 8 puntos, a menos que se cometan infracciones muy graves determinadas por la ley.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-044",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Si usted tiene 10 puntos y comete una infracción que detrae 6 puntos, ¿cómo queda su saldo?",
+    "opciones": [
+      "4 puntos.",
+      "2 puntos.",
+      "0 puntos."
+    ],
+    "correcta": 0,
+    "explicacion": "10 - 6 = 4.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  },
+  {
+    "id": "T18-045",
+    "nivel": 4,
+    "subtema_id": "T18.1",
+    "tipo": "mcq",
+    "pregunta": "Un conductor novel comete una infracción grave y le detraen 4 puntos. ¿Sigue siendo conductor novel?",
+    "opciones": [
+      "No, la infracción grave le quita la condición de novel.",
+      "Sí, la condición de novel depende del tiempo transcurrido desde la obtención del permiso, no del saldo de puntos.",
+      "Sí, siempre que no haya perdido todos los puntos."
+    ],
+    "correcta": 1,
+    "explicacion": "La condición de novel se mantiene durante los dos primeros años de posesión del permiso, independientemente de los puntos.",
+    "tags": [
+      "nivel::4",
+      "subtema::T18_1"
+    ]
+  }
+]

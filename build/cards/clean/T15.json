@@ -1,0 +1,776 @@
+[
+  {
+    "id": "T15-001",
+    "nivel": 1,
+    "subtema_id": "T15.1",
+    "tipo": "cloze",
+    "pregunta": "Como norma general, el nivel de aceite del motor debe comprobarse con el vehículo en plano y en {{c1::frío}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Comprobar el nivel de aceite en frío permite que el lubricante haya retornado al cárter, obteniendo una medición precisa.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-002",
+    "nivel": 1,
+    "subtema_id": "T15.1",
+    "tipo": "cloze",
+    "pregunta": "Para obtener una lectura real de la presión de los neumáticos, estos deben revisarse periódicamente en {{c1::frío}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La presión debe comprobarse en frío, ya que el calor aumenta la presión interna y falsea la lectura.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-003",
+    "nivel": 1,
+    "subtema_id": "T15.1",
+    "tipo": "cloze",
+    "pregunta": "La batería suministra energía eléctrica; si es con mantenimiento, requiere rellenar los vasos con {{c1::agua destilada}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El mantenimiento de las baterías convencionales implica reponer el nivel de electrolito exclusivamente con agua destilada.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-004",
+    "nivel": 1,
+    "subtema_id": "T15.2",
+    "tipo": "cloze",
+    "pregunta": "La primera inspección técnica de los turismos particulares debe pasarse a los {{c1::4}} años de su primera matriculación.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Según el RD 920/2017, la primera ITV de un turismo particular es a los 4 años de la matriculación.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-005",
+    "nivel": 1,
+    "subtema_id": "T15.2",
+    "tipo": "cloze",
+    "pregunta": "Si el resultado de la ITV es desfavorable, el plazo máximo para reparar el vehículo es de {{c1::2}} meses.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El plazo de 2 meses para reparar defectos graves en la ITV desfavorable no autoriza a circular libremente.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-006",
+    "nivel": 1,
+    "subtema_id": "T15.2",
+    "tipo": "cloze",
+    "pregunta": "Tras una ITV favorable, la pegatina V-19 debe colocarse en la esquina {{c1::superior derecha}} del parabrisas.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La ubicación reglamentaria de la señal V-19 es la esquina superior derecha del parabrisas para garantizar su visibilidad.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-007",
+    "nivel": 1,
+    "subtema_id": "T15.2",
+    "tipo": "cloze",
+    "pregunta": "Si tras la ITV el resultado es negativo, está {{c1::prohibido}} circular, siendo obligatorio el traslado en grúa.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Resultado negativo significa defectos muy graves que ponen en riesgo la seguridad; el vehículo no puede circular por sus medios.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-008",
+    "nivel": 1,
+    "subtema_id": "T15.2",
+    "tipo": "cloze",
+    "pregunta": "Un turismo de entre 4 y 10 años de antigüedad debe pasar la inspección con una frecuencia {{c1::bienal}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Bienal significa que la inspección se realiza cada dos años.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-009",
+    "nivel": 1,
+    "subtema_id": "T15.2",
+    "tipo": "cloze",
+    "pregunta": "Un turismo de más de 10 años de antigüedad debe pasar la inspección con una frecuencia {{c1::anual}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Anual significa que la inspección se realiza cada año.",
+    "tags": [
+      "nivel::1",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-010",
+    "nivel": 2,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué herramienta debe utilizar para comprobar correctamente el nivel de aceite del motor?",
+    "opciones": [
+      "La varilla de medición.",
+      "El manómetro.",
+      "El ordenador de a bordo únicamente."
+    ],
+    "correcta": 0,
+    "explicacion": "El nivel de aceite motor debe comprobarse utilizando la varilla, con el motor frío y el vehículo en plano.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-011",
+    "nivel": 2,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "¿Es necesario revisar la presión de la rueda de repuesto?",
+    "opciones": [
+      "No, solo se revisa en caso de emergencia.",
+      "Sí, debe revisarse periódicamente junto con las demás.",
+      "Solo si el vehículo tiene menos de 4 años."
+    ],
+    "correcta": 1,
+    "explicacion": "La presión de todos los neumáticos, incluida la rueda de repuesto, debe revisarse periódicamente según datos del fabricante.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-012",
+    "nivel": 2,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la función principal de la batería del vehículo?",
+    "opciones": [
+      "Lubricar los componentes internos.",
+      "Suministrar energía eléctrica.",
+      "Refrigerar el bloque motor."
+    ],
+    "correcta": 1,
+    "explicacion": "La batería es la encargada de almacenar y suministrar la energía eléctrica necesaria para el arranque y sistemas del vehículo.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-013",
+    "nivel": 2,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Si un turismo obtiene un resultado de ITV desfavorable, ¿qué puede hacer?",
+    "opciones": [
+      "Circular libremente durante 2 meses.",
+      "Circular solo para ir al taller y a la estación ITV.",
+      "No puede circular bajo ninguna circunstancia."
+    ],
+    "correcta": 1,
+    "explicacion": "La ITV desfavorable permite el movimiento del vehículo solo hasta el taller para la reparación y posteriormente a la estación ITV para la inspección.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-014",
+    "nivel": 2,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si los defectos encontrados en la ITV son considerados 'muy graves'?",
+    "opciones": [
+      "El resultado es negativo y el vehículo no puede circular.",
+      "El resultado es desfavorable y se tiene un plazo de 2 meses.",
+      "Se permite circular con precaución hasta la siguiente revisión."
+    ],
+    "correcta": 0,
+    "explicacion": "Un resultado negativo indica defectos muy graves que inmovilizan el vehículo, exigiendo el traslado en grúa.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-015",
+    "nivel": 2,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "¿Por qué se debe revisar la presión de los neumáticos en frío?",
+    "opciones": [
+      "Porque es más cómodo para el conductor.",
+      "Porque el calor dilata el aire y falsea la lectura.",
+      "Porque el frío mejora la adherencia del neumático."
+    ],
+    "correcta": 1,
+    "explicacion": "La dilatación del aire por efecto del calor hace que la presión real sea menor a la que marca el manómetro en caliente.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-016",
+    "nivel": 2,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué líquido debe utilizarse para rellenar los vasos de una batería con mantenimiento?",
+    "opciones": [
+      "Agua destilada.",
+      "Aceite lubricante.",
+      "Refrigerante."
+    ],
+    "correcta": 0,
+    "explicacion": "Para el mantenimiento de baterías se utiliza exclusivamente agua destilada para reponer el nivel del electrolito.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-017",
+    "nivel": 2,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué indica el RD 920/2017 respecto a la primera ITV de un turismo particular?",
+    "opciones": [
+      "Que debe pasarse a los 2 años.",
+      "Que debe pasarse a los 4 años.",
+      "Que debe pasarse a los 5 años."
+    ],
+    "correcta": 1,
+    "explicacion": "El RD 920/2017 establece que la primera inspección técnica de turismos particulares es a los 4 años de su matriculación.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-018",
+    "nivel": 2,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la frecuencia de la ITV para un turismo con más de 10 años de antigüedad?",
+    "opciones": [
+      "Bienal.",
+      "Anual.",
+      "Trimestral."
+    ],
+    "correcta": 1,
+    "explicacion": "Para turismos con más de 10 años, la frecuencia de inspección técnica es anual.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-019",
+    "nivel": 2,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "¿Dónde se debe colocar la pegatina de la ITV tras un resultado favorable?",
+    "opciones": [
+      "En la parte inferior izquierda del parabrisas.",
+      "En la esquina superior derecha del parabrisas.",
+      "En la luneta trasera."
+    ],
+    "correcta": 1,
+    "explicacion": "La señal V-19 de la ITV debe situarse en el ángulo superior derecho de la cara interior del parabrisas.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-020",
+    "nivel": 2,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "¿En qué condiciones debe estar el vehículo para comprobar el aceite?",
+    "opciones": [
+      "En marcha y en pendiente.",
+      "En frío y en terreno plano.",
+      "En caliente y en terreno plano."
+    ],
+    "correcta": 1,
+    "explicacion": "Para una medición correcta, el vehículo debe estar en plano y el motor frío, asegurando que el aceite esté en el cárter.",
+    "tags": [
+      "nivel::2",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-021",
+    "nivel": 3,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Si un turismo tiene 6 años de antigüedad, ¿con qué frecuencia debe pasar la ITV?",
+    "opciones": [
+      "Anual.",
+      "Bienal.",
+      "Cada 4 años."
+    ],
+    "correcta": 1,
+    "explicacion": "Para turismos de entre 4 y 10 años, la frecuencia es bienal (cada 2 años).",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-022",
+    "nivel": 3,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "Si al comprobar la presión de sus neumáticos en caliente la lectura es superior a la recomendada, ¿qué debe hacer?",
+    "opciones": [
+      "Desinflarlos hasta alcanzar la presión recomendada en caliente.",
+      "No hacer nada, es normal debido a la dilatación.",
+      "Esperar a que se enfríen para realizar una medición correcta y ajustarlos."
+    ],
+    "correcta": 2,
+    "explicacion": "La presión debe ajustarse siempre siguiendo las recomendaciones del fabricante, que se refieren a mediciones en frío.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-023",
+    "nivel": 3,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "El resultado de su ITV es negativo. ¿Puede llevar el vehículo al taller conduciéndolo usted mismo?",
+    "opciones": [
+      "Sí, si el taller está cerca.",
+      "No, el vehículo debe ser trasladado por una grúa.",
+      "Sí, pero debe ir a menos de 30 km/h."
+    ],
+    "correcta": 1,
+    "explicacion": "El resultado negativo implica riesgo muy grave, prohibiendo estrictamente la circulación del vehículo por medios propios.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-024",
+    "nivel": 3,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "Ha rellenado los vasos de su batería antigua con agua destilada. ¿Es esto correcto?",
+    "opciones": [
+      "Sí, es la forma correcta de mantenimiento.",
+      "No, debería haber usado líquido refrigerante.",
+      "No, debería haber usado ácido puro."
+    ],
+    "correcta": 0,
+    "explicacion": "Las baterías con mantenimiento requieren rellenar el nivel de electrolito exclusivamente con agua destilada.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-025",
+    "nivel": 3,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Un turismo de 12 años de antigüedad, ¿cuándo debe pasar la próxima ITV?",
+    "opciones": [
+      "Dentro de 2 años.",
+      "Dentro de 1 año.",
+      "Ya no necesita pasar la ITV."
+    ],
+    "correcta": 1,
+    "explicacion": "Los turismos con más de 10 años deben someterse a inspección técnica cada año.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-026",
+    "nivel": 3,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Le han dado un resultado de ITV desfavorable. ¿Tiene permitido realizar un viaje largo al terminar el plazo de 2 meses?",
+    "opciones": [
+      "Sí, una vez reparado.",
+      "No, debe acudir a la estación ITV para obtener el resultado favorable.",
+      "Sí, siempre que lleve consigo el informe de la ITV."
+    ],
+    "correcta": 1,
+    "explicacion": "Tras la reparación, es necesario acudir a la estación ITV para verificar que el vehículo cumple las condiciones y obtener la aprobación.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-027",
+    "nivel": 3,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "Si comprueba el nivel de aceite en un terreno inclinado, ¿qué ocurrirá?",
+    "opciones": [
+      "La medición será más precisa.",
+      "La medición será errónea.",
+      "No afectará a la medición."
+    ],
+    "correcta": 1,
+    "explicacion": "El terreno plano es fundamental para que el nivel de aceite en la varilla refleje la cantidad real presente en el cárter.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-028",
+    "nivel": 3,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Ha pasado la ITV y ha obtenido un resultado favorable. ¿Qué debe hacer inmediatamente después?",
+    "opciones": [
+      "Guardar el informe y seguir circulando sin más.",
+      "Colocar la señal V-19 en la parte superior derecha del parabrisas.",
+      "Solicitar una copia del informe al registro de la DGT."
+    ],
+    "correcta": 1,
+    "explicacion": "Es obligatorio colocar la señal V-19 para identificar que el vehículo ha superado la inspección técnica.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-029",
+    "nivel": 3,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Si su turismo tiene 3 años de antigüedad, ¿cuándo le toca pasar la primera ITV?",
+    "opciones": [
+      "Ya debería haberla pasado.",
+      "Dentro de 1 año.",
+      "Dentro de 2 años."
+    ],
+    "correcta": 1,
+    "explicacion": "La primera ITV se realiza a los 4 años, por lo que a los 3 años aún falta 1 año para dicha obligación.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-030",
+    "nivel": 3,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "Al revisar los neumáticos, ¿debe incluir la rueda de repuesto?",
+    "opciones": [
+      "Sí, es obligatorio revisarla también.",
+      "No, solo las cuatro ruedas en contacto con el suelo.",
+      "Solo si se va a realizar un viaje largo."
+    ],
+    "correcta": 0,
+    "explicacion": "Las recomendaciones del fabricante para el mantenimiento de neumáticos incluyen explícitamente la rueda de repuesto.",
+    "tags": [
+      "nivel::3",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-031",
+    "nivel": 4,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "Al comprobar la presión de los neumáticos, observa que están calientes tras un trayecto. ¿Qué es lo más adecuado?",
+    "opciones": [
+      "Ajustar la presión según los datos del fabricante para neumáticos calientes.",
+      "Medir y añadir un 10% más de presión por seguridad.",
+      "No ajustar la presión ahora, ya que la lectura es falsa por el calor."
+    ],
+    "correcta": 2,
+    "explicacion": "La dilatación del aire falsea la medición. Se debe esperar a que el neumático se enfríe para ajustar la presión correctamente.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-032",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Tiene una ITV desfavorable. ¿Dispone de 2 meses para circular libremente mientras repara el vehículo?",
+    "opciones": [
+      "Sí, es un periodo de gracia para la reparación.",
+      "No, solo se permite circular para ir al taller y a la estación ITV.",
+      "Sí, pero solo por vías urbanas."
+    ],
+    "correcta": 1,
+    "explicacion": "La ITV desfavorable no autoriza la libre circulación; los 2 meses son el plazo límite para realizar la reparación y volver a la inspección.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-033",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Si un turismo ha pasado su primera inspección a los 4 años, ¿cuándo debe volver a pasarla?",
+    "opciones": [
+      "A los 5 años.",
+      "A los 6 años.",
+      "A los 8 años."
+    ],
+    "correcta": 1,
+    "explicacion": "La frecuencia es bienal para vehículos de hasta 10 años, por lo que la siguiente inspección será 2 años después de la primera (4+2=6).",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-034",
+    "nivel": 4,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "Para medir el aceite del motor, usted...",
+    "opciones": [
+      "Arranca el motor, lo mantiene al ralentí 2 minutos y mide.",
+      "Apaga el motor, espera unos minutos a que el aceite baje al cárter y mide en plano.",
+      "Mide con el motor en marcha para ver el nivel real de trabajo."
+    ],
+    "correcta": 1,
+    "explicacion": "La medición en frío y en plano con el motor apagado permite que el aceite se deposite en el cárter, garantizando una lectura real.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-035",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Si su turismo obtiene un resultado negativo en la ITV, ¿qué debe hacer?",
+    "opciones": [
+      "Reparar el vehículo en el plazo de 2 meses.",
+      "Trasladar el vehículo en grúa al taller.",
+      "Circular con precaución hasta el taller más cercano."
+    ],
+    "correcta": 1,
+    "explicacion": "El resultado negativo prohíbe circular por medios propios; el vehículo debe trasladarse inmovilizado mediante grúa.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-036",
+    "nivel": 4,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "Una batería de coche con mantenimiento. ¿Qué debe rellenar si el nivel está bajo?",
+    "opciones": [
+      "Ácido sulfúrico.",
+      "Agua destilada.",
+      "Aceite motor."
+    ],
+    "correcta": 1,
+    "explicacion": "El agua del electrolito se evapora con el uso, por lo que se repone con agua destilada, nunca con ácido ni aceite.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-037",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Un turismo de 9 años de antigüedad. ¿Qué resultado debe esperar de la ITV y cuál será la frecuencia posterior?",
+    "opciones": [
+      "Favorable, y la siguiente será en 1 año.",
+      "Favorable, y la siguiente será en 2 años.",
+      "Favorable, y la siguiente será en 6 meses."
+    ],
+    "correcta": 1,
+    "explicacion": "A los 9 años la inspección todavía es bienal según el RD 920/2017. La frecuencia pasa a ser anual una vez el vehículo tiene más de 10 años de antigüedad.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-038",
+    "nivel": 4,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "El fabricante de su turismo recomienda 2.2 bar de presión. Si comprueba en caliente y marca 2.4 bar, ¿es correcto?",
+    "opciones": [
+      "Sí, la presión sube con la temperatura.",
+      "No, debería estar en 2.2 bar también en caliente.",
+      "No, es una medición falsa y no se puede verificar así."
+    ],
+    "correcta": 2,
+    "explicacion": "Como la presión varía con la temperatura, no es posible validar la presión correcta midiendo en caliente.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-039",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Si le notifican una ITV negativa, ¿es posible que el propio inspector lleve el coche al taller?",
+    "opciones": [
+      "Sí, el centro de ITV ofrece ese servicio.",
+      "No, es responsabilidad del propietario el traslado en grúa.",
+      "Sí, pero solo si es un taller concertado."
+    ],
+    "correcta": 1,
+    "explicacion": "Ante una ITV negativa, es obligación del titular del vehículo gestionar el traslado en grúa para su reparación.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-040",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "La pegatina V-19, ¿es opcional si el resultado de la ITV ha sido favorable?",
+    "opciones": [
+      "Sí, el informe basta.",
+      "No, es obligatoria su colocación.",
+      "Sí, solo es obligatoria en turismos antiguos."
+    ],
+    "correcta": 1,
+    "explicacion": "La normativa vigente exige la colocación de la señal V-19 tras superar la ITV.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-041",
+    "nivel": 4,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "La varilla del aceite muestra un nivel bajo. Usted decide añadir aceite, ¿cuál es el riesgo?",
+    "opciones": [
+      "Añadir demasiado y superar el nivel máximo.",
+      "Que el aceite se enfríe demasiado.",
+      "Que la varilla deje de medir correctamente."
+    ],
+    "correcta": 0,
+    "explicacion": "El exceso de aceite es tan perjudicial como el defecto, pudiendo causar sobrepresión y daños en el motor.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-042",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Tiene una ITV desfavorable, repara el coche a los 3 días y va a la estación. ¿Qué sucede?",
+    "opciones": [
+      "Debe esperar los 2 meses para volver.",
+      "Puede volver inmediatamente a la estación ITV para la inspección.",
+      "Debe ir a un taller oficial antes de volver a la ITV."
+    ],
+    "correcta": 1,
+    "explicacion": "El plazo de 2 meses es un límite máximo, no una espera obligatoria; puede volver en cuanto el vehículo esté reparado.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-043",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Un turismo con 11 años. ¿Qué frecuencia de ITV le corresponde?",
+    "opciones": [
+      "Bienal.",
+      "Anual.",
+      "Trienal."
+    ],
+    "correcta": 1,
+    "explicacion": "Superados los 10 años, la inspección técnica es obligatoria cada año.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  },
+  {
+    "id": "T15-044",
+    "nivel": 4,
+    "subtema_id": "T15.1",
+    "tipo": "mcq",
+    "pregunta": "En un trayecto largo, los neumáticos se calientan. ¿Es recomendable disminuir su presión para compensar?",
+    "opciones": [
+      "Sí, para que no exploten.",
+      "No, se debe mantener la presión de fabricante medida en frío.",
+      "Sí, pero solo si va cargado."
+    ],
+    "correcta": 1,
+    "explicacion": "Alterar la presión de los neumáticos basándose en mediciones en caliente es peligroso y contraviene las normas de seguridad del fabricante.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_1"
+    ]
+  },
+  {
+    "id": "T15-045",
+    "nivel": 4,
+    "subtema_id": "T15.2",
+    "tipo": "mcq",
+    "pregunta": "Una ITV desfavorable, ¿permite circular para llevar el coche a un taller de confianza fuera de su ciudad?",
+    "opciones": [
+      "Sí, mientras sea para reparar.",
+      "Solo si es el taller más cercano para la reparación y la estación ITV.",
+      "No, está prohibido salir del municipio."
+    ],
+    "correcta": 0,
+    "explicacion": "La ley permite circular con una ITV desfavorable únicamente para el trayecto al taller (cualquiera) y la vuelta a la estación ITV.",
+    "tags": [
+      "nivel::4",
+      "subtema::T15_2"
+    ]
+  }
+]

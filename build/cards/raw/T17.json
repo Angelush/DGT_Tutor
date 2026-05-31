@@ -1,0 +1,642 @@
+Ripgrep is not available. Falling back to GrepTool.
+[
+  {
+    "id": "T17-001",
+    "nivel": 1,
+    "subtema_id": "T17.1",
+    "tipo": "cloze",
+    "pregunta": "Para realizar una conducción eficiente, al arrancar el motor se debe hacer {{c1::sin acelerar}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Acelerar al arrancar el motor es innecesario, consume combustible y aumenta las emisiones sin aportar beneficio mecánico.",
+    "tags": ["nivel::1", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-002",
+    "nivel": 1,
+    "subtema_id": "T17.1",
+    "tipo": "cloze",
+    "pregunta": "En motores de gasolina, tras arrancar el motor se debe iniciar la marcha de {{c1::inmediato}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Los motores de gasolina modernos alcanzan su temperatura de funcionamiento óptima más rápido circulando que al ralentí.",
+    "tags": ["nivel::1", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-003",
+    "nivel": 1,
+    "subtema_id": "T17.1",
+    "tipo": "cloze",
+    "pregunta": "En motores diésel, tras arrancar el motor se recomienda esperar unos {{c1::segundos}} antes de iniciar la marcha.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Esta breve espera permite que el aceite alcance la presión necesaria para lubricar adecuadamente las partes móviles del motor.",
+    "tags": ["nivel::1", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-004",
+    "nivel": 1,
+    "subtema_id": "T17.1",
+    "tipo": "cloze",
+    "pregunta": "Para una conducción eficiente, se debe circular con las marchas lo más {{c1::largas}} posibles.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Utilizar marchas largas permite al motor girar a menos revoluciones, reduciendo el consumo de combustible.",
+    "tags": ["nivel::1", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-005",
+    "nivel": 1,
+    "subtema_id": "T17.1",
+    "tipo": "cloze",
+    "pregunta": "En un motor de gasolina, se recomienda cambiar de marcha entre {{c1::2000 y 2500}} rpm.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Mantenerse en este rango optimiza el equilibrio entre consumo eficiente y potencia disponible.",
+    "tags": ["nivel::1", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-006",
+    "nivel": 1,
+    "subtema_id": "T17.1",
+    "tipo": "cloze",
+    "pregunta": "En un motor diésel, se recomienda cambiar de marcha entre {{c1::1500 y 2000}} rpm.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Los motores diésel ofrecen más par motor a bajas revoluciones, permitiendo cambios más tempranos que los de gasolina.",
+    "tags": ["nivel::1", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-007",
+    "nivel": 1,
+    "subtema_id": "T17.2",
+    "tipo": "cloze",
+    "pregunta": "Con lluvia, existe un peligroso fenómeno llamado {{c1::aquaplaning}} donde el neumático pierde contacto con el pavimento.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El aquaplaning ocurre cuando se forma una película de agua entre el neumático y la carretera, provocando la pérdida de adherencia.",
+    "tags": ["nivel::1", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-008",
+    "nivel": 1,
+    "subtema_id": "T17.2",
+    "tipo": "cloze",
+    "pregunta": "Si las ruedas patinan al arrancar en nieve o hielo, se recomienda intentar hacerlo en {{c1::marchas largas}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Arrancar en segunda o tercera marcha reduce el par motor enviado a las ruedas, minimizando el deslizamiento.",
+    "tags": ["nivel::1", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-009",
+    "nivel": 1,
+    "subtema_id": "T17.2",
+    "tipo": "cloze",
+    "pregunta": "Con viento fuerte, existe peligro de desvío de trayectoria, especialmente al {{c1::adelantar}} vehículos voluminosos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El efecto pantalla al adelantar a un vehículo grande puede provocar cambios repentinos en la presión del viento sobre su coche.",
+    "tags": ["nivel::1", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-010",
+    "nivel": 2,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué indica el artículo 45 del Reglamento General de Circulación sobre la velocidad?",
+    "opciones": [
+      "Que debe adaptarse a las circunstancias de la vía y el vehículo.",
+      "Que debe ser siempre la máxima permitida.",
+      "Que debe ser inferior a 50 km/h en todos los casos."
+    ],
+    "correcta": 0,
+    "explicacion": "El RGC art. 45 establece que el conductor debe adaptar la velocidad a las condiciones de la vía, el tráfico y las circunstancias meteorológicas.",
+    "tags": ["nivel::2", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-011",
+    "nivel": 2,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Para una conducción eficiente, ¿cómo debe circular con las marchas?",
+    "opciones": [
+      "Lo más largas posibles y a revoluciones bajas.",
+      "Lo más cortas posibles y a revoluciones altas.",
+      "En punto muerto siempre que sea posible."
+    ],
+    "correcta": 0,
+    "explicacion": "Utilizar marchas largas mantiene el motor a menos revoluciones, lo que reduce el consumo de combustible.",
+    "tags": ["nivel::2", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-012",
+    "nivel": 2,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Ante la presencia de lluvia, ¿cuál es la medida preventiva más adecuada?",
+    "opciones": [
+      "Aumentar la velocidad para salir pronto de la lluvia.",
+      "Reducir la velocidad y aumentar la distancia de seguridad.",
+      "Frenar bruscamente para probar la adherencia."
+    ],
+    "correcta": 1,
+    "explicacion": "La reducción de velocidad y el aumento de la distancia de seguridad son esenciales para evitar el aquaplaning y compensar la mayor distancia de frenado.",
+    "tags": ["nivel::2", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-013",
+    "nivel": 2,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Al circular con nieve o hielo, si el vehículo patina al arrancar, ¿qué debe hacer?",
+    "opciones": [
+      "Acelerar a fondo para superar el obstáculo.",
+      "Intentar arrancar en marchas largas (segunda o tercera).",
+      "Poner la primera marcha y embragar bruscamente."
+    ],
+    "correcta": 1,
+    "explicacion": "Arrancar en marchas largas ayuda a evitar que las ruedas motrices patinen al tener menos par motor instantáneo.",
+    "tags": ["nivel::2", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-014",
+    "nivel": 2,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué indica el artículo 46 del RGC en relación a las condiciones adversas?",
+    "opciones": [
+      "Que se debe moderar la velocidad y, si es preciso, detenerse.",
+      "Que está prohibido circular con lluvia o nieve.",
+      "Que se debe circular obligatoriamente a una velocidad mínima."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 46 del RGC ordena moderar la velocidad en condiciones climatológicas adversas o cuando las condiciones de la vía lo exijan.",
+    "tags": ["nivel::2", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-015",
+    "nivel": 2,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "¿Es correcto circular en punto muerto para ahorrar combustible?",
+    "opciones": [
+      "Sí, es la técnica más eficiente.",
+      "No, es peligroso y no ahorra combustible.",
+      "Solo si el motor es de inyección electrónica."
+    ],
+    "correcta": 1,
+    "explicacion": "Circular en punto muerto, además de no ahorrar (el motor sigue consumiendo para mantenerse al ralentí), reduce el control sobre el vehículo.",
+    "tags": ["nivel::2", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-016",
+    "nivel": 2,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué debe hacer si al circular con nieve es obligatorio el uso de cadenas?",
+    "opciones": [
+      "Colocarlas en todas las ruedas del vehículo.",
+      "Colocarlas en las ruedas motrices.",
+      "Colocarlas solo en las ruedas delanteras."
+    ],
+    "correcta": 1,
+    "explicacion": "Las cadenas deben instalarse en las ruedas motrices para garantizar la tracción necesaria.",
+    "tags": ["nivel::2", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-017",
+    "nivel": 2,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es el rango recomendado para cambiar de marcha en un motor de gasolina?",
+    "opciones": [
+      "Entre 1500 y 2000 rpm.",
+      "Entre 2000 y 2500 rpm.",
+      "Por encima de 3000 rpm."
+    ],
+    "correcta": 1,
+    "explicacion": "Este rango permite una conducción eficiente equilibrando el consumo y el rendimiento del motor de gasolina.",
+    "tags": ["nivel::2", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-018",
+    "nivel": 2,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es el rango recomendado para cambiar de marcha en un motor diésel?",
+    "opciones": [
+      "Entre 1500 y 2000 rpm.",
+      "Entre 2000 y 2500 rpm.",
+      "Por debajo de 1000 rpm."
+    ],
+    "correcta": 0,
+    "explicacion": "Los motores diésel permiten cambios a menores revoluciones debido a su curva de par motor.",
+    "tags": ["nivel::2", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-019",
+    "nivel": 2,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "¿Qué factor aumenta el peligro al adelantar a vehículos voluminosos con viento fuerte?",
+    "opciones": [
+      "El aumento de la visibilidad.",
+      "El efecto pantalla y las ráfagas laterales.",
+      "La mayor estabilidad del vehículo al adelantar."
+    ],
+    "correcta": 1,
+    "explicacion": "El vehículo voluminoso protege del viento y, al rebasarlo, el conductor se ve expuesto súbitamente a ráfagas laterales.",
+    "tags": ["nivel::2", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-020",
+    "nivel": 2,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "¿Por qué es peligroso frenar bruscamente con lluvia?",
+    "opciones": [
+      "Porque puede bloquear las ruedas y provocar el aquaplaning.",
+      "Porque el motor se calienta demasiado.",
+      "Porque aumenta el consumo de combustible."
+    ],
+    "correcta": 0,
+    "explicacion": "El frenado brusco en condiciones de baja adherencia puede llevar al bloqueo de las ruedas y la pérdida total del control.",
+    "tags": ["nivel::2", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-021",
+    "nivel": 2,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Con un motor de gasolina, al arrancar, ¿cuándo debe iniciar la marcha?",
+    "opciones": [
+      "Esperar a que el motor esté a temperatura de servicio.",
+      "De inmediato.",
+      "Esperar unos segundos para calentar el aceite."
+    ],
+    "correcta": 1,
+    "explicacion": "Los motores de gasolina están diseñados para empezar a circular inmediatamente tras el arranque.",
+    "tags": ["nivel::2", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-022",
+    "nivel": 3,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Circula por una autovía con un turismo de gasolina. ¿A cuántas revoluciones es aconsejable cambiar a una marcha superior para optimizar el consumo?",
+    "opciones": [
+      "A 1200 rpm.",
+      "A 2200 rpm.",
+      "A 3500 rpm."
+    ],
+    "correcta": 1,
+    "explicacion": "2200 rpm está dentro del rango recomendado de 2000-2500 rpm para motores de gasolina.",
+    "tags": ["nivel::3", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-023",
+    "nivel": 3,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Conduce por una vía interurbana y comienza a llover con intensidad. ¿Qué acción es la más correcta?",
+    "opciones": [
+      "Reducir la velocidad y aumentar la distancia de seguridad con el vehículo de delante.",
+      "Aumentar la velocidad para reducir el tiempo de exposición a la lluvia.",
+      "Continuar a la misma velocidad pero encendiendo los intermitentes de emergencia."
+    ],
+    "correcta": 0,
+    "explicacion": "Ante lluvia intensa, la prudencia exige reducir velocidad y ampliar la distancia de seguridad por la menor adherencia.",
+    "tags": ["nivel::3", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-024",
+    "nivel": 3,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Tiene un turismo con motor diésel. ¿En qué rango de revoluciones debería realizar el cambio de marchas para una conducción eficiente?",
+    "opciones": [
+      "Entre 1000 y 1500 rpm.",
+      "Entre 1500 y 2000 rpm.",
+      "Entre 2500 y 3000 rpm."
+    ],
+    "correcta": 1,
+    "explicacion": "Este es el rango óptimo establecido para motores diésel para mejorar la eficiencia y reducir emisiones.",
+    "tags": ["nivel::3", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-025",
+    "nivel": 3,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Va a adelantar a un camión en un día de mucho viento lateral. ¿Qué precaución especial debe tomar?",
+    "opciones": [
+      "Acelerar al máximo para pasar rápidamente.",
+      "Sujetar firmemente el volante y estar preparado para corregir la trayectoria.",
+      "Circular pegado al camión para evitar el viento."
+    ],
+    "correcta": 1,
+    "explicacion": "Es necesario anticipar el cambio en la presión del viento al salir de la zona de protección del camión.",
+    "tags": ["nivel::3", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-026",
+    "nivel": 3,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Al arrancar su vehículo, observa que es de motor diésel. ¿Qué debe hacer antes de iniciar la marcha?",
+    "opciones": [
+      "Acelerar varias veces para calentar el motor.",
+      "Esperar unos segundos a que el aceite lubrique el motor.",
+      "Iniciar la marcha inmediatamente."
+    ],
+    "correcta": 1,
+    "explicacion": "En los motores diésel, una breve espera permite que el aceite alcance la presión necesaria para una correcta lubricación.",
+    "tags": ["nivel::3", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-027",
+    "nivel": 3,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Si las ruedas patinan sobre hielo al intentar arrancar, ¿qué maniobra es correcta?",
+    "opciones": [
+      "Poner primera velocidad y acelerar suavemente.",
+      "Poner segunda o tercera velocidad y acelerar con mucha suavidad.",
+      "Poner punto muerto y acelerar para que las ruedas ganen inercia."
+    ],
+    "correcta": 1,
+    "explicacion": "Arrancar en marchas largas reduce la fuerza enviada a las ruedas, evitando el patinamiento sobre superficies deslizantes.",
+    "tags": ["nivel::3", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-028",
+    "nivel": 3,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué técnica de conducción ayuda a reducir el consumo de combustible y las emisiones?",
+    "opciones": [
+      "Circular siempre con el motor a altas revoluciones.",
+      "Circular con marchas largas y a revoluciones bajas.",
+      "Circular a mayor velocidad para realizar menos tiempo de viaje."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso de marchas largas mantiene el motor en un régimen de funcionamiento más eficiente.",
+    "tags": ["nivel::3", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-029",
+    "nivel": 3,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Ante una situación de aquaplaning, ¿qué debe hacer?",
+    "opciones": [
+      "Frenar intensamente hasta recuperar el control.",
+      "Girar el volante bruscamente para volver a la trayectoria.",
+      "Mantener la dirección firme, no frenar y levantar el pie del acelerador."
+    ],
+    "correcta": 2,
+    "explicacion": "No se debe frenar ni girar bruscamente; se debe reducir la velocidad levantando el pie del acelerador para recuperar adherencia.",
+    "tags": ["nivel::3", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-030",
+    "nivel": 3,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si circula habitualmente en punto muerto?",
+    "opciones": [
+      "Ahorra combustible y cuida el motor.",
+      "Aumenta la seguridad del vehículo.",
+      "El vehículo es menos controlable y no hay ahorro real de combustible."
+    ],
+    "correcta": 2,
+    "explicacion": "La circulación en punto muerto anula el freno motor, reduciendo el control, y no ahorra combustible debido al ralentí.",
+    "tags": ["nivel::3", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-031",
+    "nivel": 3,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Al circular con viento, ¿en qué punto del adelantamiento a un vehículo voluminoso hay mayor riesgo de desvío?",
+    "opciones": [
+      "Al inicio del adelantamiento.",
+      "Al rebasar al vehículo (efecto pantalla).",
+      "Al finalizar el adelantamiento."
+    ],
+    "correcta": 1,
+    "explicacion": "Al rebasar el vehículo, se pierde el efecto protector contra el viento y aparecen repentinamente las ráfagas laterales.",
+    "tags": ["nivel::3", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-032",
+    "nivel": 3,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Un motor de gasolina, ¿cuál es la forma correcta de arrancar?",
+    "opciones": [
+      "Acelerando ligeramente.",
+      "Sin acelerar.",
+      "Acelerando a fondo para que el motor coja vueltas."
+    ],
+    "correcta": 1,
+    "explicacion": "Arrancar sin acelerar es la práctica correcta para la eficiencia y vida útil del motor de gasolina.",
+    "tags": ["nivel::3", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-033",
+    "nivel": 3,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Si es obligatorio el uso de cadenas, ¿donde debe ponerlas en un turismo de tracción delantera?",
+    "opciones": [
+      "En las ruedas traseras.",
+      "En las ruedas delanteras.",
+      "Es indiferente."
+    ],
+    "correcta": 1,
+    "explicacion": "Las cadenas se instalan en las ruedas motrices, que en este caso son las delanteras.",
+    "tags": ["nivel::3", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-034",
+    "nivel": 4,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Usted circula con un turismo diésel y cree que para ahorrar debe circular en punto muerto cuando baja una cuesta. ¿Es correcto?",
+    "opciones": [
+      "Sí, porque el motor deja de consumir al no estar engranado.",
+      "No, es una práctica peligrosa y el motor sigue consumiendo.",
+      "Sí, pero solo si la pendiente tiene una inclinación superior al 5%."
+    ],
+    "correcta": 1,
+    "explicacion": "Es una trampa clásica. Circular en punto muerto no ahorra combustible y es peligroso al perder el freno motor.",
+    "tags": ["nivel::4", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-035",
+    "nivel": 4,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Las ruedas de su vehículo patinan sobre nieve densa al intentar iniciar la marcha. ¿Qué hace?",
+    "opciones": [
+      "Acelera con fuerza en primera marcha para salir del sitio.",
+      "Pone primera y desembraga poco a poco.",
+      "Intenta arrancar en marchas largas como segunda o tercera."
+    ],
+    "correcta": 2,
+    "explicacion": "La trampa es insistir en la primera marcha, lo cual genera un exceso de par que provoca más patinamiento.",
+    "tags": ["nivel::4", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-036",
+    "nivel": 4,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Para conducir eficientemente un vehículo diésel, usted cambia de marcha a 2600 rpm. ¿Qué opina de esta conducta?",
+    "opciones": [
+      "Es la forma óptima de conducir.",
+      "Es incorrecto; debería cambiar entre 1500 y 2000 rpm.",
+      "Es incorrecto; debería cambiar por encima de 3000 rpm."
+    ],
+    "correcta": 1,
+    "explicacion": "El distractor es una cifra alta para un diésel, que se encuentra fuera del rango recomendado (1500-2000 rpm).",
+    "tags": ["nivel::4", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-037",
+    "nivel": 4,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Ante una ráfaga de viento lateral fuerte durante un adelantamiento, ¿qué debe evitar?",
+    "opciones": [
+      "Sujetar con firmeza el volante.",
+      "Realizar movimientos bruscos de dirección o frenazos.",
+      "Reducir ligeramente la velocidad si es necesario."
+    ],
+    "correcta": 1,
+    "explicacion": "Los movimientos bruscos ante el viento lateral desestabilizan el vehículo peligrosamente.",
+    "tags": ["nivel::4", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-038",
+    "nivel": 4,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Para arrancar un motor de gasolina, ¿es conveniente acelerar para que el motor se caliente más rápido?",
+    "opciones": [
+      "Sí, es una técnica de conducción eficiente.",
+      "No, es innecesario y contraproducente.",
+      "Solo en invierno."
+    ],
+    "correcta": 1,
+    "explicacion": "Acelerar en frío aumenta el desgaste y el consumo, sin acelerar el calentamiento del motor de manera eficiente.",
+    "tags": ["nivel::4", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-039",
+    "nivel": 4,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Usted circula con lluvia y nota aquaplaning. ¿Cuál es su reacción correcta?",
+    "opciones": [
+      "Frenar fuertemente para recuperar adherencia.",
+      "Girar el volante en sentido contrario a la deriva.",
+      "No frenar, mantener la dirección y levantar el pie del acelerador."
+    ],
+    "correcta": 2,
+    "explicacion": "El distractor es frenar o girar, acciones que agravan la pérdida de control en caso de aquaplaning.",
+    "tags": ["nivel::4", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-040",
+    "nivel": 4,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Si tiene que cambiar de marcha en un turismo de gasolina, ¿a qué revoluciones lo hará para ser eficiente?",
+    "opciones": [
+      "A 1200 rpm, para no gastar nada.",
+      "Entre 2000 y 2500 rpm.",
+      "A 4000 rpm, para tener más potencia por si acaso."
+    ],
+    "correcta": 1,
+    "explicacion": "Los otros rangos son ineficientes o perjudiciales (1200 es demasiado bajo y 4000 es innecesariamente alto para eficiencia).",
+    "tags": ["nivel::4", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-041",
+    "nivel": 4,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "En una carretera con nieve, ¿debe colocar las cadenas en las cuatro ruedas?",
+    "opciones": [
+      "Sí, es obligatorio por el Reglamento.",
+      "No, solo en las ruedas motrices.",
+      "Es indiferente."
+    ],
+    "correcta": 1,
+    "explicacion": "Es una trampa; el Reglamento exige cadenas en las ruedas motrices, no en las cuatro.",
+    "tags": ["nivel::4", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-042",
+    "nivel": 4,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Como norma general, la conducción eficiente y medioambiental recomienda:",
+    "opciones": [
+      "Circular en punto muerto para aprovechar la inercia.",
+      "Circular con marchas largas a bajas revoluciones.",
+      "Circular a altas revoluciones para mejorar la respuesta del motor."
+    ],
+    "correcta": 1,
+    "explicacion": "Circular a altas revoluciones aumenta drásticamente el consumo; la eficiencia está en marchas largas y bajas rpm.",
+    "tags": ["nivel::4", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-043",
+    "nivel": 4,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Si adelanta a un vehículo voluminoso con viento lateral, ¿qué debería esperar al rebasarlo?",
+    "opciones": [
+      "Que el viento cese repentinamente.",
+      "Una ráfaga de viento lateral al salir de la zona de protección.",
+      "Que el vehículo adelantado se detenga."
+    ],
+    "correcta": 1,
+    "explicacion": "La trampa es subestimar el cambio en la carga de viento sobre el vehículo al salir de la protección del camión.",
+    "tags": ["nivel::4", "subtema::T17_2"]
+  },
+  {
+    "id": "T17-044",
+    "nivel": 4,
+    "subtema_id": "T17.1",
+    "tipo": "mcq",
+    "pregunta": "Usted circula con un turismo diésel a 1400 rpm. ¿Debería reducir marcha?",
+    "opciones": [
+      "Sí, para mantener el motor dentro del rango eficiente (1500-2000 rpm).",
+      "No, es el rango ideal para diésel.",
+      "No, debería subir a 3000 rpm para limpiar el motor."
+    ],
+    "correcta": 0,
+    "explicacion": "Circular por debajo del rango de par motor óptimo es ineficiente y puede forzar mecánicamente el motor.",
+    "tags": ["nivel::4", "subtema::T17_1"]
+  },
+  {
+    "id": "T17-045",
+    "nivel": 4,
+    "subtema_id": "T17.2",
+    "tipo": "mcq",
+    "pregunta": "Ante una frenada sobre pavimento mojado, ¿es conveniente pisar el pedal a fondo?",
+    "opciones": [
+      "Sí, para que el sistema ABS funcione al máximo.",
+      "No, es preferible frenar de forma progresiva y dosificada.",
+      "Solo si el coche lleva control de estabilidad."
+    ],
+    "correcta": 1,
+    "explicacion": "Frenar a fondo bruscamente, aunque tengas ABS, es una maniobra peligrosa en suelo mojado; lo ideal es la progresividad.",
+    "tags": ["nivel::4", "subtema::T17_2"]
+  }
+]

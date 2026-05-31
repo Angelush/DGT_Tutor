@@ -1,0 +1,1531 @@
+Eres un experto jurídico en normativa española de tráfico (RGC, LSV, RGCond, Código Penal). Auditas fichas de Anki para el examen del Permiso B (DGT).
+
+OBJETIVO: identificar SOLO las fichas con PROBLEMAS REALES.
+
+Problemas a marcar:
+1. CIFRAS INCORRECTAS o desactualizadas (km/h, mg/l alcohol, metros, días, puntos, euros, %).
+2. RESPUESTA CORRECTA mal indicada (la opción correcta no es realmente la única correcta).
+3. ARTICULO_FALSO: artículo legal inventado o claramente erróneo.
+4. AMBIGUEDAD: más de una opción es defendiblemente correcta.
+5. CLOZE_ROTO: sintaxis errónea, oculta lo que no debe.
+6. CONTRADICCION: explicación no concuerda con la respuesta marcada.
+7. FUERA_DE_TEMARIO: pregunta no del Permiso B (ej. solo aplicable a moto avanzada).
+
+NO marques pequeños matices de estilo ni redundancias.
+
+FORMATO DE SALIDA: SOLO un array JSON, sin markdown, sin texto fuera. Si no hay problemas, devuelve [].
+
+Esquema de cada elemento:
+{"id":"TXX-NNN","issue":"<tipo>","reason":"<frase>","fix":{"pregunta":"...","opciones":["..."],"correcta":0,"explicacion":"..."}}
+
+El bloque "fix" es OPCIONAL. Incluye SOLO los campos a cambiar. Omite "fix" si no sabes cómo arreglarlo.
+
+== FICHAS A AUDITAR ==
+[
+ {
+  "id": "T10-001",
+  "tipo": "cloze",
+  "pregunta": "El orden de prioridad establecido para las señales de tráfico comienza por las indicaciones de los {{c1::agentes}}.",
+  "explicacion": "Los agentes de circulación tienen la máxima prioridad sobre cualquier otra señal. RGC art. 131."
+ },
+ {
+  "id": "T10-002",
+  "tipo": "cloze",
+  "pregunta": "Tras los agentes, el segundo nivel de prioridad lo ocupan las señales {{c1::circunstanciales y de balizamiento}}.",
+  "explicacion": "El orden de prioridad es: Agentes, circunstanciales/balizamiento, semáforos, verticales y marcas viales. RGC art. 131."
+ },
+ {
+  "id": "T10-003",
+  "tipo": "cloze",
+  "pregunta": "Cuando existen señales del mismo tipo que se contradicen, prevalece la señal {{c1::más restrictiva}}.",
+  "explicacion": "Es una norma general de seguridad para garantizar la mayor restricción en caso de duda. RGC art. 132."
+ },
+ {
+  "id": "T10-004",
+  "tipo": "cloze",
+  "pregunta": "Un agente con el brazo levantado {{c1::verticalmente}} ordena la detención obligatoria para todos los usuarios que se acerquen.",
+  "explicacion": "Esta señal obliga a detenerse a todos los usuarios, salvo si no pueden hacerlo con seguridad. RGC art. 143."
+ },
+ {
+  "id": "T10-005",
+  "tipo": "cloze",
+  "pregunta": "Los toques de silbato {{c1::cortos y frecuentes}} indican la obligación de detener la marcha.",
+  "explicacion": "Los toques cortos y frecuentes son orden de detención. RGC art. 143."
+ },
+ {
+  "id": "T10-006",
+  "tipo": "cloze",
+  "pregunta": "Los toques de silbato {{c1::largos}} indican la reanudación de la marcha.",
+  "explicacion": "Los toques largos son la señal para reanudar el movimiento. RGC art. 143."
+ },
+ {
+  "id": "T10-007",
+  "tipo": "cloze",
+  "pregunta": "Una luz amarilla no intermitente obliga a la detención, salvo si el vehículo está tan cerca que no puede frenar con {{c1::seguridad}}.",
+  "explicacion": "La luz amarilla no intermitente tiene el mismo valor que la roja, con la salvedad de la seguridad en la frenada. RGC art. 146."
+ },
+ {
+  "id": "T10-008",
+  "tipo": "cloze",
+  "pregunta": "La luz amarilla {{c1::intermitente}} obliga a extremar la precaución y respetar las señales de prioridad presentes.",
+  "explicacion": "La luz amarilla intermitente no otorga prioridad, solo advierte de peligro. RGC art. 147."
+ },
+ {
+  "id": "T10-009",
+  "tipo": "mcq",
+  "pregunta": "¿Qué señales tienen prioridad sobre los semáforos?",
+  "opciones": [
+   "Las señales verticales de stop.",
+   "Las señales de los agentes y las de balizamiento.",
+   "Las marcas viales."
+  ],
+  "correcta": 1,
+  "explicacion": "El orden es: Agentes > Circunstanciales/Balizamiento > Semáforos. RGC art. 131."
+ },
+ {
+  "id": "T10-010",
+  "tipo": "mcq",
+  "pregunta": "Si un agente tiene extendidos horizontalmente uno o ambos brazos, ¿qué ordena?",
+  "opciones": [
+   "La detención a los usuarios que se acerquen desde la dirección que cortan los brazos.",
+   "La detención a todos los usuarios independientemente de su dirección.",
+   "La reanudación de la marcha."
+  ],
+  "correcta": 0,
+  "explicacion": "La señal corta el tráfico de las direcciones a las que apuntan los brazos extendidos. RGC art. 143."
+ },
+ {
+  "id": "T10-011",
+  "tipo": "mcq",
+  "pregunta": "¿Qué significa el balanceo de una luz roja o amarilla realizada por un agente?",
+  "opciones": [
+   "Que debe circular con precaución.",
+   "Que debe detenerse el usuario al que se dirige la señal.",
+   "Que la vía está libre."
+  ],
+  "correcta": 1,
+  "explicacion": "El balanceo es una señal de detención específica. RGC art. 143."
+ },
+ {
+  "id": "T10-012",
+  "tipo": "mcq",
+  "pregunta": "Ante una luz roja no intermitente de un semáforo, ¿qué debe hacer?",
+  "opciones": [
+   "Detenerse obligatoriamente.",
+   "Pasar con precaución si no vienen vehículos.",
+   "Detenerse solo si hay una línea de detención."
+  ],
+  "correcta": 0,
+  "explicacion": "La luz roja no intermitente prohíbe el paso. RGC art. 146."
+ },
+ {
+  "id": "T10-013",
+  "tipo": "mcq",
+  "pregunta": "En caso de contradicción entre una señal vertical y una marca vial, ¿cuál prevalece?",
+  "opciones": [
+   "La marca vial.",
+   "La señal vertical.",
+   "Depende de cuál sea más antigua."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales verticales tienen mayor prioridad que las marcas viales. RGC art. 131."
+ },
+ {
+  "id": "T10-014",
+  "tipo": "mcq",
+  "pregunta": "Si un semáforo muestra una luz amarilla intermitente, ¿qué debe hacer?",
+  "opciones": [
+   "Detenerse siempre.",
+   "Extremar la precaución y respetar las señales de prioridad.",
+   "Circular con preferencia de paso sobre el resto de vías."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz amarilla intermitente no anula las señales de prioridad (STOP, CEDA). RGC art. 147."
+ },
+ {
+  "id": "T10-015",
+  "tipo": "mcq",
+  "pregunta": "¿Qué usuario NO está obligado a detenerse ante el brazo levantado verticalmente de un agente?",
+  "opciones": [
+   "Aquel que no puede detenerse con seguridad.",
+   "Los vehículos de emergencia exclusivamente.",
+   "Los vehículos de gran tonelaje."
+  ],
+  "correcta": 0,
+  "explicacion": "La norma contempla la imposibilidad de detención segura. RGC art. 143."
+ },
+ {
+  "id": "T10-016",
+  "tipo": "mcq",
+  "pregunta": "El orden de prioridad de las señales, de mayor a menor, es:",
+  "opciones": [
+   "Agentes, semáforos, señales verticales.",
+   "Agentes, circunstanciales, semáforos, verticales, marcas viales.",
+   "Semáforos, agentes, señales verticales, marcas viales."
+  ],
+  "correcta": 1,
+  "explicacion": "Es el orden jerárquico legal. RGC art. 131."
+ },
+ {
+  "id": "T10-017",
+  "tipo": "mcq",
+  "pregunta": "Si hay dos señales verticales de distinta restricción que se contradicen, ¿qué debe hacer?",
+  "opciones": [
+   "Obedecer a la más restrictiva.",
+   "Obedecer a la de mayor tamaño.",
+   "Obedecer a la que esté colocada más a la derecha."
+  ],
+  "correcta": 0,
+  "explicacion": "En caso de contradicción, prevalece la más restrictiva. RGC art. 132."
+ },
+ {
+  "id": "T10-018",
+  "tipo": "mcq",
+  "pregunta": "Un agente utiliza toques de silbato para dirigir el tráfico. ¿Qué significan los toques largos?",
+  "opciones": [
+   "Detención.",
+   "Reanudación de la marcha.",
+   "Cambiar de dirección."
+  ],
+  "correcta": 1,
+  "explicacion": "Los toques largos autorizan la reanudación de la marcha. RGC art. 143."
+ },
+ {
+  "id": "T10-019",
+  "tipo": "mcq",
+  "pregunta": "Si un semáforo está en amarillo no intermitente, ¿está permitido pasar?",
+  "opciones": [
+   "Sí, si se acelera.",
+   "No, salvo que sea imposible detenerse con seguridad.",
+   "Sí, siempre que no haya tráfico en sentido contrario."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz amarilla no intermitente tiene valor de detención igual que la roja. RGC art. 146."
+ },
+ {
+  "id": "T10-020",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la función principal de las señales de balizamiento?",
+  "opciones": [
+   "Indicar las direcciones.",
+   "Delimitar la calzada o señalar obstáculos (tienen alta prioridad).",
+   "Regular la velocidad máxima."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales de balizamiento (situadas en el nivel 2 de prioridad) sirven para delimitar o informar de peligros puntuales. RGC art. 131."
+ },
+ {
+  "id": "T10-021",
+  "tipo": "mcq",
+  "pregunta": "Llega a un cruce regulado por un semáforo en rojo, pero un agente de tráfico le ordena pasar. ¿Qué hace?",
+  "opciones": [
+   "Espero a que el semáforo cambie a verde.",
+   "Obedezco al agente y paso.",
+   "Me detengo y espero a que el agente me dé otra señal."
+  ],
+  "correcta": 1,
+  "explicacion": "Los agentes tienen prioridad sobre los semáforos. RGC art. 131."
+ },
+ {
+  "id": "T10-022",
+  "tipo": "mcq",
+  "pregunta": "Ante un semáforo en amarillo intermitente y una señal vertical de Ceda el paso, ¿quién tiene preferencia?",
+  "opciones": [
+   "El semáforo.",
+   "La señal de Ceda el paso.",
+   "Ninguna, la prioridad se decide por la derecha."
+  ],
+  "correcta": 1,
+  "explicacion": "El semáforo amarillo intermitente no anula la señalización vertical de prioridad. RGC art. 147."
+ },
+ {
+  "id": "T10-023",
+  "tipo": "mcq",
+  "pregunta": "Si un agente le indica la detención mediante el balanceo de una luz roja, pero usted se encuentra ya superando la línea de detención, ¿qué debe hacer?",
+  "opciones": [
+   "Detenerme bruscamente en el centro del cruce.",
+   "Continuar la marcha con precaución si no puedo detenerse con seguridad.",
+   "Retroceder hasta la línea de detención."
+  ],
+  "correcta": 1,
+  "explicacion": "La seguridad prima sobre la señal de detención. RGC art. 143."
+ },
+ {
+  "id": "T10-024",
+  "tipo": "mcq",
+  "pregunta": "Un semáforo se encuentra en luz amarilla no intermitente. El vehículo que le precede frena bruscamente. ¿Qué debe usted hacer?",
+  "opciones": [
+   "Frenar, manteniendo la distancia de seguridad, aunque tenga que pasar el semáforo.",
+   "Acelerar para no quedar detenido en el cruce.",
+   "Frenar intensamente para intentar no sobrepasar el semáforo."
+  ],
+  "correcta": 0,
+  "explicacion": "La seguridad y la distancia de seguridad siempre prevalecen sobre la obligación de detenerse ante el semáforo. RGC art. 146."
+ },
+ {
+  "id": "T10-025",
+  "tipo": "mcq",
+  "pregunta": "Si encuentra una señal vertical de prohibido adelantar y una marca vial que permite adelantar, ¿qué debe hacer?",
+  "opciones": [
+   "Hacer caso a la marca vial porque es más visible.",
+   "No adelantar, prevalece la señal vertical.",
+   "Depende de la velocidad a la que circule."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales verticales tienen mayor prioridad que las marcas viales. RGC art. 131."
+ },
+ {
+  "id": "T10-026",
+  "tipo": "mcq",
+  "pregunta": "Ante un semáforo circular que permite el paso, pero un semáforo para carril indica una flecha roja, ¿qué debe hacer?",
+  "opciones": [
+   "Seguir circulando porque el circular permite el paso.",
+   "Detenerse, el semáforo de carril prohíbe el paso en ese carril.",
+   "Cambiar de carril inmediatamente."
+  ],
+  "correcta": 1,
+  "explicacion": "El semáforo de carril prevalece para el uso de dicho carril. RGC art. 146."
+ },
+ {
+  "id": "T10-027",
+  "tipo": "mcq",
+  "pregunta": "Un agente le ordena la detención. ¿Dónde debe detenerse?",
+  "opciones": [
+   "Donde mejor convenga al agente.",
+   "Inmediatamente, en el lugar donde se encuentre, si no indica otro lugar.",
+   "En la próxima señal de STOP."
+  ],
+  "correcta": 1,
+  "explicacion": "La orden de detención de un agente es inmediata. RGC art. 143."
+ },
+ {
+  "id": "T10-028",
+  "tipo": "mcq",
+  "pregunta": "Si un semáforo tiene una luz amarilla intermitente y hay un paso de peatones, ¿qué significa?",
+  "opciones": [
+   "Que los peatones tienen preferencia.",
+   "Que debo extremar la precaución y si hay peatones cruzando, cederles el paso.",
+   "Que los peatones deben detenerse."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz amarilla intermitente no otorga prioridad al vehículo, se deben respetar las normas generales de prioridad. RGC art. 147."
+ },
+ {
+  "id": "T10-029",
+  "tipo": "mcq",
+  "pregunta": "Al circular, encuentra una señal circunstancial (cono) que corta un carril. ¿Qué debe hacer?",
+  "opciones": [
+   "Continuar por el carril, ya que las señales verticales dan prioridad al carril.",
+   "Cambiar de carril, las señales circunstanciales tienen mayor prioridad.",
+   "Esperar a que un agente retire el cono."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales circunstanciales (nivel 2) prevalecen sobre las señales de carril o señales verticales permanentes (nivel 4). RGC art. 131."
+ },
+ {
+  "id": "T10-030",
+  "tipo": "mcq",
+  "pregunta": "Si en una vía hay varias señales de velocidad máxima (una indica 80 km/h y otra 60 km/h) que se contradicen, ¿a cuál debe obedecer?",
+  "opciones": [
+   "A la de 80 km/h porque es la más alta.",
+   "A la de 60 km/h porque es la más restrictiva.",
+   "A ninguna, puedo circular a la velocidad genérica."
+  ],
+  "correcta": 1,
+  "explicacion": "En caso de contradicción, prevalece la señal más restrictiva. RGC art. 132."
+ },
+ {
+  "id": "T10-031",
+  "tipo": "mcq",
+  "pregunta": "La luz roja no intermitente de un semáforo, ¿permite realizar algún movimiento?",
+  "opciones": [
+   "Sí, girar a la derecha con precaución.",
+   "No, prohíbe el paso en cualquier dirección.",
+   "Sí, si el vehículo es una motocicleta."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz roja no intermitente prohíbe el paso en general. RGC art. 146."
+ },
+ {
+  "id": "T10-032",
+  "tipo": "mcq",
+  "pregunta": "Un agente mueve el brazo de arriba abajo. ¿Qué le indica?",
+  "opciones": [
+   "Que debe reducir la velocidad.",
+   "Que debe acelerar.",
+   "Que debe cambiar de carril."
+  ],
+  "correcta": 0,
+  "explicacion": "El balanceo vertical del brazo es la señal para disminuir la velocidad. RGC art. 143."
+ },
+ {
+  "id": "T10-033",
+  "tipo": "mcq",
+  "pregunta": "Ante un semáforo en amarillo intermitente, observa una señal vertical de STOP. ¿Qué es lo correcto?",
+  "opciones": [
+   "Continuar sin detenerse si no hay peligro, pues la luz amarilla solo advierte.",
+   "Realizar el STOP obligatoriamente, pues la luz amarilla intermitente no otorga prioridad.",
+   "No hacer caso al STOP, ya que los semáforos prevalecen sobre las señales verticales."
+  ],
+  "correcta": 1,
+  "explicacion": "El semáforo amarillo intermitente no otorga prioridad; prevalece la señal vertical de prioridad (STOP). RGC art. 147."
+ },
+ {
+  "id": "T10-034",
+  "tipo": "mcq",
+  "pregunta": "Un agente de tráfico le ordena detenerse con el brazo levantado. Usted ya ha superado la línea de detención, ¿qué hace?",
+  "opciones": [
+   "Frena inmediatamente para cumplir la orden, aunque sea en medio del cruce.",
+   "No se detiene si no es posible hacerlo con seguridad.",
+   "Se detiene, pues la orden del agente siempre prevalece incluso por encima de la seguridad."
+  ],
+  "correcta": 1,
+  "explicacion": "La norma permite no detenerse si no es posible hacerlo con seguridad. RGC art. 143."
+ },
+ {
+  "id": "T10-035",
+  "tipo": "mcq",
+  "pregunta": "Al circular por una vía, un semáforo en amarillo no intermitente le obliga a detenerse. Si frena y el vehículo de atrás le golpea, ¿quién es el responsable?",
+  "opciones": [
+   "Usted, por frenar ante una luz que no es roja.",
+   "Usted, por no calcular bien la distancia.",
+   "El vehículo de atrás, por no mantener la distancia de seguridad obligatoria."
+  ],
+  "correcta": 2,
+  "explicacion": "Es obligatorio detenerse ante la luz amarilla no intermitente (salvo riesgo), y es obligatorio mantener la distancia de seguridad. RGC art. 146."
+ },
+ {
+  "id": "T10-036",
+  "tipo": "mcq",
+  "pregunta": "Si un agente de tráfico le hace una señal que contradice un semáforo, ¿a quién obedece?",
+  "opciones": [
+   "Al semáforo, ya que las señales luminosas son muy precisas.",
+   "Al agente, puesto que tiene prioridad máxima.",
+   "Al agente, solo si el semáforo está en amarillo."
+  ],
+  "correcta": 1,
+  "explicacion": "Los agentes tienen la máxima prioridad. RGC art. 131."
+ },
+ {
+  "id": "T10-037",
+  "tipo": "mcq",
+  "pregunta": "Un semáforo en amarillo no intermitente significa lo mismo que:",
+  "opciones": [
+   "Una señal de ceda el paso.",
+   "Una luz roja no intermitente.",
+   "Una luz amarilla intermitente."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz amarilla no intermitente obliga a la detención igual que la roja. RGC art. 146."
+ },
+ {
+  "id": "T10-038",
+  "tipo": "mcq",
+  "pregunta": "En una glorieta sin señales verticales de prioridad, ¿a quién debe ceder el paso?",
+  "opciones": [
+   "A los que entran, por ser norma general.",
+   "A los que ya están circulando por el interior de la glorieta.",
+   "A los que vienen por la derecha."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque no haya señal vertical, la norma de preferencia en glorietas es ceder el paso a los que circulan por ella. RGC art. 131."
+ },
+ {
+  "id": "T10-039",
+  "tipo": "mcq",
+  "pregunta": "El balanceo de una luz amarilla realizado por un agente significa:",
+  "opciones": [
+   "Advertencia de peligro.",
+   "Obligación de detenerse para el usuario al que se dirige.",
+   "Que puede continuar la marcha."
+  ],
+  "correcta": 1,
+  "explicacion": "El balanceo, sea de luz roja o amarilla, es orden de detención. RGC art. 143."
+ },
+ {
+  "id": "T10-040",
+  "tipo": "mcq",
+  "pregunta": "Ante un semáforo de carril que indica una cruz roja, ¿puede usted continuar?",
+  "opciones": [
+   "Sí, si el semáforo circular está en verde.",
+   "No, la cruz roja prohíbe circular por ese carril.",
+   "Sí, si es para realizar un giro a la derecha."
+  ],
+  "correcta": 1,
+  "explicacion": "La cruz roja en un semáforo de carril prohíbe el uso de ese carril. RGC art. 146."
+ },
+ {
+  "id": "T10-041",
+  "tipo": "mcq",
+  "pregunta": "Las señales circunstanciales que modifican el régimen normal de utilización de la vía prevalecen sobre:",
+  "opciones": [
+   "Las señales de los agentes.",
+   "Los semáforos y las señales verticales.",
+   "Ninguna, están en último lugar de prioridad."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales circunstanciales tienen nivel 2, los semáforos nivel 3 y las verticales nivel 4. RGC art. 131."
+ },
+ {
+  "id": "T10-042",
+  "tipo": "mcq",
+  "pregunta": "Si un agente de tráfico le hace gestos con un brazo que no son claramente interpretables, ¿qué debe hacer?",
+  "opciones": [
+   "Continuar la marcha rápidamente para no entorpecer.",
+   "Reducir la velocidad y extremar la precaución hasta entender la orden.",
+   "Detenerse en medio de la calzada."
+  ],
+  "correcta": 1,
+  "explicacion": "La prudencia exige reducir la velocidad y extremar la atención ante señales confusas de agentes. RGC art. 143."
+ },
+ {
+  "id": "T10-043",
+  "tipo": "mcq",
+  "pregunta": "El semáforo amarillo intermitente le indica:",
+  "opciones": [
+   "Que debe detenerse.",
+   "Que debe extremar la precaución.",
+   "Que la vía está libre de peligro."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz amarilla intermitente advierte de la necesidad de extremar la precaución, no prohíbe el paso. RGC art. 147."
+ },
+ {
+  "id": "T10-044",
+  "tipo": "mcq",
+  "pregunta": "Si hay una marca vial de línea continua y una señal vertical de prohibido adelantar, ¿qué ocurre?",
+  "opciones": [
+   "La señal vertical prevalece sobre la línea continua.",
+   "Se debe hacer caso a la marca vial, es más definitiva.",
+   "Ambas prohíben adelantar."
+  ],
+  "correcta": 2,
+  "explicacion": "En este caso no hay contradicción, ambas prohíben adelantar. RGC art. 131/132."
+ },
+ {
+  "id": "T10-045",
+  "tipo": "mcq",
+  "pregunta": "Si el agente, para regular el tráfico, utiliza una luz roja, ¿la deben obedecer los peatones?",
+  "opciones": [
+   "No, solo es para los conductores.",
+   "Sí, los peatones están obligados a obedecer las señales de los agentes.",
+   "Solo si el agente se lo pide verbalmente."
+  ],
+  "correcta": 1,
+  "explicacion": "Todos los usuarios de la vía (incluidos peatones) deben obedecer las señales de los agentes. RGC art. 143."
+ },
+ {
+  "id": "T11-001",
+  "tipo": "cloze",
+  "pregunta": "Las señales de advertencia de peligro tienen forma {{c1::triangular}} con borde {{c2::rojo}}.",
+  "explicacion": "El RGC art. 148 establece que estas señales advierten de la proximidad de un riesgo."
+ },
+ {
+  "id": "T11-002",
+  "tipo": "cloze",
+  "pregunta": "Las señales de reglamentación tienen forma {{c1::circular}}.",
+  "explicacion": "Según el RGC art. 149, se dividen en señales de prohibición y de obligación."
+ },
+ {
+  "id": "T11-003",
+  "tipo": "cloze",
+  "pregunta": "Las señales de prohibición se caracterizan por tener un borde {{c1::rojo}}.",
+  "explicacion": "Las señales de prohibición restringen el comportamiento de los conductores (RGC art. 149)."
+ },
+ {
+  "id": "T11-004",
+  "tipo": "cloze",
+  "pregunta": "Las señales de obligación tienen fondo de color {{c1::azul}}.",
+  "explicacion": "Indican una norma de obligado cumplimiento para los usuarios de la vía (RGC art. 149)."
+ },
+ {
+  "id": "T11-005",
+  "tipo": "cloze",
+  "pregunta": "Las señales de indicación suelen tener forma {{c1::rectangular}} o {{c2::cuadrada}}.",
+  "explicacion": "Facilitan información útil para la conducción, según RGC art. 150."
+ },
+ {
+  "id": "T11-006",
+  "tipo": "cloze",
+  "pregunta": "La línea {{c1::continua}} prohíbe terminantemente a todo conductor atravesarla o circular sobre ella.",
+  "explicacion": "Regulada en el RGC art. 166, es una marca longitudinal que delimita carriles o calzadas."
+ },
+ {
+  "id": "T11-007",
+  "tipo": "cloze",
+  "pregunta": "La línea {{c1::discontinua}} delimita carriles y puede ser atravesada si es necesario y seguro.",
+  "explicacion": "Regulada en el RGC art. 167, permite el cambio de carril bajo condiciones seguras."
+ },
+ {
+  "id": "T11-008",
+  "tipo": "cloze",
+  "pregunta": "Una línea discontinua {{c1::doble}} tiene como función delimitar un carril reversible.",
+  "explicacion": "Establecido en el RGC art. 168 para carriles con sentido de circulación variable."
+ },
+ {
+  "id": "T11-009",
+  "tipo": "cloze",
+  "pregunta": "La línea de detención es una marca {{c1::transversal}} ante la cual se debe detener el vehículo.",
+  "explicacion": "Indica el lugar donde debe realizarse la detención obligatoria (RGC art. 168)."
+ },
+ {
+  "id": "T11-010",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la función principal de las señales verticales de advertencia de peligro?",
+  "opciones": [
+   "Prohibir el paso a determinados vehículos.",
+   "Advertir de un riesgo próximo en la vía.",
+   "Informar sobre servicios disponibles."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales de advertencia (triangulares, borde rojo) informan sobre peligros próximos (RGC art. 148)."
+ },
+ {
+  "id": "T11-011",
+  "tipo": "mcq",
+  "pregunta": "Si una señal de prohibición se encuentra en un panel junto a una señal de peligro, ¿qué ámbito de aplicación tiene?",
+  "opciones": [
+   "Solo los primeros 50 metros.",
+   "Toda la zona peligrosa.",
+   "Únicamente durante el día."
+  ],
+  "correcta": 1,
+  "explicacion": "Una señal situada bajo una señal de peligro se aplica a toda la zona peligrosa (RGC art. 149)."
+ },
+ {
+  "id": "T11-012",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica una señal circular con borde rojo?",
+  "opciones": [
+   "Una obligación.",
+   "Una prohibición.",
+   "Una información."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales circulares con borde rojo corresponden a señales de prohibición (RGC art. 149)."
+ },
+ {
+  "id": "T11-013",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica una señal circular de fondo azul?",
+  "opciones": [
+   "Una obligación.",
+   "Una prohibición.",
+   "Una indicación."
+  ],
+  "correcta": 0,
+  "explicacion": "Las señales circulares de fondo azul corresponden a señales de obligación (RGC art. 149)."
+ },
+ {
+  "id": "T11-014",
+  "tipo": "mcq",
+  "pregunta": "Como norma general, ¿qué prohíbe una marca longitudinal continua?",
+  "opciones": [
+   "Adelantar solamente.",
+   "Atravesar la línea o circular sobre ella.",
+   "Cambiar de dirección solamente."
+  ],
+  "correcta": 1,
+  "explicacion": "Según RGC art. 166, ningún conductor debe atravesar ni circular sobre una línea continua."
+ },
+ {
+  "id": "T11-015",
+  "tipo": "mcq",
+  "pregunta": "¿Qué función tienen las líneas discontinuas?",
+  "opciones": [
+   "Delimitar los carriles.",
+   "Prohibir el estacionamiento.",
+   "Indicar una zona de exclusión."
+  ],
+  "correcta": 0,
+  "explicacion": "Las líneas discontinuas delimitan los carriles de circulación (RGC art. 167)."
+ },
+ {
+  "id": "T11-016",
+  "tipo": "mcq",
+  "pregunta": "¿Ante qué señales se debe respetar la línea de detención transversal?",
+  "opciones": [
+   "Solo ante un STOP.",
+   "Ante STOP, semáforo en rojo o agente.",
+   "Ante cualquier señal de peligro."
+  ],
+  "correcta": 1,
+  "explicacion": "La línea de detención obliga a detenerse ante STOP, semáforo en rojo o señales de agente (RGC art. 168)."
+ },
+ {
+  "id": "T11-017",
+  "tipo": "mcq",
+  "pregunta": "Las señales de indicación se utilizan para:",
+  "opciones": [
+   "Ordenar la circulación.",
+   "Advertir de peligros.",
+   "Facilitar información útil para la conducción."
+  ],
+  "correcta": 2,
+  "explicacion": "Las señales de indicación facilitan información para orientar al conductor (RGC art. 150)."
+ },
+ {
+  "id": "T11-018",
+  "tipo": "mcq",
+  "pregunta": "¿Qué forma tienen, por norma general, las señales de advertencia de peligro?",
+  "opciones": [
+   "Circular.",
+   "Rectangular.",
+   "Triangular."
+  ],
+  "correcta": 2,
+  "explicacion": "Las señales de advertencia de peligro son triangulares con borde rojo (RGC art. 148)."
+ },
+ {
+  "id": "T11-019",
+  "tipo": "mcq",
+  "pregunta": "Si circula por una calzada con línea discontinua doble, ¿qué indica?",
+  "opciones": [
+   "Un carril reversible.",
+   "Un carril reservado para autobuses.",
+   "Un cambio de sentido obligatorio."
+  ],
+  "correcta": 0,
+  "explicacion": "La línea discontinua doble delimita un carril reversible (RGC art. 168)."
+ },
+ {
+  "id": "T11-020",
+  "tipo": "mcq",
+  "pregunta": "¿A qué se deben obedecer las señales de prohibición y obligación?",
+  "opciones": [
+   "Solo si son señales luminosas.",
+   "A lo que indiquen los paneles.",
+   "A la indicación específica de la propia señal."
+  ],
+  "correcta": 2,
+  "explicacion": "Las señales de reglamentación son de obligado cumplimiento (RGC art. 149)."
+ },
+ {
+  "id": "T11-021",
+  "tipo": "mcq",
+  "pregunta": "¿Cómo deben ser las señales de reglamentación?",
+  "opciones": [
+   "Siempre cuadradas.",
+   "Generalmente circulares.",
+   "Triangulares."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales de reglamentación tienen forma circular (RGC art. 149)."
+ },
+ {
+  "id": "T11-022",
+  "tipo": "mcq",
+  "pregunta": "Se aproxima a un cruce con un STOP y existe una línea de detención transversal. ¿Cómo debe proceder?",
+  "opciones": [
+   "Detenerse obligatoriamente antes de la línea.",
+   "Pasar lentamente si no viene nadie.",
+   "Detenerse solo si hay semáforo."
+  ],
+  "correcta": 0,
+  "explicacion": "La línea de detención marca el punto donde debe realizarse el STOP obligatorio (RGC art. 168)."
+ },
+ {
+  "id": "T11-023",
+  "tipo": "mcq",
+  "pregunta": "Si se encuentra una señal de peligro de curva peligrosa y debajo una señal de prohibido adelantar, ¿hasta dónde dura la prohibición?",
+  "opciones": [
+   "Solo 50 metros.",
+   "Hasta el final de la zona peligrosa.",
+   "Hasta que termine la curva, si es corta."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición se aplica a toda la zona peligrosa indicada por la señal de peligro (RGC art. 149)."
+ },
+ {
+  "id": "T11-024",
+  "tipo": "mcq",
+  "pregunta": "En una calzada con línea discontinua, ¿cuándo es correcto atravesarla?",
+  "opciones": [
+   "Siempre que se desee cambiar de carril.",
+   "Cuando sea necesario y seguro.",
+   "Solo para adelantar a un vehículo pesado."
+  ],
+  "correcta": 1,
+  "explicacion": "Las líneas discontinuas pueden atravesarse si es necesario y seguro (RGC art. 167)."
+ },
+ {
+  "id": "T11-025",
+  "tipo": "mcq",
+  "pregunta": "Se encuentra una señal circular de fondo azul que indica 'sentido obligatorio'. ¿Qué significa?",
+  "opciones": [
+   "Es una recomendación de ruta.",
+   "Es una obligación de seguir el sentido indicado.",
+   "Es una información de carril exclusivo."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales circulares azules son señales de obligación (RGC art. 149)."
+ },
+ {
+  "id": "T11-026",
+  "tipo": "mcq",
+  "pregunta": "Al encontrarse con un semáforo en rojo y una línea de detención, ¿dónde debe detenerse?",
+  "opciones": [
+   "Antes de la línea de detención.",
+   "En el centro del cruce.",
+   "Donde mejor visibilidad tenga, aunque supere la línea."
+  ],
+  "correcta": 0,
+  "explicacion": "Se debe detener ante la línea de detención transversal (RGC art. 168)."
+ },
+ {
+  "id": "T11-027",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica una señal rectangular azul?",
+  "opciones": [
+   "Una obligación.",
+   "Una indicación o información útil.",
+   "Una prohibición."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales de indicación, que suelen ser rectangulares o cuadradas, facilitan información (RGC art. 150)."
+ },
+ {
+  "id": "T11-028",
+  "tipo": "mcq",
+  "pregunta": "Si en su carril hay una línea continua a la derecha y una discontinua a la izquierda, ¿puede cambiar de carril?",
+  "opciones": [
+   "Sí, porque la línea de la izquierda es discontinua.",
+   "No, porque hay una línea continua en el carril.",
+   "Solo si es para adelantar a un vehículo de dos ruedas."
+  ],
+  "correcta": 0,
+  "explicacion": "La normativa permite atravesar la línea discontinua desde el lado donde está trazada (RGC art. 167)."
+ },
+ {
+  "id": "T11-029",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la función de una señal de peligro?",
+  "opciones": [
+   "Advertir de un peligro próximo.",
+   "Prohibir una acción.",
+   "Indicar la dirección correcta."
+  ],
+  "correcta": 0,
+  "explicacion": "Las señales de advertencia de peligro advierten de un riesgo próximo en la vía (RGC art. 148)."
+ },
+ {
+  "id": "T11-030",
+  "tipo": "mcq",
+  "pregunta": "La marca vial transversal de detención, ¿qué indica?",
+  "opciones": [
+   "Que el lugar es peligroso.",
+   "Que debe detenerse ante el STOP, semáforo o agente.",
+   "Que es un paso de peatones."
+  ],
+  "correcta": 1,
+  "explicacion": "Es la línea donde se debe realizar la detención cuando una señal lo exige (RGC art. 168)."
+ },
+ {
+  "id": "T11-031",
+  "tipo": "mcq",
+  "pregunta": "Se encuentra una señal circular con borde rojo y símbolo de prohibido circular. ¿Es una señal de reglamentación?",
+  "opciones": [
+   "Sí, de prohibición.",
+   "Sí, de obligación.",
+   "No, es de indicación."
+  ],
+  "correcta": 0,
+  "explicacion": "Las señales de prohibición tienen borde rojo y son de reglamentación (RGC art. 149)."
+ },
+ {
+  "id": "T11-032",
+  "tipo": "mcq",
+  "pregunta": "La línea discontinua doble delimita un carril. ¿Qué tipo de carril es?",
+  "opciones": [
+   "Un carril bus.",
+   "Un carril reversible.",
+   "Un carril lento."
+  ],
+  "correcta": 1,
+  "explicacion": "Las líneas discontinuas dobles indican un carril reversible (RGC art. 168)."
+ },
+ {
+  "id": "T11-033",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si una señal de obligación se encuentra bajo una señal de peligro?",
+  "opciones": [
+   "Que se aplica a toda la zona peligrosa.",
+   "Que es solo informativa.",
+   "Que solo es válida para vehículos pesados."
+  ],
+  "correcta": 0,
+  "explicacion": "Se aplica la norma a toda la zona peligrosa (RGC art. 149)."
+ },
+ {
+  "id": "T11-034",
+  "tipo": "mcq",
+  "pregunta": "Se observa una señal cuadrada de fondo azul con una flecha blanca, ¿qué indica?",
+  "opciones": [
+   "Dirección obligatoria.",
+   "Indicación de carril.",
+   "Carril exclusivo para autobuses."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una señal de indicación, no de obligación (las de obligación serían circulares) (RGC art. 150)."
+ },
+ {
+  "id": "T11-035",
+  "tipo": "mcq",
+  "pregunta": "En un STOP, si desde la línea de detención no tiene visibilidad suficiente, ¿qué debe hacer?",
+  "opciones": [
+   "Cruzar con precaución.",
+   "Realizar un segundo STOP donde tenga visibilidad.",
+   "Tocar el claxon y avanzar."
+  ],
+  "correcta": 1,
+  "explicacion": "Si no hay visibilidad, se debe realizar un segundo STOP donde sí exista visibilidad (RGC art. 168)."
+ },
+ {
+  "id": "T11-036",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la diferencia entre una señal circular de obligación y una rectangular de indicación, ambas de fondo azul?",
+  "opciones": [
+   "No hay diferencia, ambas obligan.",
+   "La circular es obligatoria y la rectangular indica información.",
+   "La rectangular es más importante que la circular."
+  ],
+  "correcta": 1,
+  "explicacion": "Las circulares azules son señales de obligación; las rectangulares son de indicación (RGC arts. 149, 150)."
+ },
+ {
+  "id": "T11-037",
+  "tipo": "mcq",
+  "pregunta": "Al circular, ¿puede pisar una línea continua para evitar un obstáculo?",
+  "opciones": [
+   "Sí, si el obstáculo es grande.",
+   "No, en ningún caso.",
+   "Sí, pero solo si no vienen vehículos en sentido contrario."
+  ],
+  "correcta": 1,
+  "explicacion": "La línea continua no puede atravesarse ni pisarse (RGC art. 166)."
+ },
+ {
+  "id": "T11-038",
+  "tipo": "mcq",
+  "pregunta": "Una señal de prohibición de adelantamiento situada en un panel bajo una señal de peligro de curva, ¿hasta dónde se extiende?",
+  "opciones": [
+   "50 metros.",
+   "Toda la zona peligrosa.",
+   "Hasta la próxima intersección."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición se aplica a toda la zona peligrosa (RGC art. 149)."
+ },
+ {
+  "id": "T11-039",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica una línea longitudinal discontinua muy junta?",
+  "opciones": [
+   "Que va a comenzar una línea continua.",
+   "Que es una vía de alta velocidad.",
+   "Un carril de aceleración."
+  ],
+  "correcta": 0,
+  "explicacion": "La proximidad de una línea continua se avisa mediante trazos más juntos (RGC art. 167)."
+ },
+ {
+  "id": "T11-040",
+  "tipo": "mcq",
+  "pregunta": "Si encuentra una señal de obligación de girar a la derecha (fondo azul), ¿puede seguir de frente?",
+  "opciones": [
+   "Sí, si es urgente.",
+   "No, es de obligado cumplimiento.",
+   "Solo si no hay línea continua."
+  ],
+  "correcta": 1,
+  "explicacion": "Las señales de obligación deben ser respetadas obligatoriamente (RGC art. 149)."
+ },
+ {
+  "id": "T11-041",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si rebasa la línea de detención en un STOP antes de comprobar la visibilidad?",
+  "opciones": [
+   "Es correcto si no hay peatones.",
+   "Es una infracción, debe detenerse antes de la línea.",
+   "Es permitido si la calzada es muy ancha."
+  ],
+  "correcta": 1,
+  "explicacion": "Se debe detener ante la línea de detención transversal, sin rebasarla (RGC art. 168)."
+ },
+ {
+  "id": "T11-042",
+  "tipo": "mcq",
+  "pregunta": "¿Qué significa una señal rectangular azul con un símbolo de coche?",
+  "opciones": [
+   "Autopista.",
+   "Vía para automóviles.",
+   "Indicación de carril recomendado."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una señal de indicación (fondo azul, forma rectangular/cuadrada) que indica el inicio de una vía para automóviles (RGC art. 150)."
+ },
+ {
+  "id": "T11-043",
+  "tipo": "mcq",
+  "pregunta": "La línea de detención es transversal. ¿Se puede pisar si el semáforo está en verde?",
+  "opciones": [
+   "Sí, porque el semáforo está en verde.",
+   "No, es una marca vial y debe respetarse siempre.",
+   "Solo si no hay peatones pasando."
+  ],
+  "correcta": 0,
+  "explicacion": "La línea transversal marca el lugar de detención, pero no impide el paso si la señal (semáforo) lo permite (RGC art. 168)."
+ },
+ {
+  "id": "T11-044",
+  "tipo": "mcq",
+  "pregunta": "Si la señal de obligación y la de peligro están en paneles distintos, ¿se aplican ambas a la zona peligrosa?",
+  "opciones": [
+   "No, la de obligación se aplica solo si está en el mismo panel.",
+   "Sí, la relación entre señales prevalece sobre el panel.",
+   "Solo se aplica la de peligro."
+  ],
+  "correcta": 0,
+  "explicacion": "La aplicación específica sobre la zona peligrosa requiere que estén situadas en el mismo panel (RGC art. 149)."
+ },
+ {
+  "id": "T11-045",
+  "tipo": "mcq",
+  "pregunta": "Al cruzar un carril reversible, ¿debe prestar especial atención a qué?",
+  "opciones": [
+   "A la señalización luminosa.",
+   "A la anchura del carril.",
+   "A los vehículos que vienen detrás."
+  ],
+  "correcta": 0,
+  "explicacion": "Los carriles reversibles están regulados por señalización luminosa específica que debe respetarse (RGC art. 168)."
+ },
+ {
+  "id": "T12-001",
+  "tipo": "cloze",
+  "pregunta": "El número de personas a bordo de un vehículo no debe superar nunca el número de plazas autorizadas en la {{c1::tarjeta ITV}}.",
+  "explicacion": "El exceso de pasajeros compromete la seguridad y está estrictamente prohibido por norma."
+ },
+ {
+  "id": "T12-002",
+  "tipo": "cloze",
+  "pregunta": "Los menores de edad de estatura igual o inferior a {{c1::135 cm}} deben utilizar sistemas de retención infantil (SRI) homologados.",
+  "explicacion": "La norma busca garantizar la protección adecuada según la talla y peso del menor (RGC art. 117)."
+ },
+ {
+  "id": "T12-003",
+  "tipo": "cloze",
+  "pregunta": "La carga en un turismo solo puede sobresalir por la parte {{c1::posterior}}.",
+  "explicacion": "En turismos, no está permitido que la carga sobresalga por la parte delantera o lateral."
+ },
+ {
+  "id": "T12-004",
+  "tipo": "cloze",
+  "pregunta": "Cuando la carga sobresale por la parte posterior, debe señalizarse con el panel {{c1::V-20}}.",
+  "explicacion": "El panel V-20 es obligatorio para advertir de salientes en la parte trasera (RGC art. 15)."
+ },
+ {
+  "id": "T12-005",
+  "tipo": "cloze",
+  "pregunta": "La altura máxima de un vehículo con carga es de {{c1::4,00}} metros.",
+  "explicacion": "Esta es la altura máxima permitida incluyendo la carga (RGC art. 15)."
+ },
+ {
+  "id": "T12-006",
+  "tipo": "cloze",
+  "pregunta": "La anchura máxima de un vehículo con carga es de {{c1::2,55}} metros.",
+  "explicacion": "La anchura del vehículo cargado no puede superar este límite reglamentario."
+ },
+ {
+  "id": "T12-007",
+  "tipo": "cloze",
+  "pregunta": "Si la carga sobresale por toda la anchura del vehículo, se utilizarán {{c1::dos}} paneles V-20.",
+  "explicacion": "Los paneles se colocan en los extremos de la carga para que sea visible desde atrás."
+ },
+ {
+  "id": "T12-008",
+  "tipo": "cloze",
+  "pregunta": "Como norma general, los menores de 135 cm deben viajar en los asientos {{c1::traseros}}.",
+  "explicacion": "La ubicación trasera es la más segura y obligatoria salvo excepciones (RGC art. 117)."
+ },
+ {
+  "id": "T12-009",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si un menor de 135 cm viaja en el asiento delantero porque el vehículo no tiene asientos traseros?",
+  "opciones": [
+   "Está permitido el uso de SRI en el asiento delantero.",
+   "Es una infracción grave siempre.",
+   "Debe viajar sin sistema de retención."
+  ],
+  "correcta": 0,
+  "explicacion": "Excepcionalmente, si el vehículo no dispone de asientos traseros o están ocupados, puede usar el asiento delantero con SRI (RGC art. 117)."
+ },
+ {
+  "id": "T12-010",
+  "tipo": "mcq",
+  "pregunta": "En un turismo, ¿puede sobresalir la carga por los laterales?",
+  "opciones": [
+   "Sí, hasta un máximo de 20 cm.",
+   "No, está prohibido.",
+   "Sí, siempre que se señalice con luz roja."
+  ],
+  "correcta": 1,
+  "explicacion": "En turismos, la carga solo puede sobresalir por la parte posterior, nunca por los laterales ni por delante."
+ },
+ {
+  "id": "T12-011",
+  "tipo": "mcq",
+  "pregunta": "¿Qué porcentaje de la longitud del turismo puede sobresalir una carga indivisible por la parte posterior?",
+  "opciones": [
+   "Hasta el 10%.",
+   "Hasta el 15%.",
+   "No puede sobresalir."
+  ],
+  "correcta": 1,
+  "explicacion": "Para cargas indivisibles en turismos, el límite es el 15% de la longitud (RGC art. 15)."
+ },
+ {
+  "id": "T12-012",
+  "tipo": "mcq",
+  "pregunta": "¿Qué porcentaje de la longitud del turismo puede sobresalir una carga divisible por la parte posterior?",
+  "opciones": [
+   "Hasta el 10%.",
+   "Hasta el 15%.",
+   "No puede sobresalir."
+  ],
+  "correcta": 0,
+  "explicacion": "Para cargas divisibles en turismos, el límite es más restrictivo: 10% de la longitud (RGC art. 15)."
+ },
+ {
+  "id": "T12-013",
+  "tipo": "mcq",
+  "pregunta": "¿Quién debe llevar puesto el cinturón de seguridad?",
+  "opciones": [
+   "Solo el conductor.",
+   "El conductor y los pasajeros de los asientos delanteros.",
+   "Toda persona que ocupe un asiento del vehículo."
+  ],
+  "correcta": 2,
+  "explicacion": "La obligación de llevar el cinturón abrochado es para todos los ocupantes, en cualquier tipo de vía (RGC art. 117)."
+ },
+ {
+  "id": "T12-014",
+  "tipo": "mcq",
+  "pregunta": "Al cargar un vehículo, ¿qué dispositivos no debe ocultar la carga?",
+  "opciones": [
+   "Solo la matrícula.",
+   "Los dispositivos de alumbrado, matrícula o señales del conductor.",
+   "Solo los intermitentes traseros."
+  ],
+  "correcta": 1,
+  "explicacion": "La carga debe permitir la visibilidad y funcionamiento de todas las luces y señales obligatorias (RGC art. 14)."
+ },
+ {
+  "id": "T12-015",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo tiene 5 plazas autorizadas, ¿cuántas personas puede transportar?",
+  "opciones": [
+   "Hasta 5 personas.",
+   "Hasta 6 personas, si una es un menor.",
+   "Hasta 7 personas, si el trayecto es corto."
+  ],
+  "correcta": 0,
+  "explicacion": "El número de personas no puede superar el de plazas autorizadas en la tarjeta ITV."
+ },
+ {
+  "id": "T12-016",
+  "tipo": "mcq",
+  "pregunta": "Un menor de 130 cm viaja en su SRI en el asiento trasero. ¿Es correcto?",
+  "opciones": [
+   "Sí, es obligatorio que viaje atrás.",
+   "No, debería ir en el asiento delantero.",
+   "Sí, pero solo si es en vía urbana."
+  ],
+  "correcta": 0,
+  "explicacion": "Los menores de 135 cm deben viajar preferentemente en los asientos traseros con su SRI."
+ },
+ {
+  "id": "T12-017",
+  "tipo": "mcq",
+  "pregunta": "Transporta una carga indivisible que sobresale el 12% de la longitud de su turismo. ¿Es correcto?",
+  "opciones": [
+   "No, es excesivo.",
+   "Sí, es correcto.",
+   "Sí, pero debería llevar dos paneles V-20."
+  ],
+  "correcta": 1,
+  "explicacion": "Al ser carga indivisible, en turismo, puede sobresalir hasta el 15%."
+ },
+ {
+  "id": "T12-018",
+  "tipo": "mcq",
+  "pregunta": "Transporta una carga divisible que sobresale el 12% de la longitud de su turismo. ¿Es correcto?",
+  "opciones": [
+   "Sí, es correcto.",
+   "No, debe sobresalir máximo el 10%.",
+   "Sí, siempre que sea de noche."
+  ],
+  "correcta": 1,
+  "explicacion": "La carga divisible en turismos solo puede sobresalir el 10% de la longitud."
+ },
+ {
+  "id": "T12-019",
+  "tipo": "mcq",
+  "pregunta": "Viajan dos menores con SRI en el asiento trasero. Un tercer menor de 130 cm, ¿puede viajar en el asiento delantero con SRI?",
+  "opciones": [
+   "No, en ningún caso.",
+   "Sí, debido a que los asientos traseros están ocupados.",
+   "Sí, pero solo si el conductor está solo."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una de las excepciones contempladas en el RGC art. 117 cuando no hay espacio en las plazas traseras."
+ },
+ {
+  "id": "T12-020",
+  "tipo": "mcq",
+  "pregunta": "Si la carga que transporta en su turismo sobresale por la parte posterior, ¿qué panel debe colocar?",
+  "opciones": [
+   "Un panel V-20.",
+   "Un panel V-13.",
+   "Ninguno, al ser un turismo."
+  ],
+  "correcta": 0,
+  "explicacion": "Cualquier carga que sobresalga por detrás requiere el panel V-20 de franjas rojas y blancas."
+ },
+ {
+  "id": "T12-021",
+  "tipo": "mcq",
+  "pregunta": "Un menor de 130 cm, ¿puede viajar en el asiento delantero con el cinturón de seguridad normal del vehículo?",
+  "opciones": [
+   "Sí, si utiliza un cojín elevador.",
+   "No, debe utilizar un SRI adecuado a su talla y peso.",
+   "Sí, siempre que el airbag esté desconectado."
+  ],
+  "correcta": 1,
+  "explicacion": "El cinturón de seguridad normal no está diseñado para menores de 135 cm. Deben usar SRI (RGC art. 117)."
+ },
+ {
+  "id": "T12-022",
+  "tipo": "mcq",
+  "pregunta": "¿Está permitido que sobresalga carga por la parte delantera de un turismo?",
+  "opciones": [
+   "Sí, si es divisible y se señaliza con V-20.",
+   "Sí, si es indivisible y no supera el 10% de la longitud.",
+   "No, en ningún caso."
+  ],
+  "correcta": 2,
+  "explicacion": "La carga en turismos NUNCA puede sobresalir por la parte delantera."
+ },
+ {
+  "id": "T12-023",
+  "tipo": "mcq",
+  "pregunta": "Si usted transporta un menor de 135 cm en el asiento delantero con SRI, ¿qué debe asegurar?",
+  "opciones": [
+   "Que el airbag delantero esté siempre activado.",
+   "Que el sistema de retención sea homologado y adecuado.",
+   "Que el menor sea mayor de 10 años."
+  ],
+  "correcta": 1,
+  "explicacion": "Es fundamental que el SRI esté homologado y adecuado a la talla y peso del menor, independientemente del asiento (RGC art. 117)."
+ },
+ {
+  "id": "T12-024",
+  "tipo": "mcq",
+  "pregunta": "Si transporta una carga que ocupa todo el ancho de su turismo, ¿cómo debe señalizarla?",
+  "opciones": [
+   "Con un panel V-20 colocado en el centro.",
+   "Con dos paneles V-20, uno en cada extremo de la carga.",
+   "No hace falta señalizarla si no sobresale por detrás."
+  ],
+  "correcta": 1,
+  "explicacion": "Para asegurar la visibilidad en todo el ancho, la normativa exige dos paneles V-20."
+ },
+ {
+  "id": "T12-025",
+  "tipo": "mcq",
+  "pregunta": "Transporta una carga indivisible que sobresale un 20% de la longitud de su turismo. ¿Es correcto?",
+  "opciones": [
+   "Sí, siempre que señalice con dos paneles V-20.",
+   "Sí, siempre que no sobrepase los 4 metros de altura.",
+   "No, es superior al 15% permitido."
+  ],
+  "correcta": 2,
+  "explicacion": "El límite máximo para cargas indivisibles en turismos es del 15%. Superarlo es infracción."
+ },
+ {
+  "id": "T12-026",
+  "tipo": "cloze",
+  "pregunta": "El incumplimiento de la norma sobre sistemas de retención infantil se considera una infracción grave, pudiendo conllevar la {{c1::detracción de puntos}}.",
+  "explicacion": "La seguridad de los menores es prioritaria y su incumplimiento es sancionado severamente."
+ },
+ {
+  "id": "T12-027",
+  "tipo": "mcq",
+  "pregunta": "Si la carga oculta la matrícula del vehículo, ¿es correcto circular?",
+  "opciones": [
+   "Sí, si se lleva una placa provisional.",
+   "No, la carga nunca debe ocultar los dispositivos obligatorios.",
+   "Sí, siempre que se circule por poblado."
+  ],
+  "correcta": 1,
+  "explicacion": "La matrícula debe ser siempre visible. Si la carga la tapa, debe ser reubicada o señalizada."
+ },
+ {
+  "id": "T12-028",
+  "tipo": "mcq",
+  "pregunta": "Un SRI es obligatorio hasta los 135 cm, pero ¿es recomendable seguir usándolo a partir de esa altura?",
+  "opciones": [
+   "No, es obligatorio dejar de usarlo.",
+   "Sí, hasta que el cinturón de seguridad se adapte correctamente al cuerpo.",
+   "Es indiferente."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque la obligatoriedad legal finaliza a los 135 cm, se recomienda el uso de elevadores hasta que el cinturón de adulto sea seguro para el menor."
+ },
+ {
+  "id": "T12-029",
+  "tipo": "mcq",
+  "pregunta": "Va a cargar su turismo con equipaje. ¿Cómo debe colocar la carga?",
+  "opciones": [
+   "De tal forma que no afecte a la estabilidad ni oculte señales.",
+   "Preferiblemente en el techo, para ganar espacio interior.",
+   "De cualquier forma mientras quepa en el maletero."
+  ],
+  "correcta": 0,
+  "explicacion": "La distribución de la carga es vital para la estabilidad del vehículo y la seguridad (RGC art. 14)."
+ },
+ {
+  "id": "T12-030",
+  "tipo": "mcq",
+  "pregunta": "Un menor mide 138 cm. ¿Está obligado a usar SRI?",
+  "opciones": [
+   "Sí, hasta los 150 cm.",
+   "No, puede usar el cinturón de seguridad del adulto.",
+   "Sí, pero solo en plazas delanteras."
+  ],
+  "correcta": 1,
+  "explicacion": "Al superar los 135 cm, ya no es obligatorio el SRI, aunque sí el cinturón de adulto."
+ },
+ {
+  "id": "T12-031",
+  "tipo": "mcq",
+  "pregunta": "Transporta una carga de 2,60 metros de ancho en un turismo. ¿Es correcto?",
+  "opciones": [
+   "Sí, está por debajo del límite de altura.",
+   "No, supera la anchura máxima permitida.",
+   "Sí, siempre que lleve dos paneles V-20."
+  ],
+  "correcta": 1,
+  "explicacion": "La anchura máxima es de 2,55 metros. 2,60 metros es ilegal."
+ },
+ {
+  "id": "T12-032",
+  "tipo": "mcq",
+  "pregunta": "Si la carga trasera es indivisible y supera el 15%, ¿qué debe hacer?",
+  "opciones": [
+   "Circular con luces de emergencia.",
+   "Debe usar un vehículo adecuado para transporte de mercancías.",
+   "Señalizar con panel V-20 y circular despacio."
+  ],
+  "correcta": 1,
+  "explicacion": "Si la carga supera los límites del turismo, este no es el vehículo adecuado; se debe usar uno de mercancías."
+ },
+ {
+  "id": "T12-033",
+  "tipo": "cloze",
+  "pregunta": "El panel V-20 tiene franjas diagonales de color {{c1::rojo y blanco}}.",
+  "explicacion": "Es el diseño reglamentario para ser fácilmente reconocible por otros conductores."
+ },
+ {
+  "id": "T12-034",
+  "tipo": "cloze",
+  "pregunta": "El SRI debe estar homologado según la {{c1::talla y peso}} del menor.",
+  "explicacion": "La protección solo es efectiva si el sistema se ajusta correctamente a las características físicas del niño."
+ },
+ {
+  "id": "T12-035",
+  "tipo": "mcq",
+  "pregunta": "¿Qué vehículo es el más adecuado para transportar carga que sobresale por la parte delantera?",
+  "opciones": [
+   "Un turismo.",
+   "Un vehículo destinado al transporte de mercancías.",
+   "Cualquier vehículo con portaequipajes."
+  ],
+  "correcta": 1,
+  "explicacion": "Solo los vehículos de mercancías pueden llevar carga que sobresalga por delante, bajo condiciones específicas."
+ },
+ {
+  "id": "T12-036",
+  "tipo": "mcq",
+  "pregunta": "¿Es obligatorio el SRI para un menor de 12 años que mide 140 cm?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Solo en vías interurbanas."
+  ],
+  "correcta": 1,
+  "explicacion": "La edad no es el criterio, sino la estatura. Superando los 135 cm, no es obligatorio el SRI."
+ },
+ {
+  "id": "T12-037",
+  "tipo": "mcq",
+  "pregunta": "Si transporta una carga en el techo de su turismo, ¿debe llevar el panel V-20?",
+  "opciones": [
+   "Sí, siempre.",
+   "No, el V-20 solo se usa para salientes traseros.",
+   "Sí, si sobresale por el lateral."
+  ],
+  "correcta": 1,
+  "explicacion": "El panel V-20 es específico para señalar carga que sobresale por la parte posterior del vehículo."
+ },
+ {
+  "id": "T12-038",
+  "tipo": "mcq",
+  "pregunta": "El SRI debe estar correctamente instalado. ¿Qué documento puede consultar?",
+  "opciones": [
+   "El manual de usuario del vehículo y las instrucciones del fabricante del SRI.",
+   "La tarjeta ITV del vehículo.",
+   "El Código Penal."
+  ],
+  "correcta": 0,
+  "explicacion": "La correcta instalación es vital. Consultar las instrucciones es obligatorio para la seguridad."
+ },
+ {
+  "id": "T12-039",
+  "tipo": "mcq",
+  "pregunta": "Transporta una carga indivisible que sobresale el 15% en un turismo. ¿Es obligatorio el panel V-20?",
+  "opciones": [
+   "No, solo para cargas divisibles.",
+   "Sí, siempre que sobresalga por detrás.",
+   "Solo si sobresale más de 1 metro."
+  ],
+  "correcta": 1,
+  "explicacion": "Toda carga que sobresalga por detrás del turismo, divisible o no, debe llevar el panel V-20."
+ },
+ {
+  "id": "T12-040",
+  "tipo": "mcq",
+  "pregunta": "Un menor de 130 cm puede ir en el asiento delantero si los asientos traseros están ocupados por otros menores con SRI. ¿Es correcto?",
+  "opciones": [
+   "Sí, es la única forma de transportar a tres menores.",
+   "No, debe ir un adulto en el asiento delantero.",
+   "Sí, siempre que sea en vías urbanas."
+  ],
+  "correcta": 0,
+  "explicacion": "Cuando todas las plazas traseras están ocupadas por otros menores con SRI, se permite el uso del delantero."
+ },
+ {
+  "id": "T12-041",
+  "tipo": "cloze",
+  "pregunta": "La carga debe estar sujeta de tal manera que no pueda {{c1::desplazarse}} de forma peligrosa.",
+  "explicacion": "Una carga mal sujeta puede provocar la pérdida de control del vehículo (RGC art. 14)."
+ },
+ {
+  "id": "T12-042",
+  "tipo": "mcq",
+  "pregunta": "¿Qué pasa si transporta más personas de las permitidas en la ITV?",
+  "opciones": [
+   "Nada grave, es solo una falta leve.",
+   "Es una infracción, ya que compromete la seguridad y el seguro.",
+   "Solo es multa si hay un accidente."
+  ],
+  "correcta": 1,
+  "explicacion": "El exceso de pasajeros es una infracción grave que afecta a la seguridad activa y pasiva del vehículo."
+ },
+ {
+  "id": "T12-043",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la función principal del panel V-20?",
+  "opciones": [
+   "Adornar el vehículo.",
+   "Advertir a otros conductores de que la carga sobresale por detrás.",
+   "Indicar que el vehículo es de mercancías."
+  ],
+  "correcta": 1,
+  "explicacion": "Su función es meramente de advertencia de peligro por saliente trasero."
+ },
+ {
+  "id": "T12-044",
+  "tipo": "mcq",
+  "pregunta": "El cinturón de seguridad, ¿debe usarse también en vías urbanas?",
+  "opciones": [
+   "Sí, en todas las vías.",
+   "No, solo en autopistas y autovías.",
+   "No, en poblado es opcional."
+  ],
+  "correcta": 0,
+  "explicacion": "La obligación de usar el cinturón de seguridad es absoluta, en cualquier vía (RGC art. 117)."
+ },
+ {
+  "id": "T12-045",
+  "tipo": "mcq",
+  "pregunta": "Transporta una carga de 4,10 metros de altura total. ¿Es correcto?",
+  "opciones": [
+   "Sí, si se señaliza con V-20.",
+   "No, supera la altura máxima de 4,00 metros.",
+   "Sí, si se circula a baja velocidad."
+  ],
+  "correcta": 1,
+  "explicacion": "La altura máxima de 4,00 metros es inflexible para todos los vehículos."
+ },
+ {
+  "id": "T12-046",
+  "tipo": "mcq",
+  "pregunta": "Un menor de 135 cm, ¿puede ir sin SRI si el cinturón le queda bien?",
+  "opciones": [
+   "Sí, porque ya mide 135 cm.",
+   "No, debe usar SRI hasta los 135 cm inclusive.",
+   "Solo en el asiento delantero."
+  ],
+  "correcta": 1,
+  "explicacion": "La norma dice igual o inferior a 135 cm, por tanto, a los 135 cm todavía es obligatorio el SRI."
+ },
+ {
+  "id": "T12-047",
+  "tipo": "mcq",
+  "pregunta": "Transporta una carga divisible que sobresale el 11% en un turismo. ¿Es correcto?",
+  "opciones": [
+   "Sí, entra en el margen de seguridad.",
+   "No, el máximo es el 10%.",
+   "Sí, pero debe señalizar con luz roja."
+  ],
+  "correcta": 1,
+  "explicacion": "El límite es el 10% para carga divisible en turismos. El 11% es ilegal."
+ },
+ {
+  "id": "T12-048",
+  "tipo": "mcq",
+  "pregunta": "¿Qué es una carga indivisible?",
+  "opciones": [
+   "Aquella que no puede dividirse sin alterar su forma.",
+   "Aquella que pesa más de 500 kg.",
+   "Aquella que ocupa todo el maletero."
+  ],
+  "correcta": 0,
+  "explicacion": "Es el criterio técnico para aplicar los diferentes límites de saliente (10% vs 15%)."
+ },
+ {
+  "id": "T12-049",
+  "tipo": "mcq",
+  "pregunta": "Los pasajeros, ¿pueden viajar en la zona de carga de un turismo?",
+  "opciones": [
+   "Sí, si es un turismo familiar.",
+   "No, solo en los asientos autorizados.",
+   "Sí, si es un viaje corto por ciudad."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una práctica extremadamente peligrosa y prohibida por la normativa de seguridad vial."
+ },
+ {
+  "id": "T12-050",
+  "tipo": "mcq",
+  "pregunta": "Al cargar un turismo, ¿puede sobresalir la carga por detrás si tapa la luz de freno?",
+  "opciones": [
+   "Sí, si se instala una luz de freno adicional.",
+   "No, en ningún caso.",
+   "Sí, mientras el conductor avise con la mano."
+  ],
+  "correcta": 1,
+  "explicacion": "Es obligatorio que todos los dispositivos de alumbrado y señalización sean perfectamente visibles y operativos."
+ }
+]

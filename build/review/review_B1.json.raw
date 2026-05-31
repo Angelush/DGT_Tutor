@@ -1,0 +1,37 @@
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed: You have exhausted your capacity on this model. Your quota will reset after 8s.. Retrying after 9795ms...
+[
+ {
+  "id": "T01-001",
+  "issue": "CONTRADICCION",
+  "reason": "Los tranvías no son vehículos 'sin motor' (tienen motor eléctrico). Legalmente no tienen la consideración de 'vehículos de motor', pero son vehículos motorizados. La clasificación correcta en los manuales de la DGT separa: vehículos no motorizados, vehículos de motor y vehículos que NO se consideran de motor.",
+  "fix": {
+   "pregunta": "Los vehículos que no tienen la consideración legal de vehículos de motor incluyen los {{c1::ciclomotores}}, los {{c2::tranvías}} y los VMP.",
+   "explicacion": "Aunque tengan motor, los tranvías y ciclomotores se excluyen por ley de la definición de 'vehículo de motor'."
+  }
+ },
+ {
+  "id": "T01-032",
+  "issue": "CIFRAS INCORRECTAS",
+  "reason": "La cifra de 6 km/h se refiere al límite inferior de la velocidad máxima por construcción para que un vehículo sea clasificado como VMP. No existe una velocidad mínima de circulación de 6 km/h; un VMP puede circular legalmente a 5 km/h.",
+  "fix": {
+   "pregunta": "¿Cuál es la velocidad máxima por diseño que debe tener un vehículo para ser considerado VMP?",
+   "opciones": [
+    "Entre 6 y 25 km/h.",
+    "Exactamente 25 km/h.",
+    "Más de 25 km/h."
+   ],
+   "correcta": 0,
+   "explicacion": "La definición técnica de VMP exige que su velocidad máxima por construcción esté comprendida entre 6 y 25 km/h."
+  }
+ },
+ {
+  "id": "T03-007",
+  "issue": "AMBIGUEDAD",
+  "reason": "La expresión 'velocidad máxima permitida es de 60 a 80' es técnicamente incorrecta. Una velocidad máxima es un valor único (80 km/h). Lo que existe es un rango obligatorio de circulación.",
+  "fix": {
+   "pregunta": "Al circular por un carril habilitado en sentido contrario al habitual, la velocidad debe estar comprendida entre {{c1::60 y 80}} km/h.",
+   "explicacion": "Por razones de seguridad, se impone un límite máximo de 80 km/h y un mínimo de 60 km/h en estos carriles."
+  }
+ }
+]

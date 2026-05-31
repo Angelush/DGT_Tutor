@@ -1,0 +1,45 @@
+Ripgrep is not available. Falling back to GrepTool.
+[
+  {
+    "id": "T13-010",
+    "issue": "ARTICULO_FALSO",
+    "reason": "La negativa a someterse a las pruebas de detección está tipificada como delito en el artículo 383 del Código Penal, no en el 379 (que se refiere a la conducción bajo la influencia o exceso de velocidad).",
+    "fix": {
+      "explicacion": "La negativa a realizar las pruebas obligatorias está tipificada como delito en el Código Penal art. 383."
+    }
+  },
+  {
+    "id": "T13-035",
+    "issue": "ARTICULO_FALSO",
+    "reason": "Cita el artículo 379 del Código Penal para la negativa a las pruebas, cuando el artículo correcto para dicho delito es el 383 CP.",
+    "fix": {
+      "explicacion": "La negativa a realizar las pruebas de detección, sean de alcohol o drogas, es delito (LSV art. 14, CP art. 383)."
+    }
+  },
+  {
+    "id": "T13-045",
+    "issue": "ARTICULO_FALSO",
+    "reason": "Atribuye la pena por negativa a las pruebas al artículo 379 del Código Penal, siendo el artículo 383 CP el que regula específicamente este delito.",
+    "fix": {
+      "explicacion": "La negativa a realizar las pruebas constituye un delito penal según el art. 383 del Código Penal."
+    }
+  },
+  {
+    "id": "T15-037",
+    "issue": "CIFRAS_INCORRECTAS",
+    "reason": "Un turismo de 9 años de antigüedad pertenece al tramo de 4 a 10 años, en el cual la inspección es bienal (cada 2 años). Recibirá una vigencia hasta los 11 años. La frecuencia anual solo se aplica una vez superados los 10 años.",
+    "fix": {
+      "correcta": 1,
+      "explicacion": "A los 9 años la inspección todavía es bienal según el RD 920/2017. La frecuencia pasa a ser anual una vez el vehículo tiene más de 10 años de antigüedad."
+    }
+  },
+  {
+    "id": "T15-045",
+    "issue": "RESPUESTA_INCORRECTA",
+    "reason": "La normativa permite el traslado al taller para la reparación de los defectos graves sin imponer que deba ser el 'más cercano'. El titular puede elegir cualquier taller de su confianza.",
+    "fix": {
+      "correcta": 0,
+      "explicacion": "La ley permite circular con una ITV desfavorable únicamente para el trayecto al taller (cualquiera) y la vuelta a la estación ITV."
+    }
+  }
+]

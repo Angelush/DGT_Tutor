@@ -1,0 +1,76 @@
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed: You have exhausted your capacity on this model. Your quota will reset after 2s.. Retrying after 5836ms...
+[
+  {
+    "id": "T16-022",
+    "issue": "AMBIGUEDAD",
+    "reason": "La señal luminosa V-16 se coloca en la parte más alta del vehículo (techo), no a una distancia de 50 metros. Esa distancia es específica para los triángulos.",
+    "fix": {
+      "pregunta": "Observa un accidente en una autopista. ¿A qué distancia mínima debe colocar los triángulos de preseñalización?",
+      "opciones": [
+        "Justo detrás del vehículo.",
+        "A 50 metros, para que sean visibles desde al menos 100 metros.",
+        "No es necesario colocarlos si el vehículo tiene luces de emergencia."
+      ],
+      "correcta": 1,
+      "explicacion": "Los triángulos deben situarse a un mínimo de 50 metros. La señal V-16, en cambio, se coloca en el techo del vehículo."
+    }
+  },
+  {
+    "id": "T17-044",
+    "issue": "CONTRADICCION",
+    "reason": "En conducción eficiente se debe circular en la marcha más larga posible. Reducir de marcha a 1400 rpm en un diésel para subir a 2000 rpm aumenta innecesariamente el consumo.",
+    "fix": {
+      "pregunta": "Usted circula con un turismo diésel a 1400 rpm y el motor responde con suavidad sin tirones. ¿Es adecuado para el ahorro de combustible?",
+      "opciones": [
+        "No, siempre debe circular entre 1500 y 2000 rpm.",
+        "Sí, se debe circular en la marcha más larga posible mientras el motor no sufra.",
+        "No, debería reducir para limpiar el motor."
+      ],
+      "correcta": 1,
+      "explicacion": "La eficiencia se logra usando marchas largas a bajas revoluciones. Si el motor diésel gira redondo a 1400 rpm, es más eficiente mantener esa marcha que reducirla."
+    }
+  },
+  {
+    "id": "T18-022",
+    "issue": "RESPUESTA_INCORRECTA",
+    "reason": "Según el Art. 82.b de la LSV, la responsabilidad por no usar el cinturón recae en el propio pasajero (salvo que sea menor, donde responde el conductor).",
+    "fix": {
+      "opciones": [
+        "El pasajero que no lo utiliza.",
+        "El conductor, en todo caso.",
+        "El titular del vehículo."
+      ],
+      "correcta": 0,
+      "explicacion": "La responsabilidad por no utilizar el cinturón de seguridad es personal del autor de la infracción (el pasajero). El conductor solo responde por el uso de SRI con menores."
+    }
+  },
+  {
+    "id": "T18-032",
+    "issue": "CIFRAS_INCORRECTAS",
+    "reason": "Conducir con tasas de alcohol superiores a las permitidas es una infracción MUY GRAVE (Art. 77.c LSV), no 'grave'.",
+    "fix": {
+      "opciones": [
+        "Sí, porque supera los 0,50 mg/l.",
+        "No, aunque es una infracción administrativa muy grave.",
+        "Sí, cualquier tasa positiva es delito para conductores noveles."
+      ],
+      "correcta": 1,
+      "explicacion": "Superar la tasa de alcohol permitida es una infracción muy grave. El delito penal requiere superar los 0,60 mg/l en aire o 1,2 g/l en sangre."
+    }
+  },
+  {
+    "id": "T18-043",
+    "issue": "RESPUESTA_INCORRECTA",
+    "reason": "La normativa establece un límite máximo de detracción de 8 puntos en un solo día por acumulación de infracciones, salvo excepciones muy graves (Art. 64.4 LSV).",
+    "fix": {
+      "opciones": [
+        "Se suman todos los puntos sin límite.",
+        "Solo se detraen los puntos de la infracción más grave.",
+        "Se restan los puntos de cada infracción con un límite máximo de 8 al día, salvo infracciones muy graves específicas."
+      ],
+      "correcta": 2,
+      "explicacion": "Como norma general, la detracción máxima diaria es de 8 puntos, a menos que se cometan infracciones muy graves determinadas por la ley."
+    }
+  }
+]

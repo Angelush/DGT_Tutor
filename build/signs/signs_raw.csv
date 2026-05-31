@@ -1,0 +1,258 @@
+codigo,nombre,categoria,wikimedia_filename,significado
+P-1,Intersección con prioridad,Advertencia de peligro,Spain traffic signal p-1.svg,Intersección con prioridad sobre las vías que se cruzan por la derecha e izquierda.
+P-1a,Intersección con prioridad sobre vía a la derecha,Advertencia de peligro,Spain traffic signal p-1a.svg,Intersección con prioridad sobre vía que se incorpora o cruza por la derecha.
+P-1b,Intersección con prioridad sobre vía a la izquierda,Advertencia de peligro,Spain traffic signal p-1b.svg,Intersección con prioridad sobre vía que se incorpora o cruza por la izquierda.
+P-1c,Intersección con prioridad sobre incorporación por la derecha,Advertencia de peligro,Spain traffic signal p-1c.svg,Intersección con prioridad sobre incorporación de vehículos por la derecha.
+P-1d,Intersección con prioridad sobre incorporación por la izquierda,Advertencia de peligro,Spain traffic signal p-1d.svg,Intersección con prioridad sobre incorporación de vehículos por la izquierda.
+P-2,Intersección con prioridad de la derecha,Advertencia de peligro,Spain traffic signal p-2.svg,Intersección con prioridad del vehículo que se incorpore por la derecha.
+P-3,Semáforos,Advertencia de peligro,Spain traffic signal p-3.svg,Peligro por la proximidad de una intersección regulada por semáforos.
+P-4,Intersección con circulación giratoria,Advertencia de peligro,Spain traffic signal p-4.svg,Peligro por la proximidad de una intersección donde la circulación es rotatoria.
+P-5,Puente móvil,Advertencia de peligro,Spain traffic signal p-5.svg,Peligro ante la proximidad de un puente que puede ser levantado o girado.
+P-6,Cruce de tranvía,Advertencia de peligro,Spain traffic signal p-6.svg,Peligro por la proximidad de un cruce con una línea de tranvía que tiene prioridad.
+P-7,Paso a nivel con barreras,Advertencia de peligro,Spain traffic signal p-7.svg,Peligro por la proximidad de un paso a nivel provisto de barreras o semibarreras.
+P-8,Paso a nivel sin barreras,Advertencia de peligro,Spain traffic signal p-8.svg,Peligro por la proximidad de un paso a nivel que no tiene barreras ni semibarreras.
+P-9a,Proximidad de paso a nivel o puente (derecha),Advertencia de peligro,Spain traffic signal p-9a.svg,Baliza en el lado derecho que indica proximidad a paso a nivel o puente a tres tercios.
+P-9b,Aproximación a paso a nivel o puente (derecha),Advertencia de peligro,Spain traffic signal p-9b.svg,Baliza en el lado derecho que indica aproximación a paso a nivel o puente a dos tercios.
+P-9c,Cercanía de paso a nivel o puente (derecha),Advertencia de peligro,Spain traffic signal p-9c.svg,Baliza en el lado derecho que indica cercanía a paso a nivel o puente a un tercio.
+P-10a,Proximidad de paso a nivel o puente (izquierda),Advertencia de peligro,Spain traffic signal p-10a.svg,Baliza en el lado izquierdo que indica proximidad a paso a nivel o puente a tres tercios.
+P-10b,Aproximación a paso a nivel o puente (izquierda),Advertencia de peligro,Spain traffic signal p-10b.svg,Baliza en el lado izquierdo que indica aproximación a paso a nivel o puente a dos tercios.
+P-10c,Cercanía de paso a nivel o puente (izquierda),Advertencia de peligro,Spain traffic signal p-10c.svg,Baliza en el lado izquierdo que indica cercanía a paso a nivel o puente a un tercio.
+P-11,Situación de paso a nivel sin barreras,Advertencia de peligro,Spain traffic signal p-11.svg,Indica la situación de un paso a nivel sin barreras de una sola vía férrea.
+P-11a,Situación de paso a nivel sin barreras con más vías,Advertencia de peligro,Spain traffic signal p-11a.svg,Indica la situación de un paso a nivel sin barreras con dos o más vías férreas.
+P-12,Aeródromo,Advertencia de peligro,Spain traffic signal p-12.svg,Peligro por la proximidad de un lugar donde vuelan aviones a baja altura sobre la vía.
+P-13a,Curva peligrosa hacia la derecha,Advertencia de peligro,Spain traffic signal p-13a.svg,Peligro por la proximidad de una curva peligrosa hacia la derecha.
+P-13b,Curva peligrosa hacia la izquierda,Advertencia de peligro,Spain traffic signal p-13b.svg,Peligro por la proximidad de una curva peligrosa hacia la izquierda.
+P-14a,Curvas peligrosas sucesivas a la derecha,Advertencia de peligro,Spain traffic signal p-14a.svg,"Peligro por la proximidad de curvas sucesivas, la primera de ellas a la derecha."
+P-14b,Curvas peligrosas sucesivas a la izquierda,Advertencia de peligro,Spain traffic signal p-14b.svg,"Peligro por la proximidad de curvas sucesivas, la primera de ellas a la izquierda."
+P-15,Perfil irregular,Advertencia de peligro,Spain traffic signal p-15.svg,"Peligro por la proximidad de un resalto, badén o pavimento en mal estado."
+P-15a,Resalto,Advertencia de peligro,Spain traffic signal p-15a.svg,Peligro por la proximidad de un resalto o deformación de la calzada hacia arriba.
+P-15b,Badén,Advertencia de peligro,Spain traffic signal p-15b.svg,Peligro por la proximidad de un badén o deformación de la calzada hacia abajo.
+P-16a,Bajada peligrosa,Advertencia de peligro,Spain traffic signal p-16a.svg,Peligro por un tramo de vía con fuerte pendiente descendente.
+P-16b,Subida peligrosa,Advertencia de peligro,Spain traffic signal p-16b.svg,Peligro por un tramo de vía con fuerte pendiente ascendente.
+P-17,Estrechamiento de calzada,Advertencia de peligro,Spain traffic signal p-17.svg,Peligro por la proximidad de un estrechamiento de la calzada por ambos lados.
+P-17a,Estrechamiento de calzada por la derecha,Advertencia de peligro,Spain traffic signal p-17a.svg,Peligro por la proximidad de un estrechamiento de la calzada por el lado derecho.
+P-17b,Estrechamiento de calzada por la izquierda,Advertencia de peligro,Spain traffic signal p-17b.svg,Peligro por la proximidad de un estrechamiento de la calzada por el lado izquierdo.
+P-18,Obras,Advertencia de peligro,Spain traffic signal p-18.svg,Peligro por la proximidad de un tramo de vía en obras.
+P-19,Pavimento deslizante,Advertencia de peligro,Spain traffic signal p-19.svg,Peligro por la proximidad de una zona con pavimento que puede resultar muy deslizante.
+P-20,Paso para peatones,Advertencia de peligro,Spain traffic signal p-20.svg,Peligro por la proximidad de un paso para peatones señalizado.
+P-21,Paso frecuentado por niños,Advertencia de peligro,Spain traffic signal p-21.svg,"Peligro por la proximidad de un lugar frecuentado por niños, como escuelas o parques."
+P-21b,Paso frecuentado por ancianos,Advertencia de peligro,Spain traffic signal p-21b.svg,Peligro por la proximidad de un lugar frecuentado por ancianos.
+P-22,Paso de ciclistas,Advertencia de peligro,Spain traffic signal p-22.svg,Peligro por la proximidad de un paso para ciclistas o de su incorporación usual.
+P-22a,Paso para ciclistas con prioridad,Advertencia de peligro,Spain traffic signal p-22a.svg,Peligro por la proximidad de un paso para ciclistas con prioridad de paso para ellos.
+P-23,Paso de animales domésticos,Advertencia de peligro,Spain traffic signal p-23.svg,Peligro por la proximidad de un paso de animales domésticos (cañada si tiene panel).
+P-24,Paso de animales en libertad,Advertencia de peligro,Spain traffic signal p-24.svg,Peligro por la proximidad de un tramo donde la calzada puede ser atravesada por animales libres.
+P-24a,Paso de animales silvestres,Advertencia de peligro,Spain traffic signal p-24a.svg,Peligro por la proximidad de un tramo donde jabalíes u otros animales silvestres cruzan la vía.
+P-25,Circulación en ambos sentidos,Advertencia de peligro,Spain traffic signal p-25.svg,Peligro por la proximidad de un tramo donde la circulación se realiza en ambos sentidos.
+P-26,Desprendimiento,Advertencia de peligro,Spain traffic signal p-26.svg,Peligro por la proximidad de un tramo con riesgo de desprendimiento de piedras a la calzada.
+P-27,Muelle,Advertencia de peligro,Spain traffic signal p-27.svg,"Peligro porque la vía desemboca en un muelle, puerto o corriente de agua sin barrera."
+P-28,Proyección de gravilla,Advertencia de peligro,Spain traffic signal p-28.svg,Peligro por la proximidad de un tramo de vía con gravilla suelta proyectada por otros coches.
+P-29,Viento transversal,Advertencia de peligro,Spain traffic signal p-29.svg,Peligro por la proximidad de una zona donde sopla viento transversal fuerte.
+P-30,Escalón lateral,Advertencia de peligro,Spain traffic signal p-30.svg,Peligro por la proximidad de un escalón en el borde lateral de la calzada.
+P-31,Congestión,Advertencia de peligro,Spain traffic signal p-31.svg,Peligro por la proximidad de un tramo con circulación retenida o congestionada.
+P-32,Obstrucción en la calzada,Advertencia de peligro,Spain traffic signal p-32.svg,"Peligro por la proximidad de vehículos accidentados, averiados u obstáculos en la vía."
+P-33,Visibilidad reducida,Advertencia de peligro,Spain traffic signal p-33.svg,"Peligro por pérdida notable de visibilidad debido a niebla, lluvia, nieve o humo."
+P-34,Pavimento deslizante por hielo o nieve,Advertencia de peligro,Spain traffic signal p-34.svg,Peligro por la proximidad de un tramo deslizante por hielo o nieve.
+P-35,Carril trenzado,Advertencia de peligro,Spain traffic signal p-35.svg,Peligro por la proximidad de una zona de confluencia y bifurcación donde se trenzan trayectorias.
+P-50,Otros peligros,Advertencia de peligro,Spain traffic signal p-50.svg,Peligro por la proximidad de un riesgo no definido en otras señales del catálogo.
+R-1,Ceda el paso,Reglamentación - Prioridad,Spain traffic signal r-1.svg,Obligación de ceder el paso a los vehículos de la vía a la que se aproxima.
+R-2,Detención obligatoria o Stop,Reglamentación - Prioridad,Spain traffic signal r-2.svg,Obligación de detener el vehículo ante la línea de detención y ceder el paso.
+R-3,Calzada con prioridad,Reglamentación - Prioridad,Spain traffic signal r-3.svg,Indica la prioridad de paso que tienen los vehículos en esta calzada en las intersecciones.
+R-4,Fin de prioridad,Reglamentación - Prioridad,Spain traffic signal r-4.svg,Indica que finaliza la prioridad de paso de la calzada en la que está situada.
+R-5,Prioridad en sentido contrario,Reglamentación - Prioridad,Spain traffic signal r-5.svg,Prohibición de entrar en el estrechamiento si obliga a parar al vehículo contrario.
+R-6,Prioridad respecto al sentido contrario,Reglamentación - Prioridad,Spain traffic signal r-6.svg,Indica la prioridad de paso frente al sentido contrario en un estrechamiento.
+R-100,Circulación prohibida,Reglamentación - Prohibición,Spain traffic signal r-100.svg,Prohibición de circulación de toda clase de vehículos en ambos sentidos.
+R-101,Entrada prohibida,Reglamentación - Prohibición,Spain traffic signal r-101.svg,Prohibición de acceso a toda clase de vehículos en este sentido de circulación.
+R-102,Entrada prohibida a vehículos de motor,Reglamentación - Prohibición,Spain traffic signal r-102.svg,Prohibición de acceso a vehículos de motor.
+R-103,Entrada prohibida a vehículos de motor excepto motos,Reglamentación - Prohibición,Spain traffic signal r-103.svg,Prohibición de acceso a vehículos de motor excepto motocicletas de dos ruedas sin sidecar.
+R-104,Entrada prohibida a motocicletas,Reglamentación - Prohibición,Spain traffic signal r-104.svg,Prohibición de acceso a motocicletas de dos ruedas.
+R-105,Entrada prohibida a ciclomotores,Reglamentación - Prohibición,Spain traffic signal r-105.svg,"Prohibición de acceso a ciclomotores de dos, tres ruedas y cuadriciclos ligeros."
+R-106,Entrada prohibida a vehículos de transporte de mercancías,Reglamentación - Prohibición,Spain traffic signal r-106.svg,Prohibición de acceso a camiones y furgones en función de su destino.
+R-107,Entrada prohibida a vehículos con más MMA indicada,Reglamentación - Prohibición,Spain traffic signal r-107.svg,Prohibición de acceso a vehículos de mercancías con masa máxima autorizada superior a la señalada.
+R-108,Entrada prohibida a vehículos de mercancías peligrosas,Reglamentación - Prohibición,Spain traffic signal r-108.svg,Prohibición de acceso a vehículos que transporten mercancías peligrosas señalizadas.
+R-109,Entrada prohibida a vehículos inflamables o explosivos,Reglamentación - Prohibición,Spain traffic signal r-109.svg,Prohibición de acceso a vehículos que transporten mercancías explosivas o inflamables.
+R-110,Entrada prohibida a vehículos contaminantes del agua,Reglamentación - Prohibición,Spain traffic signal r-110.svg,Prohibición de acceso a vehículos que transporten productos contaminantes del agua.
+R-111,Entrada prohibida a vehículos agrícolas de motor,Reglamentación - Prohibición,Spain traffic signal r-111.svg,Prohibición de acceso a tractores y maquinaria agrícola automotriz.
+R-112,Entrada prohibida a vehículos con remolque,Reglamentación - Prohibición,Spain traffic signal r-112.svg,Prohibición de acceso a vehículos de motor con remolque que no sea ligero o de un eje.
+R-113,Entrada prohibida a vehículos de tracción animal,Reglamentación - Prohibición,Spain traffic signal r-113.svg,Prohibición de acceso a vehículos tirados por animales.
+R-114,Entrada prohibida a ciclos,Reglamentación - Prohibición,Spain traffic signal r-114.svg,Prohibición de acceso a bicicletas o ciclos en general.
+R-115,Entrada prohibida a carros de mano,Reglamentación - Prohibición,Spain traffic signal r-115.svg,Prohibición de acceso a carros de mano.
+R-116,Entrada prohibida a peatones,Reglamentación - Prohibición,Spain traffic signal r-116.svg,Prohibición de acceso a peatones en la vía indicada.
+R-117,Entrada prohibida a animales de montura,Reglamentación - Prohibición,Spain traffic signal r-117.svg,Prohibición de acceso a animales de montura.
+R-118,Entrada prohibida a VMP,Reglamentación - Prohibición,Spain traffic signal r-118.svg,Prohibición de acceso a Vehículos de Movilidad Personal como patinetes eléctricos.
+R-120,Entrada prohibida por criterios ambientales ZBE,Reglamentación - Prohibición,Spain traffic signal r-120.svg,Prohibición de acceso a vehículos que no cumplan los requisitos de la Zona de Bajas Emisiones.
+R-200,Prohibición de pasar sin detenerse,Reglamentación - Prohibición,Spain traffic signal r-200.svg,"Prohibición de pasar sin detenerse ante control de aduana, policía o peaje."
+R-201,Limitación de masa,Reglamentación - Prohibición,Spain traffic signal r-201.svg,Prohibición de paso a vehículos cuya masa máxima autorizada supere la indicada.
+R-202,Limitación de masa por eje,Reglamentación - Prohibición,Spain traffic signal r-202.svg,Prohibición de paso a vehículos que superen la masa por eje señalada.
+R-203,Limitación de longitud,Reglamentación - Prohibición,Spain traffic signal r-203.svg,Prohibición de paso a vehículos o conjuntos de vehículos que superen la longitud indicada.
+R-204,Limitación de anchura,Reglamentación - Prohibición,Spain traffic signal r-204.svg,Prohibición de paso a vehículos cuya anchura máxima con carga sea superior a la indicada.
+R-205,Limitación de altura,Reglamentación - Prohibición,Spain traffic signal r-205.svg,Prohibición de paso a vehículos cuya altura máxima con carga sea superior a la indicada.
+R-300,Separación mínima,Reglamentación - Prohibición,Spain traffic signal r-300.svg,Prohibición de circular a distancia del vehículo precedente inferior a la señalada.
+R-301,Velocidad máxima,Reglamentación - Prohibición,Spain traffic signal r-301.svg,"Prohibición de circular a velocidad superior, en km/h, a la indicada."
+R-302,Giro a la derecha prohibido,Reglamentación - Prohibición,Spain traffic signal r-302.svg,Prohibición de girar a la derecha en la próxima intersección.
+R-303,Giro a la izquierda prohibido,Reglamentación - Prohibición,Spain traffic signal r-303.svg,Prohibición de girar a la izquierda y realizar un cambio de sentido en la próxima intersección.
+R-304,Media vuelta prohibida,Reglamentación - Prohibición,Spain traffic signal r-304.svg,Prohibición de efectuar el cambio de sentido de la marcha.
+R-305,Adelantamiento prohibido,Reglamentación - Prohibición,Spain traffic signal r-305.svg,"Prohibición de adelantar a vehículos de motor que tengan más de dos ruedas, salvo motos sin sidecar."
+R-306,Adelantamiento prohibido para camiones,Reglamentación - Prohibición,Spain traffic signal r-306.svg,Prohibición de adelantar para camiones de más de 3500 kg de MMA a vehículos de motor.
+R-307,Parada y estacionamiento prohibidos,Reglamentación - Prohibición,Spain traffic signal r-307.svg,Prohibición de parada y estacionamiento de vehículos en el lado de la calzada indicado.
+R-308,Estacionamiento prohibido,Reglamentación - Prohibición,Spain traffic signal r-308.svg,Prohibición de estacionamiento en el lado de la calzada afectado por la señal.
+R-308a,Estacionamiento prohibido los días impares,Reglamentación - Prohibición,Spain traffic signal r-308a.svg,Prohibición de estacionamiento en los días impares en el lado indicado.
+R-308b,Estacionamiento prohibido los días pares,Reglamentación - Prohibición,Spain traffic signal r-308b.svg,Prohibición de estacionamiento en los días pares en el lado indicado.
+R-308c,Estacionamiento prohibido primera quincena,Reglamentación - Prohibición,Spain traffic signal r-308c.svg,Prohibición de estacionamiento desde el día 1 al 16 a las 9:00 horas.
+R-308d,Estacionamiento prohibido segunda quincena,Reglamentación - Prohibición,Spain traffic signal r-308d.svg,Prohibición de estacionamiento desde el día 16 al 1 a las 9:00 horas.
+R-309,Zona de estacionamiento limitado,Reglamentación - Prohibición,Spain traffic signal r-309.svg,Zona en la que el estacionamiento está limitado en tiempo y requiere control.
+R-310,Entrada prohibida a vehículos de motor con remolque,Reglamentación - Prohibición,Spain traffic signal r-310.svg,Prohibición de acceso a vehículos de motor que arrastren un remolque.
+R-400a,Sentido obligatorio recto,Reglamentación - Obligación,Spain traffic signal r-400a.svg,Sentido obligatorio de la marcha hacia adelante.
+R-400b,Sentido obligatorio derecha,Reglamentación - Obligación,Spain traffic signal r-400b.svg,Sentido obligatorio de la marcha hacia la derecha.
+R-400c,Sentido obligatorio izquierda,Reglamentación - Obligación,Spain traffic signal r-400c.svg,Sentido obligatorio de la marcha hacia la izquierda.
+R-400d,Sentido obligatorio giro derecha,Reglamentación - Obligación,Spain traffic signal r-400d.svg,Dirección obligatoria de giro a la derecha en la intersección.
+R-400e,Sentido obligatorio giro izquierda,Reglamentación - Obligación,Spain traffic signal r-400e.svg,Dirección obligatoria de giro a la izquierda en la intersección.
+R-401a,Paso obligatorio derecha,Reglamentación - Obligación,Spain traffic signal r-401a.svg,Obligación de pasar por el lado derecho del refugio o obstáculo.
+R-401b,Paso obligatorio izquierda,Reglamentación - Obligación,Spain traffic signal r-401b.svg,Obligación de pasar por el lado izquierdo del refugio o obstáculo.
+R-401c,Paso obligatorio derecha o izquierda,Reglamentación - Obligación,Spain traffic signal r-401c.svg,Obligación de pasar por cualquiera de los lados del refugio u obstáculo.
+R-402,Intersección de sentido giratorio obligatorio,Reglamentación - Obligación,Spain traffic signal r-402.svg,Obligación de circular siguiendo la dirección de las flechas en la rotonda.
+R-403a,Direcciones permitidas recto o derecha,Reglamentación - Obligación,Spain traffic signal r-403a.svg,Únicas direcciones permitidas: seguir recto o girar a la derecha.
+R-403b,Direcciones permitidas recto o izquierda,Reglamentación - Obligación,Spain traffic signal r-403b.svg,Únicas direcciones permitidas: seguir recto o girar a la izquierda.
+R-403c,Direcciones permitidas derecha o izquierda,Reglamentación - Obligación,Spain traffic signal r-403c.svg,Únicas direcciones permitidas: girar a la derecha o a la izquierda.
+R-404,Calzada para vehículos de motor excepto motos,Reglamentación - Obligación,Spain traffic signal r-404.svg,Obligación de circular por esta calzada para vehículos de motor excepto motos de dos ruedas.
+R-405,Calzada para motocicletas sin sidecar,Reglamentación - Obligación,Spain traffic signal r-405.svg,Obligación de circular por esta calzada para motocicletas de dos ruedas sin sidecar.
+R-406,Calzada para camiones y furgones,Reglamentación - Obligación,Spain traffic signal r-406.svg,Obligación para camiones y furgones de circular por esta calzada.
+R-407a,Vía reservada para ciclos,Reglamentación - Obligación,Spain traffic signal r-407a.svg,Obligación para ciclistas de circular por la vía señalizada.
+R-407b,Vía reservada para ciclomotores,Reglamentación - Obligación,Spain traffic signal r-407b.svg,Obligación para conductores de ciclomotores de circular por la vía señalizada.
+R-407c,Vía reservada para animales de montura,Reglamentación - Obligación,Spain traffic signal r-407c.svg,Obligación para jinetes de circular por la vía señalizada.
+R-408,Camino reservado para peatones,Reglamentación - Obligación,Spain traffic signal r-408.svg,Obligación para peatones de circular por el camino señalizado.
+R-409,Camino reservado para animales de tiro,Reglamentación - Obligación,Spain traffic signal r-409.svg,"Obligación para conductores de animales de tiro, carga o bestias de circular por el camino."
+R-410,Vía reservada para vehículos agrícolas,Reglamentación - Obligación,Spain traffic signal r-410.svg,Obligación para tractores y máquinas agrícolas de circular por la vía señalizada.
+R-411,Velocidad mínima,Reglamentación - Obligación,Spain traffic signal r-411.svg,Obligación de circular a velocidad igual o superior a la indicada en km/h.
+R-412,Cadenas para nieve obligatorias,Reglamentación - Obligación,Spain traffic signal r-412.svg,Obligación de circular con cadenas para nieve o neumáticos especiales.
+R-413,Alumbrado de corto alcance,Reglamentación - Obligación,Spain traffic signal r-413.svg,Obligación de encender el alumbrado de cruce o de corto alcance.
+R-414,Calzada para vehículos con mercancías peligrosas,Reglamentación - Obligación,Spain traffic signal r-414.svg,Obligación de circular por esta calzada a vehículos con mercancías peligrosas.
+R-415,Calzada para vehículos inflamables o explosivos,Reglamentación - Obligación,Spain traffic signal r-415.svg,Obligación de circular por esta calzada a vehículos con mercancías explosivas o inflamables.
+R-416,Calzada para vehículos contaminantes del agua,Reglamentación - Obligación,Spain traffic signal r-416.svg,Obligación de circular por esta calzada a vehículos con productos contaminantes del agua.
+R-417,Uso del cinturón de seguridad,Reglamentación - Obligación,Spain traffic signal r-417.svg,Obligación de utilizar el cinturón de seguridad por parte de los ocupantes.
+R-418,Vía reservada para telepeaje,Reglamentación - Obligación,Spain traffic signal r-418.svg,Obligación de pago mediante sistema de peaje dinámico o telepeaje.
+R-419,Vía reservada para VMP,Reglamentación - Obligación,Spain traffic signal r-419.svg,Obligación para vehículos de movilidad personal de circular por la vía señalizada.
+R-500,Fin de prohibiciones generales,Reglamentación - Fin de prohibición,Spain traffic signal r-500.svg,Fin de todas las prohibiciones locales indicadas por señales de prohibición anteriores.
+R-501,Fin de limitación de velocidad,Reglamentación - Fin de prohibición,Spain traffic signal r-501.svg,Fin de la limitación de velocidad impuesta por señales anteriores.
+R-502,Fin de prohibición de adelantamiento,Reglamentación - Fin de prohibición,Spain traffic signal r-502.svg,Fin de la prohibición de adelantamiento impuesta por señales anteriores.
+R-503,Fin de prohibición de adelantamiento para camiones,Reglamentación - Fin de prohibición,Spain traffic signal r-503.svg,Fin de la prohibición de adelantamiento para camiones de más de 3500 kg.
+R-504,Fin de zona de estacionamiento limitado,Reglamentación - Fin de prohibición,Spain traffic signal r-504.svg,Fin de la limitación de estacionamiento en la zona señalizada.
+R-505,Fin de velocidad mínima,Reglamentación - Fin de prohibición,Spain traffic signal r-505.svg,Fin de la obligación de circular a la velocidad mínima señalada.
+R-506,Fin de calzada reservada para motocicletas,Reglamentación - Fin de prohibición,Spain traffic signal r-506.svg,Fin de la vía o calzada reservada para motocicletas.
+R-507,Fin de zona de bajas emisiones,Reglamentación - Fin de prohibición,Spain traffic signal r-507.svg,Fin de la zona con restricciones por bajas emisiones ZBE.
+S-1,Autopista,Indicación general,Spain traffic signal s-1.svg,Principio de una autopista y aplicación de sus normas especiales de circulación.
+S-1a,Enlace a autopista,Indicación general,Spain traffic signal s-1a.svg,Entrada o enlace directo que conduce a una autopista.
+S-2,Autovía,Indicación general,Spain traffic signal s-2.svg,Principio de una autovía y aplicación de sus normas especiales de circulación.
+S-2a,Enlace a autovía,Indicación general,Spain traffic signal s-2a.svg,Entrada o enlace directo que conduce a una autovía.
+S-3,Vía para automóviles,Indicación general,Spain traffic signal s-3.svg,Principio de una vía reservada a la circulación de automóviles.
+S-4,Fin de autopista,Indicación general,Spain traffic signal s-4.svg,Fin de una autopista y de sus reglas especiales de circulación.
+S-4a,Fin de autovía,Indicación general,Spain traffic signal s-4a.svg,Fin de una autovía y de sus reglas especiales de circulación.
+S-5,Fin de vía para automóviles,Indicación general,Spain traffic signal s-5.svg,Fin de una vía reservada a la circulación de automóviles.
+S-6,Fin de túnel,Indicación general,Spain traffic signal s-6.svg,"Fin de un túnel, paso inferior o tramo afectado por la señal túnel."
+S-7,Velocidad máxima aconsejada,Indicación general,Spain traffic signal s-7.svg,Recomendación de no circular a más de la velocidad indicada en km/h.
+S-8,Fin de velocidad máxima aconsejada,Indicación general,Spain traffic signal s-8.svg,Fin del tramo donde se aconseja circular a la velocidad indicada.
+S-9,Intervalo aconsejado de velocidades,Indicación general,Spain traffic signal s-9.svg,Recomendación de mantener la velocidad entre los valores indicados en km/h.
+S-10,Fin de intervalo aconsejado de velocidades,Indicación general,Spain traffic signal s-10.svg,Fin del tramo en el que se recomienda el intervalo de velocidades.
+S-11,Calzada de sentido único (un carril),Indicación general,Spain traffic signal s-11.svg,Calzada de un solo carril en el sentido indicado.
+S-11a,Calzada de sentido único (dos carriles),Indicación general,Spain traffic signal s-11a.svg,Calzada de dos carriles en el sentido indicado.
+S-11b,Calzada de sentido único (tres carriles),Indicación general,Spain traffic signal s-11b.svg,Calzada de tres carriles en el sentido indicado.
+S-12,Tramo de calzada de sentido único,Indicación general,Spain traffic signal s-12.svg,Tramo de vía de un solo sentido en la dirección de la flecha.
+S-13,Paso para peatones,Indicación general,Spain traffic signal s-13.svg,Situación de un paso para peatones señalizado horizontalmente.
+S-14a,Paso superior para peatones,Indicación general,Spain traffic signal s-14a.svg,Situación de un paso elevado o pasarela peatonal sobre la vía.
+S-14b,Paso inferior para peatones,Indicación general,Spain traffic signal s-14b.svg,Situación de un paso subterráneo para peatones bajo la vía.
+S-15a,Calzada sin salida (frente),Indicación general,Spain traffic signal s-15a.svg,Indica que la calzada por la que se circula no tiene salida.
+S-15b,Calzada sin salida (derecha),Indicación general,Spain traffic signal s-15b.svg,Indica que la calzada que sale a la derecha no tiene salida.
+S-15c,Calzada sin salida (izquierda),Indicación general,Spain traffic signal s-15c.svg,Indica que la calzada que sale a la izquierda no tiene salida.
+S-17,Estacionamiento,Indicación general,Spain traffic signal s-17.svg,Lugar autorizado para el estacionamiento de vehículos.
+S-18,Lugar reservado para taxis,Indicación general,Spain traffic signal s-18.svg,Lugar reservado para la parada y estacionamiento de taxis libres en servicio.
+S-19,Parada de autobuses,Indicación general,Spain traffic signal s-19.svg,Lugar reservado para la parada de autobuses de transporte colectivo.
+S-20,Parada de tranvías,Indicación general,Spain traffic signal s-20.svg,Lugar reservado para la parada de tranvías en servicio.
+S-21,Transitabilidad en puerto de montaña,Indicación general,Spain traffic signal s-21.svg,Indica las condiciones de circulación de un puerto o tramo de montaña.
+S-21.1,Puerto abierto,Indicación general,Spain traffic signal s-21.1.svg,Puerto de montaña abierto sin restricciones especiales de circulación.
+S-21.2,Puerto con cadenas o restricciones,Indicación general,Spain traffic signal s-21.2.svg,Puerto de montaña con obligación de cadenas para determinados vehículos.
+S-21.3,Puerto tránsito difícil,Indicación general,Spain traffic signal s-21.3.svg,Puerto de montaña abierto con dificultades y restricciones de velocidad.
+S-21.4,Puerto cerrado,Indicación general,Spain traffic signal s-21.4.svg,Puerto de montaña cerrado temporalmente al tráfico por nieve u obstáculos.
+S-23,Hospital,Indicación general,Spain traffic signal s-23.svg,Situación de un establecimiento médico y recomendación de silencio a conductores.
+S-25,Cambio de sentido a distinto nivel,Indicación general,Spain traffic signal s-25.svg,Proximidad de una salida que permite realizar un cambio de sentido a otro nivel.
+S-26a,Panel de aproximación a salida 300 m,Indicación general,Spain traffic signal s-26a.svg,Panel indicador de salida próxima en autopista o autovía a 300 metros.
+S-26b,Panel de aproximación a salida 200 m,Indicación general,Spain traffic signal s-26b.svg,Panel indicador de salida próxima en autopista o autovía a 200 metros.
+S-26c,Panel de aproximación a salida 100 m,Indicación general,Spain traffic signal s-26c.svg,Panel indicador de salida próxima en autopista o autovía a 100 metros.
+S-27,Auxilio en carretera,Indicación general,Spain traffic signal s-27.svg,Situación del poste de auxilio o socorro más cercano en la vía.
+S-28,Calle residencial,Indicación general,Spain traffic signal s-28.svg,Calle de velocidad máxima 20 km/h donde los peatones tienen prioridad.
+S-30,Zona 30,Indicación general,Spain traffic signal s-30.svg,Zona de circulación con velocidad máxima limitada a 30 km/h para vehículos.
+S-31,Fin de zona 30,Indicación general,Spain traffic signal s-31.svg,Fin de la zona con límite de velocidad de 30 km/h.
+S-32,Telepeaje,Indicación general,Spain traffic signal s-32.svg,Carril de peaje en el que el pago se realiza exclusivamente mediante telepeaje.
+S-50,Carriles con velocidad mínima (3 carriles),Carriles,Spain traffic signal s-50.svg,Gestión de tres carriles indicando velocidad mínima en los de la izquierda.
+S-50a,Carriles con velocidad mínima (2 carriles),Carriles,Spain traffic signal s-50a.svg,Gestión de dos carriles con velocidad mínima obligatoria en el carril izquierdo.
+S-50b,Carriles con velocidad mínima (3 carriles central),Carriles,Spain traffic signal s-50b.svg,Gestión de tres carriles con velocidad mínima en carril central e izquierdo.
+S-50c,Carriles con velocidad mínima (3 carriles izquierdo),Carriles,Spain traffic signal s-50c.svg,Gestión de tres carriles con velocidad mínima obligatoria en el carril izquierdo.
+S-51,Carril reservado para autobuses,Carriles,Spain traffic signal s-51.svg,Indica la existencia de un carril reservado para autobuses y taxis.
+S-52,Final de carril reservado para autobuses,Carriles,Spain traffic signal s-52.svg,Fin del carril reservado para la circulación de autobuses y taxis.
+S-52a,Final de carril derecho,Carriles,Spain traffic signal s-52a.svg,Fin de carril en el lado derecho con necesidad de incorporación a la izquierda.
+S-52b,Final de carril izquierdo,Carriles,Spain traffic signal s-52b.svg,Fin de carril en el lado izquierdo con necesidad de incorporación a la derecha.
+S-53,Paso de uno a dos carriles con velocidad mínima,Carriles,Spain traffic signal s-53.svg,Aumento de un carril a dos indicando la velocidad mínima obligatoria en el izquierdo.
+S-53a,Paso de uno a dos carriles con velocidad mínima en izquierdo,Carriles,Spain traffic signal s-53a.svg,Aumento de carriles de uno a dos con limitación de velocidad mínima en el izquierdo.
+S-53b,Paso de dos a tres carriles de circulación,Carriles,Spain traffic signal s-53b.svg,Aumento de la vía de dos a tres carriles sin limitaciones especiales de velocidad.
+S-54,Paso de dos a tres carriles con velocidad mínima,Carriles,Spain traffic signal s-54.svg,Aumento de dos a tres carriles con velocidad mínima en el carril izquierdo.
+S-55,Final de carril de la derecha,Carriles,Spain traffic signal s-55.svg,Fin del carril situado en el lado derecho de la calzada.
+S-56,Final de carril de la izquierda,Carriles,Spain traffic signal s-56.svg,Fin del carril situado en el lado izquierdo de la calzada.
+S-60a,Bifurcación a la derecha (2 carriles),Carriles,Spain traffic signal s-60a.svg,Bifurcación hacia el lado derecho en una calzada de dos carriles.
+S-60b,Bifurcación a la izquierda (2 carriles),Carriles,Spain traffic signal s-60b.svg,Bifurcación hacia el lado izquierdo en una calzada de dos carriles.
+S-61a,Bifurcación a la derecha (3 carriles),Carriles,Spain traffic signal s-61a.svg,Bifurcación hacia el lado derecho en una calzada de tres carriles.
+S-61b,Bifurcación a la izquierda (3 carriles),Carriles,Spain traffic signal s-61b.svg,Bifurcación hacia el lado izquierdo en una calzada de tres carriles.
+S-62a,Bifurcación a la derecha (4 carriles),Carriles,Spain traffic signal s-62a.svg,Bifurcación hacia el lado derecho en una calzada de cuatro carriles.
+S-62b,Bifurcación a la izquierda (4 carriles),Carriles,Spain traffic signal s-62b.svg,Bifurcación hacia el lado izquierdo en una calzada de cuatro carriles.
+S-64,Carril bici adosado a la calzada,Carriles,Spain traffic signal s-64.svg,Indica la existencia de un carril reservado para bicicletas adosado a la vía.
+S-100,Puesto de socorro,Servicio,Spain traffic signal s-100.svg,Indica la situación de un puesto de socorro o primeros auxilios en carretera.
+S-101,Base de ambulancia,Servicio,Spain traffic signal s-101.svg,Indica la existencia de una base de ambulancias para traslado de heridos.
+S-102,Inspección técnica de vehículos (ITV),Servicio,Spain traffic signal s-102.svg,Indica la situación de una estación de inspección técnica de vehículos.
+S-103,Taller de reparación,Servicio,Spain traffic signal s-103.svg,Indica la situación de un taller de reparación de automóviles.
+S-104,Teléfono de auxilio,Servicio,Spain traffic signal s-104.svg,Indica la situación de un teléfono público de emergencia.
+S-105,Surtidor de carburante,Servicio,Spain traffic signal s-105.svg,Indica la situación de una estación de servicio o gasolinera.
+S-106,Taller y surtidor de carburante,Servicio,Spain traffic signal s-106.svg,Indica una instalación con taller de reparación y surtidor de carburante.
+S-107,Campamento,Servicio,Spain traffic signal s-107.svg,Indica la situación de un terreno habilitado para acampar (camping).
+S-108,Agua potable,Servicio,Spain traffic signal s-108.svg,Indica la situación de una fuente de agua potable a disposición de los usuarios.
+S-109,Lugar pintoresco,Servicio,Spain traffic signal s-109.svg,Indica la cercanía de un punto o paraje pintoresco de interés turístico.
+S-110,Hotel o motel,Servicio,Spain traffic signal s-110.svg,Indica la situación de un establecimiento de hospedaje (hotel o motel).
+S-111,Restaurante,Servicio,Spain traffic signal s-111.svg,Indica la situación de un restaurante o establecimiento de comida.
+S-112,Cafetería,Servicio,Spain traffic signal s-112.svg,Indica la situación de un bar o cafetería.
+S-113,Terreno para remolques-vivienda,Servicio,Spain traffic signal s-113.svg,Indica la situación de un campamento reservado para caravanas.
+S-114,Merendero,Servicio,Spain traffic signal s-114.svg,Indica la situación de un área recreativa o merendero.
+S-115,Punto de partida para excursiones,Servicio,Spain traffic signal s-115.svg,Indica un lugar adecuado para el inicio de senderos o excursiones a pie.
+S-118,Oficina de información turística,Servicio,Spain traffic signal s-118.svg,Indica la situación de un punto de información para turistas.
+S-122,Otros servicios,Servicio,Spain traffic signal s-122.svg,Indica la presencia de servicios útiles no especificados en otras señales.
+S-123,Área de descanso,Servicio,Spain traffic signal s-123.svg,Indica la situación de un área de descanso en autopista o autovía.
+S-125,Estacionamiento para usuarios de metro,Servicio,Spain traffic signal s-125.svg,Aparcamiento disuasorio con conexión a la red ferroviaria metropolitana.
+S-126,Estacionamiento para usuarios de autobús,Servicio,Spain traffic signal s-126.svg,Aparcamiento disuasorio con conexión a líneas de autobús colectivo.
+S-128,Punto de vaciado de autocaravanas,Servicio,Spain traffic signal s-128.svg,Área de servicio habilitada para el vaciado de residuos de autocaravanas.
+S-129,Estacionamiento de emergencia por nevadas,Servicio,Spain traffic signal s-129.svg,Aparcamiento de emergencia para vehículos durante temporales de nieve.
+S-200,Preseñalización de glorieta,Orientación,Spain traffic signal s-200.svg,Indica las salidas y direcciones posibles en la próxima rotonda.
+S-220,Preseñalización de salida,Orientación,Spain traffic signal s-220.svg,Indica la proximidad de una salida con destinos señalados.
+S-222,Preseñalización de salida con itinerario alternativo,Orientación,Spain traffic signal s-222.svg,Indica salida próxima asociada a un itinerario alternativo habilitado.
+S-225,Preseñalización de dirección en carretera convencional,Orientación,Spain traffic signal s-225.svg,Indica las direcciones de los destinos en una carretera convencional.
+S-230,Preseñalización de dirección a población,Orientación,Spain traffic signal s-230.svg,Preseñalización de las rutas y sentidos para llegar a una población.
+S-242,Preseñalización de carriles,Orientación,Spain traffic signal s-242.svg,Distribución y preseñalización de destinos por carriles independientes.
+S-250,Preseñalización de zona de servicio,Orientación,Spain traffic signal s-250.svg,Indica la proximidad de una salida hacia un área de servicio.
+S-260,Preseñalización de teléfono de emergencia,Orientación,Spain traffic signal s-260.svg,Indica la distancia y dirección hacia el teléfono de SOS más próximo.
+S-300,Poblaciones de un itinerario por carretera,Orientación,Spain traffic signal s-300.svg,Señal de destino en carretera convencional que indica las poblaciones de la ruta.
+S-310,Poblaciones de varios itinerarios,Orientación,Spain traffic signal s-310.svg,Señal de destino que indica las rutas y poblaciones accesibles.
+S-320,Lugares de interés por carretera convencional,Orientación,Spain traffic signal s-320.svg,Indica puntos de interés turístico o cultural en carretera convencional.
+S-321,Lugares de interés por autopista o autovía,Orientación,Spain traffic signal s-321.svg,Indica la salida y distancias a puntos de interés turístico en autovía.
+S-341,Destino de salida inmediata a carretera convencional,Orientación,Spain traffic signal s-341.svg,Salida inmediata de autovía o autopista hacia una carretera convencional.
+S-342,Destino de salida inmediata a autopista o autovía,Orientación,Spain traffic signal s-342.svg,Salida inmediata de una autopista o autovía hacia otra vía rápida.
+S-347,Salida inmediata a área de servicio compartida,Orientación,Spain traffic signal s-347.svg,Salida inmediata hacia un área de servicio con itinerario compartido.
+S-348,Destino de salida en carretera convencional (lateral),Orientación,Spain traffic signal s-348.svg,Salida inmediata en cartel lateral en carretera convencional.
+S-350,Señal de confirmación de poblaciones y distancias,Orientación,Spain traffic signal s-350.svg,Señal de confirmación de las distancias en km a las poblaciones de la ruta.
+M-1.1,Marca longitudinal discontinua (autopista),Marca vial,Spain traffic signal m-1.1.svg,Marca discontinua que delimita carriles de circulación en autopistas y autovías.
+M-1.2,Marca longitudinal discontinua (carretera),Marca vial,Spain traffic signal m-1.2.svg,Marca discontinua que delimita carriles en carreteras convencionales.
+M-1.3,Marca longitudinal discontinua (vía urbana),Marca vial,Spain traffic signal m-1.3.svg,Marca discontinua que delimita carriles en vías de carácter urbano.
+M-2.1,Marca longitudinal continua (separación carriles),Marca vial,Spain traffic signal m-2.1.svg,Marca continua que prohíbe su cruce y delimita carriles en vías interurbanas.
+M-2.2,Marca longitudinal continua (vía urbana),Marca vial,Spain traffic signal m-2.2.svg,Marca continua que prohíbe su cruce y delimita carriles en vías urbanas.
+M-2.3,Marca longitudinal continua (separación sentidos),Marca vial,Spain traffic signal m-2.3.svg,Marca continua central que separa sentidos en calzada de tres carriles.
+M-2.6,Marca longitudinal continua de borde de calzada,Marca vial,Spain traffic signal m-2.6.svg,Marca que delimita el borde exterior de la calzada respecto al arcén.
+M-4.1,Marca transversal continua,Marca vial,Spain traffic signal m-4.1.svg,Línea de detención que obliga a detener el vehículo ante señal o semáforo.
+M-4.2,Marca transversal discontinua,Marca vial,Spain traffic signal m-4.2.svg,Línea de ceda el paso ante la cual se debe ceder el paso si es necesario.
+M-4.3,Marca transversal de paso de peatones,Marca vial,Spain traffic signal m-4.3.svg,Paso de peatones delimitado por líneas transversales de gran anchura.
+M-4.4,Marca transversal de paso para ciclistas,Marca vial,Spain traffic signal m-4.4.svg,Paso reservado para ciclistas delimitado por líneas discontinuas dobles.
+M-5.2,Flecha de salida en vías urbanas,Marca vial,Spain traffic signal m-5.2.svg,Flecha que indica el carril de salida en intersecciones urbanas.
+M-7.2,Cebreado urbano,Marca vial,Spain traffic signal m-7.2.svg,Zona del pavimento pintada con franjas oblicuas excluida a la circulación.
+M-7.3,Marcas de estacionamiento,Marca vial,Spain traffic signal m-7.3.svg,Líneas delimitadoras de plazas o espacios autorizados para estacionamiento.

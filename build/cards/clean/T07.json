@@ -1,0 +1,762 @@
+[
+  {
+    "id": "T07-001",
+    "nivel": 1,
+    "subtema_id": "T07.1",
+    "tipo": "cloze",
+    "pregunta": "Para realizar correctamente un cambio de dirección, se debe advertir la maniobra y situarse con antelación en el {{c1::borde derecho}} si es hacia ese lado, o en el eje o {{c2::carril izquierdo}} si es hacia la izquierda.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Es fundamental situarse correctamente con antelación para no entorpecer ni crear peligro en la maniobra.",
+    "tags": [
+      "nivel::1",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-002",
+    "nivel": 1,
+    "subtema_id": "T07.1",
+    "tipo": "cloze",
+    "pregunta": "El cambio de sentido consiste en dar {{c1::media vuelta}} para circular por la misma vía en sentido contrario.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Definición básica de la maniobra de cambio de sentido según el Reglamento General de Circulación.",
+    "tags": [
+      "nivel::1",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-003",
+    "nivel": 1,
+    "subtema_id": "T07.2",
+    "tipo": "cloze",
+    "pregunta": "Como norma general, queda totalmente prohibido circular marcha atrás en {{c1::autopistas}} y {{c2::autovías}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La prohibición es absoluta en estas vías debido a la alta velocidad y riesgo de colisión. Art. 81 RGC.",
+    "tags": [
+      "nivel::1",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-004",
+    "nivel": 1,
+    "subtema_id": "T07.2",
+    "tipo": "cloze",
+    "pregunta": "El recorrido marcha atrás como maniobra complementaria no puede ser superior a {{c1::15}} metros ni invadir un cruce de vías.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "La cifra límite de 15 metros se aplica solo cuando la marcha atrás es complementaria a otra maniobra. Art. 80 RGC.",
+    "tags": [
+      "nivel::1",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-005",
+    "nivel": 1,
+    "subtema_id": "T07.3",
+    "tipo": "cloze",
+    "pregunta": "La distancia de seguridad mínima en un túnel para un turismo es de {{c1::100}} metros o {{c2::4}} segundos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Distancia de seguridad incrementada en túneles para mejorar la seguridad ante posibles alcances. Art. 96 RGC.",
+    "tags": [
+      "nivel::1",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-006",
+    "nivel": 1,
+    "subtema_id": "T07.3",
+    "tipo": "cloze",
+    "pregunta": "En un túnel, la distancia de seguridad para un vehículo pesado es de {{c1::150}} metros o {{c2::6}} segundos.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Los vehículos pesados requieren una distancia mayor debido a su mayor inercia y menor capacidad de frenado. Art. 96 RGC.",
+    "tags": [
+      "nivel::1",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-007",
+    "nivel": 1,
+    "subtema_id": "T07.1",
+    "tipo": "cloze",
+    "pregunta": "Se prohíbe el cambio de sentido en {{c1::túneles}}, pasos inferiores, {{c2::pasos a nivel}}, curvas y cambios de rasante sin visibilidad.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Lugares donde la falta de visibilidad o el riesgo del entorno impide realizar la maniobra con seguridad. Art. 78 RGC.",
+    "tags": [
+      "nivel::1",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-008",
+    "nivel": 1,
+    "subtema_id": "T07.3",
+    "tipo": "cloze",
+    "pregunta": "En túneles y pasos inferiores, es obligatorio encender el {{c1::alumbrado}} reglamentario.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Es necesario para ser visto y mejorar la percepción de la vía dentro del túnel. Art. 115 RGC.",
+    "tags": [
+      "nivel::1",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-009",
+    "nivel": 2,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "Para cambiar de dirección a la derecha, ¿dónde debe situarse?",
+    "opciones": [
+      "En el eje central de la calzada.",
+      "En el borde derecho de la calzada.",
+      "En el centro del carril izquierdo."
+    ],
+    "correcta": 1,
+    "explicacion": "Se debe situar lo más cerca posible del borde derecho de la calzada para realizar la maniobra correctamente. Art. 74 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-010",
+    "nivel": 2,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "¿Está permitido realizar un cambio de sentido en un paso a nivel?",
+    "opciones": [
+      "Sí, si no hay trenes a la vista.",
+      "Sí, pero solo si es un paso a nivel sin barreras.",
+      "No, está prohibido."
+    ],
+    "correcta": 2,
+    "explicacion": "Los pasos a nivel son lugares donde la visibilidad y la seguridad son críticas, por lo que está prohibido el cambio de sentido. Art. 78 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-011",
+    "nivel": 2,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "Si un conductor se encuentra en una calle sin salida y no puede avanzar ni cambiar de sentido, ¿qué norma rige para la marcha atrás?",
+    "opciones": [
+      "Está prohibida.",
+      "Se permite la distancia mínima indispensable sin límite de metros.",
+      "Solo puede retroceder un máximo de 15 metros."
+    ],
+    "correcta": 1,
+    "explicacion": "En situaciones excepcionales sin otra alternativa, se permite retroceder lo necesario para salir del atolladero. Art. 81 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-012",
+    "nivel": 2,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "¿Qué debe hacer ante la luz roja fija en un paso a nivel?",
+    "opciones": [
+      "Detenerse por completo.",
+      "Continuar con precaución si no se oye el tren.",
+      "Disminuir la velocidad pero no detenerse."
+    ],
+    "correcta": 0,
+    "explicacion": "Ante una luz roja en un paso a nivel, la detención debe ser completa y obligatoria. Art. 95 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-013",
+    "nivel": 2,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la norma general para advertir la intención de cambiar de dirección?",
+    "opciones": [
+      "No es necesario si hay poco tráfico.",
+      "Debe advertirse la maniobra con antelación.",
+      "Solo es obligatorio si se cambia a un carril con más tráfico."
+    ],
+    "correcta": 1,
+    "explicacion": "La señalización y advertencia de la maniobra es obligatoria con antelación suficiente. Art. 74 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-014",
+    "nivel": 2,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "Como maniobra complementaria de estacionamiento, ¿es posible invadir un cruce de vías marcha atrás?",
+    "opciones": [
+      "Sí, si el tráfico es escaso.",
+      "No, está prohibido.",
+      "Sí, pero solo si es un cruce regulado por semáforos."
+    ],
+    "correcta": 1,
+    "explicacion": "La maniobra marcha atrás está limitada en distancia y, además, no puede realizarse invadiendo cruces. Art. 80 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-015",
+    "nivel": 2,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si realiza un cambio de sentido en una curva sin visibilidad?",
+    "opciones": [
+      "Es una maniobra legal.",
+      "Se considera una infracción grave.",
+      "Solo está prohibido si hay línea continua."
+    ],
+    "correcta": 1,
+    "explicacion": "El cambio de sentido en curvas sin visibilidad está expresamente prohibido por razones de seguridad. Art. 78 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-016",
+    "nivel": 2,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "Circulando por un túnel, ¿qué luces debe mantener encendidas?",
+    "opciones": [
+      "Las de posición exclusivamente.",
+      "El alumbrado reglamentario.",
+      "No es necesario encender ninguna si está bien iluminado."
+    ],
+    "correcta": 1,
+    "explicacion": "Dentro de un túnel, el uso del alumbrado es obligatorio para mejorar la visibilidad y seguridad. Art. 115 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-017",
+    "nivel": 2,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "En autopista, si se salta una salida, ¿puede retroceder?",
+    "opciones": [
+      "No.",
+      "Sí, utilizando el arcén.",
+      "Sí, solo si la distancia es inferior a 15 metros."
+    ],
+    "correcta": 0,
+    "explicacion": "La marcha atrás está totalmente prohibida en autopistas y autovías. Art. 81 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-018",
+    "nivel": 2,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "Para realizar un cambio de dirección a la izquierda, ¿dónde debe situarse?",
+    "opciones": [
+      "En el borde derecho.",
+      "En el eje o carril izquierdo.",
+      "Siempre en el centro de la vía."
+    ],
+    "correcta": 1,
+    "explicacion": "Se debe ocupar la posición más a la izquierda posible del sentido de la marcha para girar en esa dirección. Art. 74 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-019",
+    "nivel": 2,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "¿Qué distancia de seguridad es aconsejable mantener con el vehículo precedente en un túnel si conduce un turismo?",
+    "opciones": [
+      "50 metros.",
+      "100 metros.",
+      "150 metros."
+    ],
+    "correcta": 1,
+    "explicacion": "La normativa establece 100 metros o 4 segundos para los turismos en el interior de un túnel. Art. 96 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-020",
+    "nivel": 2,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "¿Qué distancia de seguridad es aconsejable mantener en un túnel para un vehículo pesado?",
+    "opciones": [
+      "100 metros.",
+      "150 metros.",
+      "200 metros."
+    ],
+    "correcta": 1,
+    "explicacion": "La normativa establece 150 metros o 6 segundos para vehículos pesados. Art. 96 RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-021",
+    "nivel": 3,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "Desea girar a la derecha en una vía de doble sentido, ¿dónde debe colocarse?",
+    "opciones": [
+      "En el eje central.",
+      "En el borde derecho de la calzada.",
+      "En el carril de sentido contrario."
+    ],
+    "correcta": 1,
+    "explicacion": "La maniobra requiere situarse con antelación en el lugar adecuado, que para un giro a la derecha es el borde derecho. Art. 74 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-022",
+    "nivel": 3,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "Está realizando un estacionamiento y necesita dar marcha atrás, ¿puede hacerlo?",
+    "opciones": [
+      "Sí, siempre que no supere los 15 metros y no invada un cruce.",
+      "Sí, sin límite de distancia.",
+      "No, está prohibido en cualquier circunstancia."
+    ],
+    "correcta": 0,
+    "explicacion": "La marcha atrás como maniobra complementaria de estacionamiento está permitida con limitaciones claras de distancia y espacio. Art. 80 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-023",
+    "nivel": 3,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "Circula por una carretera y observa una curva sin visibilidad, ¿puede realizar un cambio de sentido?",
+    "opciones": [
+      "Sí, si utiliza los intermitentes.",
+      "No, el cambio de sentido está prohibido por falta de visibilidad.",
+      "Solo si no vienen vehículos."
+    ],
+    "correcta": 1,
+    "explicacion": "La prohibición de cambio de sentido en curvas sin visibilidad busca evitar colisiones frontales o alcances inesperados. Art. 78 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-024",
+    "nivel": 3,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "Al aproximarse a un puente móvil, se enciende una luz roja intermitente, ¿qué significa?",
+    "opciones": [
+      "Puede pasar con precaución.",
+      "Indica que la vía está cerrada y debe detenerse.",
+      "Es una advertencia pero no obliga a detenerse."
+    ],
+    "correcta": 1,
+    "explicacion": "La luz roja, ya sea fija o intermitente, en pasos a nivel o puentes móviles implica la obligación de detenerse por completo. Art. 95 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-025",
+    "nivel": 3,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "Está en una vía sin salida donde no es posible marchar hacia adelante, ¿cuántos metros puede retroceder?",
+    "opciones": [
+      "Máximo 15 metros.",
+      "La distancia mínima indispensable sin límite de metros.",
+      "50 metros."
+    ],
+    "correcta": 1,
+    "explicacion": "Cuando no hay alternativa para seguir adelante o cambiar el sentido, la ley permite retroceder lo necesario para salir. Art. 81 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-026",
+    "nivel": 3,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "Para realizar un cambio de sentido, ¿es obligatorio advertirlo?",
+    "opciones": [
+      "No, es una maniobra libre.",
+      "Sí, debe advertirse la maniobra con antelación.",
+      "Solo si hay vehículos detrás."
+    ],
+    "correcta": 1,
+    "explicacion": "Cualquier maniobra que implique un cambio en la marcha debe ser advertida a los demás usuarios para evitar accidentes. Art. 74 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-027",
+    "nivel": 3,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "Circula con un turismo por un túnel, ¿qué tiempo mínimo de separación debe mantener?",
+    "opciones": [
+      "2 segundos.",
+      "4 segundos.",
+      "6 segundos."
+    ],
+    "correcta": 1,
+    "explicacion": "La normativa establece una separación de 100 metros o 4 segundos para turismos en túneles. Art. 96 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-028",
+    "nivel": 3,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "El cambio de sentido está prohibido en pasos inferiores, ¿es correcto?",
+    "opciones": [
+      "Sí, es correcto.",
+      "No, solo en túneles.",
+      "Sí, pero solo en los pasos inferiores sin iluminación."
+    ],
+    "correcta": 0,
+    "explicacion": "La prohibición de cambio de sentido incluye los pasos inferiores, independientemente de sus condiciones de iluminación. Art. 78 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-029",
+    "nivel": 3,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué ocurre si realiza un cambio de dirección sin situarse correctamente?",
+    "opciones": [
+      "No ocurre nada.",
+      "Comete una infracción por no seguir la norma de colocación.",
+      "Está permitido siempre que no se bloquee el tráfico."
+    ],
+    "correcta": 1,
+    "explicacion": "La colocación en la calzada antes de realizar un giro es obligatoria para garantizar la seguridad y fluidez. Art. 74 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-030",
+    "nivel": 3,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "Ante la luz roja en un paso a nivel, ¿debe esperar a que se apague por completo?",
+    "opciones": [
+      "Sí, solo cuando la luz se apague puede continuar.",
+      "No, puede cruzar tan pronto pase el tren.",
+      "Sí, o bien que las barreras se levanten."
+    ],
+    "correcta": 2,
+    "explicacion": "Se debe esperar hasta que la señalización luminosa deje de actuar o las barreras permitan el paso seguro. Art. 95 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-031",
+    "nivel": 3,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "En una vía sin salida, la distancia máxima de marcha atrás es:",
+    "opciones": [
+      "15 metros.",
+      "25 metros.",
+      "No hay límite de metros."
+    ],
+    "correcta": 2,
+    "explicacion": "En vías sin salida, al ser una situación excepcional, se permite la marcha atrás sin la limitación de los 15 metros. Art. 81 RGC.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-032",
+    "nivel": 3,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "Un cambio de sentido es:",
+    "opciones": [
+      "Girar a la derecha.",
+      "Girar a la izquierda en un cruce.",
+      "Dar media vuelta para circular en sentido contrario."
+    ],
+    "correcta": 2,
+    "explicacion": "El cambio de sentido implica retomar la dirección opuesta por la misma vía.",
+    "tags": [
+      "nivel::3",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-033",
+    "nivel": 4,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "Si un vehículo entra en una calle sin salida, ¿puede circular marcha atrás más de 15 metros?",
+    "opciones": [
+      "No, la limitación de 15 metros es siempre obligatoria.",
+      "Sí, la limitación de 15 metros solo es para maniobras complementarias.",
+      "Solo si el vehículo tiene cámara trasera."
+    ],
+    "correcta": 1,
+    "explicacion": "Es una trampa común: el límite de 15 metros solo aplica a maniobras complementarias (parada, estacionamiento). En vías sin salida, el límite no aplica. Art. 80-81 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-034",
+    "nivel": 4,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "En una detención superior a dos minutos dentro de un túnel, ¿qué debe hacer?",
+    "opciones": [
+      "Mantener el motor encendido.",
+      "Apagar el motor.",
+      "Mantener el motor encendido y las luces de posición."
+    ],
+    "correcta": 1,
+    "explicacion": "En caso de detención prolongada en túneles (más de 2 min), es obligatorio apagar el motor para reducir la contaminación y riesgos. Art. 115 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-035",
+    "nivel": 4,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "¿En qué lugar está prohibido realizar un cambio de sentido?",
+    "opciones": [
+      "En un cruce regulado por señales.",
+      "En cualquier tipo de vía urbana.",
+      "En túneles, pasos inferiores y pasos a nivel."
+    ],
+    "correcta": 2,
+    "explicacion": "Los lugares cerrados o con baja visibilidad y riesgo elevado, como túneles y pasos a nivel, tienen prohibida esta maniobra. Art. 78 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-036",
+    "nivel": 4,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "Circula por un túnel con un vehículo pesado, ¿cuál es la distancia de seguridad obligatoria?",
+    "opciones": [
+      "100 metros o 4 segundos.",
+      "150 metros o 6 segundos.",
+      "120 metros."
+    ],
+    "correcta": 1,
+    "explicacion": "Distinción clara entre turismos (100m/4s) y vehículos pesados (150m/6s) en el interior de un túnel. Art. 96 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-037",
+    "nivel": 4,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "¿Está permitida la marcha atrás en una autopista para volver a una salida no tomada?",
+    "opciones": [
+      "Sí, si se usa el arcén.",
+      "No, nunca.",
+      "Sí, si no existe peligro inmediato."
+    ],
+    "correcta": 1,
+    "explicacion": "La prohibición es total y absoluta en autopistas y autovías. Art. 81 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-038",
+    "nivel": 4,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál de estas afirmaciones sobre el cambio de sentido es CORRECTA?",
+    "opciones": [
+      "Se puede realizar en cualquier curva con visibilidad suficiente.",
+      "Está prohibido en curvas y cambios de rasante sin visibilidad.",
+      "Solo está prohibido si hay una señal de prohibición expresa."
+    ],
+    "correcta": 1,
+    "explicacion": "Además de la señalización, la norma prohíbe esta maniobra en puntos de visibilidad reducida como curvas sin visibilidad. Art. 78 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-039",
+    "nivel": 4,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "Al hacer una maniobra complementaria de estacionamiento marcha atrás, ¿qué límite de distancia aplica?",
+    "opciones": [
+      "No hay límite.",
+      "15 metros.",
+      "20 metros."
+    ],
+    "correcta": 1,
+    "explicacion": "El límite de 15 metros es una norma estricta para maniobras complementarias (estacionamiento, parada, incorporación). Art. 80 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-040",
+    "nivel": 4,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "Ante la luz roja de un puente móvil, ¿qué debe hacer?",
+    "opciones": [
+      "Detenerse por completo hasta que cambie la luz.",
+      "Continuar si el puente no parece estar abriéndose.",
+      "Disminuir la velocidad y pasar con cuidado."
+    ],
+    "correcta": 0,
+    "explicacion": "La señalización luminosa en pasos a nivel y puentes móviles es de obligado cumplimiento; la detención debe ser total. Art. 95 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-042",
+    "nivel": 4,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "En un túnel, si queda detenido, ¿es obligatorio apagar el motor?",
+    "opciones": [
+      "No, nunca.",
+      "Sí, si la detención es superior a dos minutos.",
+      "Solo si hay mucho humo."
+    ],
+    "correcta": 1,
+    "explicacion": "La norma busca prevenir la acumulación de gases tóxicos en espacios confinados como los túneles en paradas largas. Art. 115 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_3"
+    ]
+  },
+  {
+    "id": "T07-043",
+    "nivel": 4,
+    "subtema_id": "T07.2",
+    "tipo": "mcq",
+    "pregunta": "Si un vehículo entra en una vía sin salida, ¿puede circular marcha atrás?",
+    "opciones": [
+      "No, debe salir hacia adelante.",
+      "Sí, la distancia mínima indispensable.",
+      "Solo hasta 15 metros."
+    ],
+    "correcta": 1,
+    "explicacion": "Aunque la marcha atrás tiene límites generales, la excepción de 'vía sin salida' permite lo indispensable para salir. Art. 81 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_2"
+    ]
+  },
+  {
+    "id": "T07-044",
+    "nivel": 4,
+    "subtema_id": "T07.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué indica el cambio de sentido?",
+    "opciones": [
+      "Girar para entrar en otra calle.",
+      "Media vuelta para circular en sentido contrario.",
+      "Salir de una rotonda."
+    ],
+    "correcta": 1,
+    "explicacion": "Definición técnica precisa del cambio de sentido según el RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_1"
+    ]
+  },
+  {
+    "id": "T07-045",
+    "nivel": 4,
+    "subtema_id": "T07.3",
+    "tipo": "mcq",
+    "pregunta": "¿Cuál es la distancia de seguridad para un turismo en un túnel?",
+    "opciones": [
+      "50 metros.",
+      "100 metros o 4 segundos.",
+      "150 metros."
+    ],
+    "correcta": 1,
+    "explicacion": "Norma técnica de seguridad en túneles para turismos. Art. 96 RGC.",
+    "tags": [
+      "nivel::4",
+      "subtema::T07_3"
+    ]
+  }
+]

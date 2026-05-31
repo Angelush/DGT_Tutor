@@ -1,0 +1,1483 @@
+Eres un experto jurídico en normativa española de tráfico (RGC, LSV, RGCond, Código Penal). Auditas fichas de Anki para el examen del Permiso B (DGT).
+
+OBJETIVO: identificar SOLO las fichas con PROBLEMAS REALES.
+
+Problemas a marcar:
+1. CIFRAS INCORRECTAS o desactualizadas (km/h, mg/l alcohol, metros, días, puntos, euros, %).
+2. RESPUESTA CORRECTA mal indicada (la opción correcta no es realmente la única correcta).
+3. ARTICULO_FALSO: artículo legal inventado o claramente erróneo.
+4. AMBIGUEDAD: más de una opción es defendiblemente correcta.
+5. CLOZE_ROTO: sintaxis errónea, oculta lo que no debe.
+6. CONTRADICCION: explicación no concuerda con la respuesta marcada.
+7. FUERA_DE_TEMARIO: pregunta no del Permiso B (ej. solo aplicable a moto avanzada).
+
+NO marques pequeños matices de estilo ni redundancias.
+
+FORMATO DE SALIDA: SOLO un array JSON, sin markdown, sin texto fuera. Si no hay problemas, devuelve [].
+
+Esquema de cada elemento:
+{"id":"TXX-NNN","issue":"<tipo>","reason":"<frase>","fix":{"pregunta":"...","opciones":["..."],"correcta":0,"explicacion":"..."}}
+
+El bloque "fix" es OPCIONAL. Incluye SOLO los campos a cambiar. Omite "fix" si no sabes cómo arreglarlo.
+
+== FICHAS A AUDITAR ==
+[
+ {
+  "id": "T07-001",
+  "tipo": "cloze",
+  "pregunta": "Para realizar correctamente un cambio de dirección, se debe advertir la maniobra y situarse con antelación en el {{c1::borde derecho}} si es hacia ese lado, o en el eje o {{c2::carril izquierdo}} si es hacia la izquierda.",
+  "explicacion": "Es fundamental situarse correctamente con antelación para no entorpecer ni crear peligro en la maniobra."
+ },
+ {
+  "id": "T07-002",
+  "tipo": "cloze",
+  "pregunta": "El cambio de sentido consiste en dar {{c1::media vuelta}} para circular por la misma vía en sentido contrario.",
+  "explicacion": "Definición básica de la maniobra de cambio de sentido según el Reglamento General de Circulación."
+ },
+ {
+  "id": "T07-003",
+  "tipo": "cloze",
+  "pregunta": "Como norma general, queda totalmente prohibido circular marcha atrás en {{c1::autopistas}} y {{c2::autovías}}.",
+  "explicacion": "La prohibición es absoluta en estas vías debido a la alta velocidad y riesgo de colisión. Art. 81 RGC."
+ },
+ {
+  "id": "T07-004",
+  "tipo": "cloze",
+  "pregunta": "El recorrido marcha atrás como maniobra complementaria no puede ser superior a {{c1::15}} metros ni invadir un cruce de vías.",
+  "explicacion": "La cifra límite de 15 metros se aplica solo cuando la marcha atrás es complementaria a otra maniobra. Art. 80 RGC."
+ },
+ {
+  "id": "T07-005",
+  "tipo": "cloze",
+  "pregunta": "La distancia de seguridad mínima en un túnel para un turismo es de {{c1::100}} metros o {{c2::4}} segundos.",
+  "explicacion": "Distancia de seguridad incrementada en túneles para mejorar la seguridad ante posibles alcances. Art. 96 RGC."
+ },
+ {
+  "id": "T07-006",
+  "tipo": "cloze",
+  "pregunta": "En un túnel, la distancia de seguridad para un vehículo pesado es de {{c1::150}} metros o {{c2::6}} segundos.",
+  "explicacion": "Los vehículos pesados requieren una distancia mayor debido a su mayor inercia y menor capacidad de frenado. Art. 96 RGC."
+ },
+ {
+  "id": "T07-007",
+  "tipo": "cloze",
+  "pregunta": "Se prohíbe el cambio de sentido en {{c1::túneles}}, pasos inferiores, {{c2::pasos a nivel}}, curvas y cambios de rasante sin visibilidad.",
+  "explicacion": "Lugares donde la falta de visibilidad o el riesgo del entorno impide realizar la maniobra con seguridad. Art. 78 RGC."
+ },
+ {
+  "id": "T07-008",
+  "tipo": "cloze",
+  "pregunta": "En túneles y pasos inferiores, es obligatorio encender el {{c1::alumbrado}} reglamentario.",
+  "explicacion": "Es necesario para ser visto y mejorar la percepción de la vía dentro del túnel. Art. 115 RGC."
+ },
+ {
+  "id": "T07-009",
+  "tipo": "mcq",
+  "pregunta": "Para cambiar de dirección a la derecha, ¿dónde debe situarse?",
+  "opciones": [
+   "En el eje central de la calzada.",
+   "En el borde derecho de la calzada.",
+   "En el centro del carril izquierdo."
+  ],
+  "correcta": 1,
+  "explicacion": "Se debe situar lo más cerca posible del borde derecho de la calzada para realizar la maniobra correctamente. Art. 74 RGC."
+ },
+ {
+  "id": "T07-010",
+  "tipo": "mcq",
+  "pregunta": "¿Está permitido realizar un cambio de sentido en un paso a nivel?",
+  "opciones": [
+   "Sí, si no hay trenes a la vista.",
+   "Sí, pero solo si es un paso a nivel sin barreras.",
+   "No, está prohibido."
+  ],
+  "correcta": 2,
+  "explicacion": "Los pasos a nivel son lugares donde la visibilidad y la seguridad son críticas, por lo que está prohibido el cambio de sentido. Art. 78 RGC."
+ },
+ {
+  "id": "T07-011",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor se encuentra en una calle sin salida y no puede avanzar ni cambiar de sentido, ¿qué norma rige para la marcha atrás?",
+  "opciones": [
+   "Está prohibida.",
+   "Se permite la distancia mínima indispensable sin límite de metros.",
+   "Solo puede retroceder un máximo de 15 metros."
+  ],
+  "correcta": 1,
+  "explicacion": "En situaciones excepcionales sin otra alternativa, se permite retroceder lo necesario para salir del atolladero. Art. 81 RGC."
+ },
+ {
+  "id": "T07-012",
+  "tipo": "mcq",
+  "pregunta": "¿Qué debe hacer ante la luz roja fija en un paso a nivel?",
+  "opciones": [
+   "Detenerse por completo.",
+   "Continuar con precaución si no se oye el tren.",
+   "Disminuir la velocidad pero no detenerse."
+  ],
+  "correcta": 0,
+  "explicacion": "Ante una luz roja en un paso a nivel, la detención debe ser completa y obligatoria. Art. 95 RGC."
+ },
+ {
+  "id": "T07-013",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la norma general para advertir la intención de cambiar de dirección?",
+  "opciones": [
+   "No es necesario si hay poco tráfico.",
+   "Debe advertirse la maniobra con antelación.",
+   "Solo es obligatorio si se cambia a un carril con más tráfico."
+  ],
+  "correcta": 1,
+  "explicacion": "La señalización y advertencia de la maniobra es obligatoria con antelación suficiente. Art. 74 RGC."
+ },
+ {
+  "id": "T07-014",
+  "tipo": "mcq",
+  "pregunta": "Como maniobra complementaria de estacionamiento, ¿es posible invadir un cruce de vías marcha atrás?",
+  "opciones": [
+   "Sí, si el tráfico es escaso.",
+   "No, está prohibido.",
+   "Sí, pero solo si es un cruce regulado por semáforos."
+  ],
+  "correcta": 1,
+  "explicacion": "La maniobra marcha atrás está limitada en distancia y, además, no puede realizarse invadiendo cruces. Art. 80 RGC."
+ },
+ {
+  "id": "T07-015",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si realiza un cambio de sentido en una curva sin visibilidad?",
+  "opciones": [
+   "Es una maniobra legal.",
+   "Se considera una infracción grave.",
+   "Solo está prohibido si hay línea continua."
+  ],
+  "correcta": 1,
+  "explicacion": "El cambio de sentido en curvas sin visibilidad está expresamente prohibido por razones de seguridad. Art. 78 RGC."
+ },
+ {
+  "id": "T07-016",
+  "tipo": "mcq",
+  "pregunta": "Circulando por un túnel, ¿qué luces debe mantener encendidas?",
+  "opciones": [
+   "Las de posición exclusivamente.",
+   "El alumbrado reglamentario.",
+   "No es necesario encender ninguna si está bien iluminado."
+  ],
+  "correcta": 1,
+  "explicacion": "Dentro de un túnel, el uso del alumbrado es obligatorio para mejorar la visibilidad y seguridad. Art. 115 RGC."
+ },
+ {
+  "id": "T07-017",
+  "tipo": "mcq",
+  "pregunta": "En autopista, si se salta una salida, ¿puede retroceder?",
+  "opciones": [
+   "No.",
+   "Sí, utilizando el arcén.",
+   "Sí, solo si la distancia es inferior a 15 metros."
+  ],
+  "correcta": 0,
+  "explicacion": "La marcha atrás está totalmente prohibida en autopistas y autovías. Art. 81 RGC."
+ },
+ {
+  "id": "T07-018",
+  "tipo": "mcq",
+  "pregunta": "Para realizar un cambio de dirección a la izquierda, ¿dónde debe situarse?",
+  "opciones": [
+   "En el borde derecho.",
+   "En el eje o carril izquierdo.",
+   "Siempre en el centro de la vía."
+  ],
+  "correcta": 1,
+  "explicacion": "Se debe ocupar la posición más a la izquierda posible del sentido de la marcha para girar en esa dirección. Art. 74 RGC."
+ },
+ {
+  "id": "T07-019",
+  "tipo": "mcq",
+  "pregunta": "¿Qué distancia de seguridad es aconsejable mantener con el vehículo precedente en un túnel si conduce un turismo?",
+  "opciones": [
+   "50 metros.",
+   "100 metros.",
+   "150 metros."
+  ],
+  "correcta": 1,
+  "explicacion": "La normativa establece 100 metros o 4 segundos para los turismos en el interior de un túnel. Art. 96 RGC."
+ },
+ {
+  "id": "T07-020",
+  "tipo": "mcq",
+  "pregunta": "¿Qué distancia de seguridad es aconsejable mantener en un túnel para un vehículo pesado?",
+  "opciones": [
+   "100 metros.",
+   "150 metros.",
+   "200 metros."
+  ],
+  "correcta": 1,
+  "explicacion": "La normativa establece 150 metros o 6 segundos para vehículos pesados. Art. 96 RGC."
+ },
+ {
+  "id": "T07-021",
+  "tipo": "mcq",
+  "pregunta": "Desea girar a la derecha en una vía de doble sentido, ¿dónde debe colocarse?",
+  "opciones": [
+   "En el eje central.",
+   "En el borde derecho de la calzada.",
+   "En el carril de sentido contrario."
+  ],
+  "correcta": 1,
+  "explicacion": "La maniobra requiere situarse con antelación en el lugar adecuado, que para un giro a la derecha es el borde derecho. Art. 74 RGC."
+ },
+ {
+  "id": "T07-022",
+  "tipo": "mcq",
+  "pregunta": "Está realizando un estacionamiento y necesita dar marcha atrás, ¿puede hacerlo?",
+  "opciones": [
+   "Sí, siempre que no supere los 15 metros y no invada un cruce.",
+   "Sí, sin límite de distancia.",
+   "No, está prohibido en cualquier circunstancia."
+  ],
+  "correcta": 0,
+  "explicacion": "La marcha atrás como maniobra complementaria de estacionamiento está permitida con limitaciones claras de distancia y espacio. Art. 80 RGC."
+ },
+ {
+  "id": "T07-023",
+  "tipo": "mcq",
+  "pregunta": "Circula por una carretera y observa una curva sin visibilidad, ¿puede realizar un cambio de sentido?",
+  "opciones": [
+   "Sí, si utiliza los intermitentes.",
+   "No, el cambio de sentido está prohibido por falta de visibilidad.",
+   "Solo si no vienen vehículos."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición de cambio de sentido en curvas sin visibilidad busca evitar colisiones frontales o alcances inesperados. Art. 78 RGC."
+ },
+ {
+  "id": "T07-024",
+  "tipo": "mcq",
+  "pregunta": "Al aproximarse a un puente móvil, se enciende una luz roja intermitente, ¿qué significa?",
+  "opciones": [
+   "Puede pasar con precaución.",
+   "Indica que la vía está cerrada y debe detenerse.",
+   "Es una advertencia pero no obliga a detenerse."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz roja, ya sea fija o intermitente, en pasos a nivel o puentes móviles implica la obligación de detenerse por completo. Art. 95 RGC."
+ },
+ {
+  "id": "T07-025",
+  "tipo": "mcq",
+  "pregunta": "Está en una vía sin salida donde no es posible marchar hacia adelante, ¿cuántos metros puede retroceder?",
+  "opciones": [
+   "Máximo 15 metros.",
+   "La distancia mínima indispensable sin límite de metros.",
+   "50 metros."
+  ],
+  "correcta": 1,
+  "explicacion": "Cuando no hay alternativa para seguir adelante o cambiar el sentido, la ley permite retroceder lo necesario para salir. Art. 81 RGC."
+ },
+ {
+  "id": "T07-026",
+  "tipo": "mcq",
+  "pregunta": "Para realizar un cambio de sentido, ¿es obligatorio advertirlo?",
+  "opciones": [
+   "No, es una maniobra libre.",
+   "Sí, debe advertirse la maniobra con antelación.",
+   "Solo si hay vehículos detrás."
+  ],
+  "correcta": 1,
+  "explicacion": "Cualquier maniobra que implique un cambio en la marcha debe ser advertida a los demás usuarios para evitar accidentes. Art. 74 RGC."
+ },
+ {
+  "id": "T07-027",
+  "tipo": "mcq",
+  "pregunta": "Circula con un turismo por un túnel, ¿qué tiempo mínimo de separación debe mantener?",
+  "opciones": [
+   "2 segundos.",
+   "4 segundos.",
+   "6 segundos."
+  ],
+  "correcta": 1,
+  "explicacion": "La normativa establece una separación de 100 metros o 4 segundos para turismos en túneles. Art. 96 RGC."
+ },
+ {
+  "id": "T07-028",
+  "tipo": "mcq",
+  "pregunta": "El cambio de sentido está prohibido en pasos inferiores, ¿es correcto?",
+  "opciones": [
+   "Sí, es correcto.",
+   "No, solo en túneles.",
+   "Sí, pero solo en los pasos inferiores sin iluminación."
+  ],
+  "correcta": 0,
+  "explicacion": "La prohibición de cambio de sentido incluye los pasos inferiores, independientemente de sus condiciones de iluminación. Art. 78 RGC."
+ },
+ {
+  "id": "T07-029",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si realiza un cambio de dirección sin situarse correctamente?",
+  "opciones": [
+   "No ocurre nada.",
+   "Comete una infracción por no seguir la norma de colocación.",
+   "Está permitido siempre que no se bloquee el tráfico."
+  ],
+  "correcta": 1,
+  "explicacion": "La colocación en la calzada antes de realizar un giro es obligatoria para garantizar la seguridad y fluidez. Art. 74 RGC."
+ },
+ {
+  "id": "T07-030",
+  "tipo": "mcq",
+  "pregunta": "Ante la luz roja en un paso a nivel, ¿debe esperar a que se apague por completo?",
+  "opciones": [
+   "Sí, solo cuando la luz se apague puede continuar.",
+   "No, puede cruzar tan pronto pase el tren.",
+   "Sí, o bien que las barreras se levanten."
+  ],
+  "correcta": 2,
+  "explicacion": "Se debe esperar hasta que la señalización luminosa deje de actuar o las barreras permitan el paso seguro. Art. 95 RGC."
+ },
+ {
+  "id": "T07-031",
+  "tipo": "mcq",
+  "pregunta": "En una vía sin salida, la distancia máxima de marcha atrás es:",
+  "opciones": [
+   "15 metros.",
+   "25 metros.",
+   "No hay límite de metros."
+  ],
+  "correcta": 2,
+  "explicacion": "En vías sin salida, al ser una situación excepcional, se permite la marcha atrás sin la limitación de los 15 metros. Art. 81 RGC."
+ },
+ {
+  "id": "T07-032",
+  "tipo": "mcq",
+  "pregunta": "Un cambio de sentido es:",
+  "opciones": [
+   "Girar a la derecha.",
+   "Girar a la izquierda en un cruce.",
+   "Dar media vuelta para circular en sentido contrario."
+  ],
+  "correcta": 2,
+  "explicacion": "El cambio de sentido implica retomar la dirección opuesta por la misma vía."
+ },
+ {
+  "id": "T07-033",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo entra en una calle sin salida, ¿puede circular marcha atrás más de 15 metros?",
+  "opciones": [
+   "No, la limitación de 15 metros es siempre obligatoria.",
+   "Sí, la limitación de 15 metros solo es para maniobras complementarias.",
+   "Solo si el vehículo tiene cámara trasera."
+  ],
+  "correcta": 1,
+  "explicacion": "Es una trampa común: el límite de 15 metros solo aplica a maniobras complementarias (parada, estacionamiento). En vías sin salida, el límite no aplica. Art. 80-81 RGC."
+ },
+ {
+  "id": "T07-034",
+  "tipo": "mcq",
+  "pregunta": "En una detención superior a dos minutos dentro de un túnel, ¿qué debe hacer?",
+  "opciones": [
+   "Mantener el motor encendido.",
+   "Apagar el motor.",
+   "Mantener el motor encendido y las luces de posición."
+  ],
+  "correcta": 1,
+  "explicacion": "En caso de detención prolongada en túneles (más de 2 min), es obligatorio apagar el motor para reducir la contaminación y riesgos. Art. 115 RGC."
+ },
+ {
+  "id": "T07-035",
+  "tipo": "mcq",
+  "pregunta": "¿En qué lugar está prohibido realizar un cambio de sentido?",
+  "opciones": [
+   "En un cruce regulado por señales.",
+   "En cualquier tipo de vía urbana.",
+   "En túneles, pasos inferiores y pasos a nivel."
+  ],
+  "correcta": 2,
+  "explicacion": "Los lugares cerrados o con baja visibilidad y riesgo elevado, como túneles y pasos a nivel, tienen prohibida esta maniobra. Art. 78 RGC."
+ },
+ {
+  "id": "T07-036",
+  "tipo": "mcq",
+  "pregunta": "Circula por un túnel con un vehículo pesado, ¿cuál es la distancia de seguridad obligatoria?",
+  "opciones": [
+   "100 metros o 4 segundos.",
+   "150 metros o 6 segundos.",
+   "120 metros."
+  ],
+  "correcta": 1,
+  "explicacion": "Distinción clara entre turismos (100m/4s) y vehículos pesados (150m/6s) en el interior de un túnel. Art. 96 RGC."
+ },
+ {
+  "id": "T07-037",
+  "tipo": "mcq",
+  "pregunta": "¿Está permitida la marcha atrás en una autopista para volver a una salida no tomada?",
+  "opciones": [
+   "Sí, si se usa el arcén.",
+   "No, nunca.",
+   "Sí, si no existe peligro inmediato."
+  ],
+  "correcta": 1,
+  "explicacion": "La prohibición es total y absoluta en autopistas y autovías. Art. 81 RGC."
+ },
+ {
+  "id": "T07-038",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál de estas afirmaciones sobre el cambio de sentido es CORRECTA?",
+  "opciones": [
+   "Se puede realizar en cualquier curva con visibilidad suficiente.",
+   "Está prohibido en curvas y cambios de rasante sin visibilidad.",
+   "Solo está prohibido si hay una señal de prohibición expresa."
+  ],
+  "correcta": 1,
+  "explicacion": "Además de la señalización, la norma prohíbe esta maniobra en puntos de visibilidad reducida como curvas sin visibilidad. Art. 78 RGC."
+ },
+ {
+  "id": "T07-039",
+  "tipo": "mcq",
+  "pregunta": "Al hacer una maniobra complementaria de estacionamiento marcha atrás, ¿qué límite de distancia aplica?",
+  "opciones": [
+   "No hay límite.",
+   "15 metros.",
+   "20 metros."
+  ],
+  "correcta": 1,
+  "explicacion": "El límite de 15 metros es una norma estricta para maniobras complementarias (estacionamiento, parada, incorporación). Art. 80 RGC."
+ },
+ {
+  "id": "T07-040",
+  "tipo": "mcq",
+  "pregunta": "Ante la luz roja de un puente móvil, ¿qué debe hacer?",
+  "opciones": [
+   "Detenerse por completo hasta que cambie la luz.",
+   "Continuar si el puente no parece estar abriéndose.",
+   "Disminuir la velocidad y pasar con cuidado."
+  ],
+  "correcta": 0,
+  "explicacion": "La señalización luminosa en pasos a nivel y puentes móviles es de obligado cumplimiento; la detención debe ser total. Art. 95 RGC."
+ },
+ {
+  "id": "T07-042",
+  "tipo": "mcq",
+  "pregunta": "En un túnel, si queda detenido, ¿es obligatorio apagar el motor?",
+  "opciones": [
+   "No, nunca.",
+   "Sí, si la detención es superior a dos minutos.",
+   "Solo si hay mucho humo."
+  ],
+  "correcta": 1,
+  "explicacion": "La norma busca prevenir la acumulación de gases tóxicos en espacios confinados como los túneles en paradas largas. Art. 115 RGC."
+ },
+ {
+  "id": "T07-043",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo entra en una vía sin salida, ¿puede circular marcha atrás?",
+  "opciones": [
+   "No, debe salir hacia adelante.",
+   "Sí, la distancia mínima indispensable.",
+   "Solo hasta 15 metros."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque la marcha atrás tiene límites generales, la excepción de 'vía sin salida' permite lo indispensable para salir. Art. 81 RGC."
+ },
+ {
+  "id": "T07-044",
+  "tipo": "mcq",
+  "pregunta": "¿Qué indica el cambio de sentido?",
+  "opciones": [
+   "Girar para entrar en otra calle.",
+   "Media vuelta para circular en sentido contrario.",
+   "Salir de una rotonda."
+  ],
+  "correcta": 1,
+  "explicacion": "Definición técnica precisa del cambio de sentido según el RGC."
+ },
+ {
+  "id": "T07-045",
+  "tipo": "mcq",
+  "pregunta": "¿Cuál es la distancia de seguridad para un turismo en un túnel?",
+  "opciones": [
+   "50 metros.",
+   "100 metros o 4 segundos.",
+   "150 metros."
+  ],
+  "correcta": 1,
+  "explicacion": "Norma técnica de seguridad en túneles para turismos. Art. 96 RGC."
+ },
+ {
+  "id": "T08-001",
+  "tipo": "cloze",
+  "pregunta": "La parada se define como la inmovilización de un vehículo durante un tiempo inferior a {{c1::dos minutos}}, sin que el conductor pueda abandonar el vehículo.",
+  "explicacion": "Según el RGC art. 90, la parada tiene un límite de tiempo de dos minutos y el conductor no puede abandonar el vehículo."
+ },
+ {
+  "id": "T08-002",
+  "tipo": "cloze",
+  "pregunta": "Se considera {{c1::estacionamiento}} a cualquier inmovilización que no sea ni parada ni detención, por tiempo de dos minutos o más, o si el conductor abandona el vehículo.",
+  "explicacion": "Si la inmovilización dura dos minutos o más, o se abandona el vehículo, se cataloga como estacionamiento (RGC art. 91)."
+ },
+ {
+  "id": "T08-003",
+  "tipo": "cloze",
+  "pregunta": "La {{c1::detención}} es una inmovilización involuntaria del vehículo por necesidades de la circulación, emergencia o cumplimiento de señales.",
+  "explicacion": "A diferencia de la parada o el estacionamiento, la detención no es una maniobra voluntaria del conductor (RGC art. 90)."
+ },
+ {
+  "id": "T08-004",
+  "tipo": "cloze",
+  "pregunta": "En vías interurbanas, las paradas o estacionamientos deben realizarse siempre fuera de la calzada y del arcén transitable, al lado {{c1::derecho}}.",
+  "explicacion": "RGC art. 92 establece que en vías interurbanas se debe buscar el lado derecho y fuera de calzada/arcén."
+ },
+ {
+  "id": "T08-005",
+  "tipo": "cloze",
+  "pregunta": "Está prohibido parar y estacionar en curvas y cambios de rasante {{c1::sin visibilidad}}.",
+  "explicacion": "RGC art. 94 prohíbe estas maniobras donde la visibilidad está reducida para evitar riesgos."
+ },
+ {
+  "id": "T08-006",
+  "tipo": "cloze",
+  "pregunta": "La norma prohíbe estacionar (pero permite parar) delante de {{c1::vados}} señalizados.",
+  "explicacion": "El estacionamiento bloquea el acceso, por lo que está prohibido, pero la parada rápida suele estar permitida (RGC art. 94)."
+ },
+ {
+  "id": "T08-007",
+  "tipo": "cloze",
+  "pregunta": "El estacionamiento sobre la {{c1::acera}} está prohibido como norma general, aunque se permita la parada.",
+  "explicacion": "RGC art. 94 especifica la prohibición de estacionar sobre aceras por ser zonas exclusivas para peatones."
+ },
+ {
+  "id": "T08-008",
+  "tipo": "cloze",
+  "pregunta": "En las zonas de carga y descarga, está prohibido estacionar fuera de {{c1::horario}}.",
+  "explicacion": "Fuera del horario establecido, estas zonas funcionan bajo reglas normales, pero durante el horario su función principal prima (RGC art. 94)."
+ },
+ {
+  "id": "T08-009",
+  "tipo": "mcq",
+  "pregunta": "¿Qué define la inmovilización involuntaria de un vehículo por necesidades de la circulación?",
+  "opciones": [
+   "Parada",
+   "Estacionamiento",
+   "Detención"
+  ],
+  "correcta": 2,
+  "explicacion": "La detención es obligatoria e involuntaria (circulación, emergencia, señales). RGC art. 90."
+ },
+ {
+  "id": "T08-010",
+  "tipo": "mcq",
+  "pregunta": "Un conductor inmoviliza su vehículo para bajar a un pasajero y tarda 90 segundos. ¿Qué maniobra ha realizado?",
+  "opciones": [
+   "Estacionamiento",
+   "Parada",
+   "Detención"
+  ],
+  "correcta": 1,
+  "explicacion": "Al ser inferior a dos minutos y no abandonar el vehículo, se considera parada (RGC art. 90)."
+ },
+ {
+  "id": "T08-011",
+  "tipo": "mcq",
+  "pregunta": "Para que una inmovilización sea considerada estacionamiento, ¿qué condición se debe cumplir?",
+  "opciones": [
+   "Que dure menos de dos minutos.",
+   "Que sea involuntaria por emergencia.",
+   "Que dure dos minutos o más."
+  ],
+  "correcta": 2,
+  "explicacion": "El RGC art. 91 establece el límite de dos minutos para diferenciar parada de estacionamiento."
+ },
+ {
+  "id": "T08-012",
+  "tipo": "mcq",
+  "pregunta": "¿En qué lugar está prohibido tanto parar como estacionar?",
+  "opciones": [
+   "En túneles.",
+   "En zona de carga y descarga.",
+   "Delante de un vado."
+  ],
+  "correcta": 0,
+  "explicacion": "El RGC art. 94 prohíbe explícitamente parar y estacionar en túneles por riesgo de seguridad."
+ },
+ {
+  "id": "T08-013",
+  "tipo": "mcq",
+  "pregunta": "¿Es posible estacionar en un paso de peatones?",
+  "opciones": [
+   "Sí, si es menos de 2 minutos.",
+   "No, está prohibido.",
+   "Sí, si no hay peatones pasando."
+  ],
+  "correcta": 1,
+  "explicacion": "RGC art. 94 prohíbe parar y estacionar en pasos de peatones."
+ },
+ {
+  "id": "T08-014",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si estaciona sobre un carril bici?",
+  "opciones": [
+   "Está permitido si es breve.",
+   "Está prohibido.",
+   "Solo está permitido fuera de hora punta."
+  ],
+  "correcta": 1,
+  "explicacion": "RGC art. 94 prohíbe estas maniobras en carriles bici para proteger a los ciclistas."
+ },
+ {
+  "id": "T08-015",
+  "tipo": "mcq",
+  "pregunta": "¿Está permitido parar en una zona señalizada como carril bus?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Solo si el vehículo es híbrido."
+  ],
+  "correcta": 1,
+  "explicacion": "El RGC art. 94 prohíbe tanto parada como estacionamiento en carriles reservados para el transporte público."
+ },
+ {
+  "id": "T08-016",
+  "tipo": "mcq",
+  "pregunta": "En una vía interurbana, ¿dónde debe realizar la parada o estacionamiento?",
+  "opciones": [
+   "En el arcén, lado izquierdo.",
+   "Fuera de la calzada y arcén, lado derecho.",
+   "En la calzada, lado derecho."
+  ],
+  "correcta": 1,
+  "explicacion": "RGC art. 92 exige realizarlo fuera de la vía transitable (calzada y arcén) por el lado derecho."
+ },
+ {
+  "id": "T08-017",
+  "tipo": "mcq",
+  "pregunta": "Si abandona el vehículo por cualquier motivo, ¿qué maniobra se considera?",
+  "opciones": [
+   "Estacionamiento.",
+   "Parada.",
+   "Detención."
+  ],
+  "correcta": 0,
+  "explicacion": "Al abandonar el vehículo, la maniobra se convierte automáticamente en estacionamiento (RGC art. 91)."
+ },
+ {
+  "id": "T08-018",
+  "tipo": "mcq",
+  "pregunta": "¿Se permite estacionar delante de un vado señalizado?",
+  "opciones": [
+   "Sí, porque es zona pública.",
+   "No, solo está permitida la parada.",
+   "Sí, si el conductor permanece en el vehículo."
+  ],
+  "correcta": 1,
+  "explicacion": "Delante de vados, se prohíbe el estacionamiento, pero se suele permitir la parada (RGC art. 94)."
+ },
+ {
+  "id": "T08-019",
+  "tipo": "mcq",
+  "pregunta": "¿Está prohibido parar en pasos a nivel?",
+  "opciones": [
+   "No, si no hay trenes.",
+   "Sí, siempre.",
+   "Solo está prohibido estacionar."
+  ],
+  "correcta": 1,
+  "explicacion": "RGC art. 94 prohíbe tanto parada como estacionamiento en pasos a nivel por seguridad."
+ },
+ {
+  "id": "T08-020",
+  "tipo": "mcq",
+  "pregunta": "Como norma general, ¿dónde está prohibido estacionar?",
+  "opciones": [
+   "Sobre la acera.",
+   "En la calzada, si hay espacio.",
+   "En calles estrechas."
+  ],
+  "correcta": 0,
+  "explicacion": "El estacionamiento sobre la acera está prohibido (RGC art. 94)."
+ },
+ {
+  "id": "T08-021",
+  "tipo": "mcq",
+  "pregunta": "Un conductor se detiene ante un semáforo en rojo. ¿Es una parada?",
+  "opciones": [
+   "Sí, porque es voluntaria.",
+   "No, es una detención.",
+   "Sí, porque dura menos de dos minutos."
+  ],
+  "correcta": 1,
+  "explicacion": "La inmovilización por cumplimiento de señales es una detención, no una parada voluntaria (RGC art. 90)."
+ },
+ {
+  "id": "T08-022",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor se detiene en vía interurbana para leer un mapa, permaneciendo en el vehículo durante 1 minuto, ¿qué debe hacer?",
+  "opciones": [
+   "Hacerlo fuera de la calzada y arcén, lado derecho.",
+   "Puede hacerlo en el arcén.",
+   "Debe hacerlo en el lado izquierdo."
+  ],
+  "correcta": 0,
+  "explicacion": "Al ser parada en vía interurbana, debe realizarse fuera de la vía transitable por el lado derecho (RGC art. 92)."
+ },
+ {
+  "id": "T08-023",
+  "tipo": "mcq",
+  "pregunta": "Hay una señal de prohibido estacionar, ¿puede parar el vehículo?",
+  "opciones": [
+   "Sí, salvo que otra señal lo prohíba.",
+   "No, la prohibición incluye ambas.",
+   "Sí, pero solo por 30 segundos."
+  ],
+  "correcta": 0,
+  "explicacion": "La señal de prohibido estacionar solo prohíbe el estacionamiento, permite la parada."
+ },
+ {
+  "id": "T08-024",
+  "tipo": "mcq",
+  "pregunta": "En una curva sin visibilidad, ¿qué puede hacer?",
+  "opciones": [
+   "Estacionar, si no molesta.",
+   "Parar brevemente.",
+   "No puede ni parar ni estacionar."
+  ],
+  "correcta": 2,
+  "explicacion": "La falta de visibilidad en curvas prohíbe ambas maniobras por riesgo (RGC art. 94)."
+ },
+ {
+  "id": "T08-025",
+  "tipo": "mcq",
+  "pregunta": "Delante de un vado, ¿qué está permitido?",
+  "opciones": [
+   "Estacionar brevemente.",
+   "Parar el vehículo.",
+   "Nada."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque estacionar está prohibido, la parada suele permitirse delante de vados (RGC art. 94)."
+ },
+ {
+  "id": "T08-026",
+  "tipo": "mcq",
+  "pregunta": "En una zona de carga y descarga, ¿está permitido estacionar?",
+  "opciones": [
+   "Sí, durante el horario establecido.",
+   "No, está prohibido.",
+   "Sí, si es menos de 2 minutos."
+  ],
+  "correcta": 1,
+  "explicacion": "Las zonas de carga y descarga están reservadas para dichas operaciones; estacionar allí está prohibido (RGC art. 94)."
+ },
+ {
+  "id": "T08-027",
+  "tipo": "mcq",
+  "pregunta": "Si el vehículo se avería en una vía interurbana, ¿qué se considera?",
+  "opciones": [
+   "Parada.",
+   "Detención.",
+   "Estacionamiento."
+  ],
+  "correcta": 1,
+  "explicacion": "La emergencia (avería) provoca una detención involuntaria (RGC art. 90)."
+ },
+ {
+  "id": "T08-028",
+  "tipo": "mcq",
+  "pregunta": "En un túnel, ¿puede parar?",
+  "opciones": [
+   "Sí, si dura menos de 2 minutos.",
+   "No.",
+   "Sí, si hay emergencia."
+  ],
+  "correcta": 1,
+  "explicacion": "En túneles está prohibido parar y estacionar por la alta peligrosidad (RGC art. 94)."
+ },
+ {
+  "id": "T08-029",
+  "tipo": "mcq",
+  "pregunta": "Si estaciona sobre una acera, ¿es sancionable?",
+  "opciones": [
+   "No, si no hay peatones.",
+   "Sí, siempre.",
+   "Solo si supera el tiempo de parada."
+  ],
+  "correcta": 1,
+  "explicacion": "El estacionamiento sobre la acera es una infracción grave (RGC art. 94)."
+ },
+ {
+  "id": "T08-030",
+  "tipo": "mcq",
+  "pregunta": "¿Qué está prohibido en pasos a nivel?",
+  "opciones": [
+   "Solo estacionar.",
+   "Solo parar.",
+   "Tanto parar como estacionar."
+  ],
+  "correcta": 2,
+  "explicacion": "RGC art. 94 prohíbe ambas maniobras en pasos a nivel."
+ },
+ {
+  "id": "T08-031",
+  "tipo": "mcq",
+  "pregunta": "Un conductor baja a comprar el periódico y tarda 1 minuto. ¿Qué maniobra ha realizado?",
+  "opciones": [
+   "Parada.",
+   "Detención.",
+   "Estacionamiento."
+  ],
+  "correcta": 2,
+  "explicacion": "Aunque tardó menos de dos minutos, al abandonar el vehículo se convierte en estacionamiento (RGC art. 91)."
+ },
+ {
+  "id": "T08-032",
+  "tipo": "mcq",
+  "pregunta": "En poblado y doble sentido, ¿puede parar en el lado izquierdo de la calzada?",
+  "opciones": [
+   "Sí, si no hay señales que lo prohíban.",
+   "No, solo en el derecho.",
+   "Sí, si el sentido es único."
+  ],
+  "correcta": 1,
+  "explicacion": "En vías de doble sentido en poblado, la parada debe hacerse en el lado derecho para no obstaculizar el sentido contrario."
+ },
+ {
+  "id": "T08-033",
+  "tipo": "mcq",
+  "pregunta": "Está en un carril bus y se detiene porque hay una retención. ¿Es sancionable?",
+  "opciones": [
+   "Sí, por usar carril reservado.",
+   "No, es una detención.",
+   "Sí, debería haber cambiado de carril."
+  ],
+  "correcta": 1,
+  "explicacion": "La detención por necesidades de la circulación no es una maniobra voluntaria, por tanto, no es sancionable (RGC art. 90)."
+ },
+ {
+  "id": "T08-034",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo estaciona en doble fila, ¿qué está haciendo?",
+  "opciones": [
+   "Estacionando.",
+   "Parando.",
+   "Deteniéndose."
+  ],
+  "correcta": 0,
+  "explicacion": "El estacionamiento en doble fila está prohibido y se considera estacionamiento independientemente del tiempo si el conductor abandona el vehículo o no es parada."
+ },
+ {
+  "id": "T08-035",
+  "tipo": "mcq",
+  "pregunta": "Si una inmovilización dura 120 segundos, ¿se considera parada?",
+  "opciones": [
+   "Sí.",
+   "No.",
+   "Depende si hay pasajeros."
+  ],
+  "correcta": 1,
+  "explicacion": "La definición es 'inferior a dos minutos'. 120 segundos son exactamente dos minutos, por lo que es estacionamiento (RGC art. 90, 91)."
+ },
+ {
+  "id": "T08-036",
+  "tipo": "mcq",
+  "pregunta": "En un cambio de rasante, ¿puede realizar una parada?",
+  "opciones": [
+   "Sí, si es breve.",
+   "No, solo si hay visibilidad.",
+   "No, está prohibido."
+  ],
+  "correcta": 2,
+  "explicacion": "Si el cambio de rasante no tiene visibilidad, está prohibido tanto parar como estacionar (RGC art. 94)."
+ },
+ {
+  "id": "T08-037",
+  "tipo": "mcq",
+  "pregunta": "¿Puede estacionar delante de un vado si es propietario del mismo?",
+  "opciones": [
+   "No, está prohibido.",
+   "Sí, si tiene la placa oficial.",
+   "Sí, es su propiedad."
+  ],
+  "correcta": 0,
+  "explicacion": "La prohibición de estacionar ante un vado señalizado es general, sea o no propietario."
+ },
+ {
+  "id": "T08-038",
+  "tipo": "mcq",
+  "pregunta": "Si estaciona en un arcén transitable en vía interurbana, ¿qué ocurre?",
+  "opciones": [
+   "Es correcto.",
+   "Es incorrecto, debe estar fuera de arcén.",
+   "Solo es correcto si es de día."
+  ],
+  "correcta": 1,
+  "explicacion": "El RGC art. 92 especifica que la parada/estacionamiento debe ser fuera de la calzada y del arcén transitable."
+ },
+ {
+  "id": "T08-039",
+  "tipo": "mcq",
+  "pregunta": "¿Puede parar delante de una señal de prohibido estacionar?",
+  "opciones": [
+   "No.",
+   "Sí.",
+   "Depende de la vía."
+  ],
+  "correcta": 1,
+  "explicacion": "La señal de prohibido estacionar solo prohíbe el estacionamiento, permite la parada."
+ },
+ {
+  "id": "T08-040",
+  "tipo": "mcq",
+  "pregunta": "¿Está permitido el estacionamiento en un carril bici?",
+  "opciones": [
+   "No.",
+   "Sí, brevemente.",
+   "Sí, si es de sentido único."
+  ],
+  "correcta": 0,
+  "explicacion": "La prohibición de estacionar en carriles bici es absoluta para proteger a los ciclistas (RGC art. 94)."
+ },
+ {
+  "id": "T08-041",
+  "tipo": "mcq",
+  "pregunta": "La señal de 'prohibido parar y estacionar'...",
+  "opciones": [
+   "Es igual que la de 'prohibido estacionar'.",
+   "Prohíbe ambas.",
+   "Permite la carga y descarga."
+  ],
+  "correcta": 1,
+  "explicacion": "Esta señal prohíbe explícitamente ambas maniobras (RGC art. 94)."
+ },
+ {
+  "id": "T08-042",
+  "tipo": "mcq",
+  "pregunta": "Una inmovilización por avería es...",
+  "opciones": [
+   "Parada.",
+   "Detención.",
+   "Estacionamiento."
+  ],
+  "correcta": 1,
+  "explicacion": "Cualquier inmovilización involuntaria (avería) es una detención, no es voluntaria del conductor."
+ },
+ {
+  "id": "T08-043",
+  "tipo": "mcq",
+  "pregunta": "¿Qué ocurre si estaciona sobre la acera habiendo espacio?",
+  "opciones": [
+   "No pasa nada.",
+   "Es infracción grave.",
+   "Es infracción leve."
+  ],
+  "correcta": 1,
+  "explicacion": "El RGC prohíbe el estacionamiento en aceras por ser zona peatonal (RGC art. 94)."
+ },
+ {
+  "id": "T08-044",
+  "tipo": "mcq",
+  "pregunta": "Si un conductor abandona el vehículo por 30 segundos, ¿es parada?",
+  "opciones": [
+   "Sí.",
+   "No, es estacionamiento.",
+   "No, es detención."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque sea menos de dos minutos, el abandono del vehículo convierte la parada en estacionamiento (RGC art. 91)."
+ },
+ {
+  "id": "T08-045",
+  "tipo": "mcq",
+  "pregunta": "En un túnel con atasco, ¿es sancionable la inmovilización?",
+  "opciones": [
+   "Sí, es un túnel.",
+   "No, es detención.",
+   "Sí, debe salir del túnel."
+  ],
+  "correcta": 1,
+  "explicacion": "La detención por necesidades de la circulación es obligatoria e involuntaria, por tanto no es sancionable (RGC art. 90)."
+ },
+ {
+  "id": "T09-001",
+  "tipo": "cloze",
+  "pregunta": "Las luces de posición deben encenderse siempre que se usen las de cruce, carretera o {{c1::antiniebla}}.",
+  "explicacion": "Es obligatorio que la luz de posición esté encendida al utilizar cualquier otra luz principal o antiniebla."
+ },
+ {
+  "id": "T09-002",
+  "tipo": "cloze",
+  "pregunta": "La luz de cruce, o de corto alcance, es obligatoria de noche, en túneles, carriles especiales y con {{c1::visibilidad reducida}}.",
+  "explicacion": "Estas son las condiciones fundamentales donde se exige la luz de cruce según el RGC."
+ },
+ {
+  "id": "T09-003",
+  "tipo": "cloze",
+  "pregunta": "La luz de carretera, o de largo alcance, es obligatoria en vías interurbanas insuficientemente iluminadas circulando a más de {{c1::40}} km/h.",
+  "explicacion": "El límite de velocidad establecido para el uso obligatorio de la luz de carretera es superior a 40 km/h."
+ },
+ {
+  "id": "T09-004",
+  "tipo": "cloze",
+  "pregunta": "La luz antiniebla trasera es obligatoria únicamente cuando las condiciones meteorológicas sean especialmente {{c1::desfavorables}}.",
+  "explicacion": "El uso de la antiniebla trasera está restringido a condiciones de visibilidad muy limitadas."
+ },
+ {
+  "id": "T09-005",
+  "tipo": "cloze",
+  "pregunta": "Las advertencias acústicas están prohibidas en poblado, salvo para {{c1::evitar un accidente}}.",
+  "explicacion": "El uso del claxon en poblado es excepcional y restringido por el RGC art. 109."
+ },
+ {
+  "id": "T09-006",
+  "tipo": "cloze",
+  "pregunta": "Las advertencias ópticas mediante {{c1::ráfagas}} pueden usarse tanto en poblado como fuera de él para evitar accidentes o anunciar servicios urgentes.",
+  "explicacion": "El uso de señales luminosas (ráfagas) es más flexible que el de las acústicas."
+ },
+ {
+  "id": "T09-007",
+  "tipo": "cloze",
+  "pregunta": "Al estacionar en vías interurbanas sin {{c1::arcén}}, es obligatorio dejar encendidas las luces de posición.",
+  "explicacion": "Esta medida garantiza que el vehículo sea visible para otros conductores en condiciones de riesgo."
+ },
+ {
+  "id": "T09-008",
+  "tipo": "cloze",
+  "pregunta": "La luz antiniebla delantera es de uso {{c1::opcional}} en situaciones de niebla, lluvia intensa, nevada o nubes de humo o polvo.",
+  "explicacion": "A diferencia de la trasera, la delantera no es obligatoria, sino facultativa bajo esas condiciones."
+ },
+ {
+  "id": "T09-009",
+  "tipo": "cloze",
+  "pregunta": "Fuera de poblado, las advertencias acústicas están permitidas para advertir el {{c1::adelantamiento}}.",
+  "explicacion": "Es el único caso permitido de uso del claxon fuera de poblado además de evitar accidentes."
+ },
+ {
+  "id": "T09-010",
+  "tipo": "mcq",
+  "pregunta": "Como norma general, ¿qué luces debe encender si circula por una vía interurbana insuficientemente iluminada a más de 40 km/h?",
+  "opciones": [
+   "Solo luces de cruce.",
+   "Luces de carretera.",
+   "Luces de posición solamente."
+  ],
+  "correcta": 1,
+  "explicacion": "Es obligatorio usar la luz de carretera (largo alcance) al superar los 40 km/h en vías interurbanas insuficientemente iluminadas."
+ },
+ {
+  "id": "T09-011",
+  "tipo": "mcq",
+  "pregunta": "¿Qué luz es obligatoria utilizar al circular por un túnel?",
+  "opciones": [
+   "Luz de carretera.",
+   "Luz de cruce.",
+   "Luz de posición solamente."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz de cruce es obligatoria en todos los túneles según el RGC."
+ },
+ {
+  "id": "T09-012",
+  "tipo": "mcq",
+  "pregunta": "¿Es obligatorio el uso de la luz antiniebla trasera con lluvia débil?",
+  "opciones": [
+   "Sí, siempre que llueva.",
+   "No, solo cuando las condiciones son especialmente desfavorables.",
+   "Solo si se circula por autopista."
+  ],
+  "correcta": 1,
+  "explicacion": "La antiniebla trasera es solo para condiciones especialmente desfavorables; usarla con lluvia débil deslumbra."
+ },
+ {
+  "id": "T09-013",
+  "tipo": "mcq",
+  "pregunta": "¿Está permitido el uso del claxon en poblado para evitar un accidente?",
+  "opciones": [
+   "Sí.",
+   "No, nunca.",
+   "Solo si es de noche."
+  ],
+  "correcta": 0,
+  "explicacion": "El uso del claxon en poblado está prohibido, excepto para evitar un accidente."
+ },
+ {
+  "id": "T09-014",
+  "tipo": "mcq",
+  "pregunta": "Al encender la luz de carretera, ¿qué otra luz debe llevar encendida obligatoriamente?",
+  "opciones": [
+   "Luz de cruce.",
+   "Luz de posición.",
+   "Ninguna otra es obligatoria."
+  ],
+  "correcta": 1,
+  "explicacion": "Las luces de posición deben estar encendidas siempre que se utilicen las de carretera."
+ },
+ {
+  "id": "T09-015",
+  "tipo": "mcq",
+  "pregunta": "¿Están permitidas las señales ópticas (ráfagas) en poblado?",
+  "opciones": [
+   "No, solo fuera de poblado.",
+   "Sí, para evitar accidentes o anunciar servicios urgentes.",
+   "Solo si es para saludar."
+  ],
+  "correcta": 1,
+  "explicacion": "Las advertencias ópticas pueden utilizarse en poblado y fuera de él para los fines reglamentarios."
+ },
+ {
+  "id": "T09-016",
+  "tipo": "mcq",
+  "pregunta": "¿Cuándo es obligatorio encender la luz antiniebla trasera?",
+  "opciones": [
+   "Cuando hay niebla ligera.",
+   "Solo con lluvia intensa, fuerte nevada o niebla espesa.",
+   "Siempre que se encienda la luz de cruce."
+  ],
+  "correcta": 1,
+  "explicacion": "La norma especifica condiciones especialmente desfavorables para el uso de la antiniebla trasera."
+ },
+ {
+  "id": "T09-017",
+  "tipo": "mcq",
+  "pregunta": "¿Puede usar luz de carretera en vías urbanas?",
+  "opciones": [
+   "Sí, si no hay peatones.",
+   "No, está prohibido.",
+   "Sí, si la calle es muy estrecha."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso de luz de carretera en vías urbanas está terminantemente prohibido."
+ },
+ {
+  "id": "T09-018",
+  "tipo": "mcq",
+  "pregunta": "¿Es obligatorio el uso de la luz de cruce con visibilidad reducida?",
+  "opciones": [
+   "Sí.",
+   "No, es opcional.",
+   "Solo si es de noche."
+  ],
+  "correcta": 0,
+  "explicacion": "Con visibilidad reducida, la luz de cruce es obligatoria independientemente de la hora del día."
+ },
+ {
+  "id": "T09-019",
+  "tipo": "mcq",
+  "pregunta": "¿Está permitido el uso de advertencias acústicas fuera de poblado para advertir un adelantamiento?",
+  "opciones": [
+   "Sí.",
+   "No, solo para evitar accidentes.",
+   "Solo si se toca el claxon brevemente."
+  ],
+  "correcta": 0,
+  "explicacion": "Fuera de poblado, el uso de advertencias acústicas está permitido para avisar de la intención de adelantar."
+ },
+ {
+  "id": "T09-020",
+  "tipo": "mcq",
+  "pregunta": "¿Es obligatoria la luz antiniebla delantera?",
+  "opciones": [
+   "Sí, siempre.",
+   "No, es opcional.",
+   "Solo si el vehículo tiene más de dos años."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz antiniebla delantera es facultativa, no obligatoria."
+ },
+ {
+  "id": "T09-021",
+  "tipo": "mcq",
+  "pregunta": "¿Qué luz debe dejar encendida al estacionar en una vía interurbana sin arcén?",
+  "opciones": [
+   "Luces de carretera.",
+   "Luces de posición.",
+   "Luces de cruce."
+  ],
+  "correcta": 1,
+  "explicacion": "Las luces de posición son obligatorias al estacionar en vías interurbanas sin arcén."
+ },
+ {
+  "id": "T09-022",
+  "tipo": "mcq",
+  "pregunta": "¿Se pueden usar ráfagas para avisar de la presencia de la Guardia Civil?",
+  "opciones": [
+   "Sí.",
+   "No, el uso debe ser para evitar peligro o servicio urgente.",
+   "Solo si es un agente de tráfico."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso de señales ópticas está estrictamente limitado a motivos de seguridad o servicios urgentes."
+ },
+ {
+  "id": "T09-023",
+  "tipo": "mcq",
+  "pregunta": "Circulando por una vía interurbana a 50 km/h, ¿es obligatorio el uso de luz de carretera?",
+  "opciones": [
+   "No, solo si se circula a más de 40 km/h.",
+   "Sí, si la vía está insuficientemente iluminada.",
+   "Solo si hay niebla."
+  ],
+  "correcta": 1,
+  "explicacion": "A más de 40 km/h en vía interurbana insuficientemente iluminada, la luz de carretera es obligatoria."
+ },
+ {
+  "id": "T09-024",
+  "tipo": "mcq",
+  "pregunta": "Un conductor circula con lluvia intensa y tiene encendida la luz antiniebla trasera; ¿actúa correctamente?",
+  "opciones": [
+   "Sí, las condiciones son especialmente desfavorables.",
+   "No, debe usar la delantera.",
+   "No, está prohibido su uso con lluvia."
+  ],
+  "correcta": 0,
+  "explicacion": "Con lluvia intensa, el uso de la antiniebla trasera es obligatorio y correcto."
+ },
+ {
+  "id": "T09-025",
+  "tipo": "mcq",
+  "pregunta": "Fuera de poblado, ¿puede usar el claxon para avisar a un conductor que le precede y se ha quedado dormido en un semáforo?",
+  "opciones": [
+   "Sí.",
+   "No, solo para adelantar o evitar peligro.",
+   "Solo si es de día."
+  ],
+  "correcta": 1,
+  "explicacion": "El claxon tiene usos reglamentados muy específicos; avisar por distracción no es uno de ellos."
+ },
+ {
+  "id": "T09-026",
+  "tipo": "mcq",
+  "pregunta": "¿Debe usar la luz de cruce si circula por una vía iluminada de noche?",
+  "opciones": [
+   "No es obligatorio.",
+   "Sí, es obligatorio de noche en todas las vías.",
+   "Solo si no hay otros vehículos."
+  ],
+  "correcta": 1,
+  "explicacion": "De noche, la luz de cruce es obligatoria en todas las vías, estén iluminadas o no."
+ },
+ {
+  "id": "T09-027",
+  "tipo": "mcq",
+  "pregunta": "Usa la luz antiniebla trasera con lluvia débil, ¿está cometiendo una infracción?",
+  "opciones": [
+   "No, es aconsejable.",
+   "Sí, puede deslumbrar a los conductores que circulan detrás.",
+   "Solo si se circula a más de 80 km/h."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso inapropiado de la luz antiniebla trasera es sancionable por deslumbrar a los demás."
+ },
+ {
+  "id": "T09-028",
+  "tipo": "mcq",
+  "pregunta": "¿Cuándo debe cambiar la luz de carretera a la de cruce?",
+  "opciones": [
+   "Cuando la vía está iluminada.",
+   "Cuando pueda deslumbrar a otros usuarios.",
+   "Al entrar en una autovía."
+  ],
+  "correcta": 1,
+  "explicacion": "Es obligatorio reducir el alcance de las luces para evitar el deslumbramiento de cualquier usuario."
+ },
+ {
+  "id": "T09-029",
+  "tipo": "mcq",
+  "pregunta": "En poblado, ¿puede usar advertencias acústicas para avisar a un peatón que cruza imprudentemente?",
+  "opciones": [
+   "Sí, para evitar un accidente.",
+   "No, solo ráfagas.",
+   "Solo si es un peatón de edad avanzada."
+  ],
+  "correcta": 0,
+  "explicacion": "Evitar un accidente es la única excepción para usar el claxon en poblado."
+ },
+ {
+  "id": "T09-030",
+  "tipo": "mcq",
+  "pregunta": "Si circula con luz de carretera y se aproxima un vehículo en sentido contrario, ¿qué debe hacer?",
+  "opciones": [
+   "Mantener la luz de carretera.",
+   "Cambiar a luz de cruce para evitar deslumbramientos.",
+   "Encender las luces de emergencia."
+  ],
+  "correcta": 1,
+  "explicacion": "Para evitar el deslumbramiento, es imperativo cambiar a luz de cruce."
+ },
+ {
+  "id": "T09-031",
+  "tipo": "mcq",
+  "pregunta": "Con niebla espesa, ¿es obligatorio el uso de luz antiniebla delantera?",
+  "opciones": [
+   "Sí.",
+   "No, es opcional.",
+   "Solo si no se tiene antiniebla trasera."
+  ],
+  "correcta": 1,
+  "explicacion": "La antiniebla delantera siempre es opcional; la obligatoriedad se refiere a la trasera bajo ciertas condiciones."
+ },
+ {
+  "id": "T09-032",
+  "tipo": "mcq",
+  "pregunta": "¿Están permitidas las advertencias acústicas fuera de poblado para anunciar un servicio urgente?",
+  "opciones": [
+   "Sí.",
+   "No, solo ráfagas.",
+   "Solo si el vehículo lleva luces rotativas."
+  ],
+  "correcta": 0,
+  "explicacion": "Aunque las ráfagas son comunes, el uso acústico también está permitido para anunciar servicios urgentes fuera de poblado."
+ },
+ {
+  "id": "T09-033",
+  "tipo": "mcq",
+  "pregunta": "Si estaciona un vehículo de noche en una vía urbana iluminada, ¿es obligatorio dejar las luces de posición?",
+  "opciones": [
+   "Sí.",
+   "No, si la vía está suficientemente iluminada.",
+   "Solo si es un vehículo pesado."
+  ],
+  "correcta": 1,
+  "explicacion": "Si la vía urbana está suficientemente iluminada, no es obligatorio dejar las luces de posición."
+ },
+ {
+  "id": "T09-034",
+  "tipo": "mcq",
+  "pregunta": "¿Qué alumbrado debe encender si entra en un túnel de día?",
+  "opciones": [
+   "Luz de posición.",
+   "Luz de cruce.",
+   "Luz de carretera."
+  ],
+  "correcta": 1,
+  "explicacion": "La luz de cruce es obligatoria en todos los túneles, con independencia de la iluminación."
+ },
+ {
+  "id": "T09-035",
+  "tipo": "mcq",
+  "pregunta": "Circula por una vía interurbana a 50 km/h y hay una señal de 'vía insuficientemente iluminada'. ¿Qué luces debe usar?",
+  "opciones": [
+   "Luz de posición y de cruce.",
+   "Luz de posición y de carretera.",
+   "Solo luz de cruce."
+  ],
+  "correcta": 1,
+  "explicacion": "A más de 40 km/h en vía insuficientemente iluminada, es obligatorio el uso de luz de carretera."
+ },
+ {
+  "id": "T09-036",
+  "tipo": "mcq",
+  "pregunta": "Un conductor usa la luz antiniebla trasera porque hay niebla, pero esta es muy poco densa. ¿Qué puede suceder?",
+  "opciones": [
+   "Que sea sancionado por uso inapropiado al deslumbrar.",
+   "Que es la forma correcta de conducir con niebla.",
+   "Que el vehículo consuma más combustible innecesariamente."
+  ],
+  "correcta": 0,
+  "explicacion": "El uso con niebla no espesa es sancionable por riesgo de deslumbramiento a los demás conductores."
+ },
+ {
+  "id": "T09-037",
+  "tipo": "mcq",
+  "pregunta": "En una vía urbana, ¿puede encender la luz de carretera para ver mejor un bache?",
+  "opciones": [
+   "Sí, si no hay nadie más en la vía.",
+   "No, bajo ninguna circunstancia.",
+   "Sí, si la vía está mal iluminada."
+  ],
+  "correcta": 1,
+  "explicacion": "Está terminantemente prohibido el uso de la luz de carretera en vías urbanas."
+ },
+ {
+  "id": "T09-038",
+  "tipo": "mcq",
+  "pregunta": "Circula fuera de poblado y quiere adelantar, pero el vehículo de delante no se mueve. ¿Puede usar el claxon?",
+  "opciones": [
+   "Sí, para avisar del adelantamiento.",
+   "No, solo si es una emergencia.",
+   "Sí, si el vehículo de delante no ha dado el intermitente."
+  ],
+  "correcta": 0,
+  "explicacion": "Fuera de poblado, el adelantamiento es uno de los pocos usos reglamentados del claxon."
+ },
+ {
+  "id": "T09-039",
+  "tipo": "mcq",
+  "pregunta": "Al circular de noche, ¿está permitido usar solo la luz de posición?",
+  "opciones": [
+   "Sí, si la vía es segura.",
+   "No, debe usar al menos la de cruce.",
+   "Solo en vías urbanas muy lentas."
+  ],
+  "correcta": 1,
+  "explicacion": "De noche, la luz de cruce es obligatoria siempre; solo la de posición es insuficiente."
+ },
+ {
+  "id": "T09-040",
+  "tipo": "mcq",
+  "pregunta": "Un conductor circula con lluvia fuerte y no usa la antiniebla trasera; ¿es correcto?",
+  "opciones": [
+   "Sí, él ve bien.",
+   "No, es obligatorio cuando la lluvia es intensa.",
+   "No, debería usar solo la delantera."
+  ],
+  "correcta": 1,
+  "explicacion": "Con lluvia intensa, el uso de la luz antiniebla trasera es obligatorio para mejorar la visibilidad del propio vehículo."
+ },
+ {
+  "id": "T09-041",
+  "tipo": "mcq",
+  "pregunta": "En una calle estrecha y sin iluminación, ¿está permitido el uso de advertencias acústicas?",
+  "opciones": [
+   "Sí, para ver las curvas.",
+   "No, salvo para evitar accidentes.",
+   "Sí, si es para avisar de la presencia."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso del claxon en poblado sigue las mismas reglas aunque la calle sea estrecha o no tenga luz."
+ },
+ {
+  "id": "T09-042",
+  "tipo": "mcq",
+  "pregunta": "Si un vehículo circula con luz de carretera y usted se siente deslumbrado, ¿qué debe hacer?",
+  "opciones": [
+   "Poner las largas usted también.",
+   "Reducir la velocidad y desviar la mirada.",
+   "Frenar bruscamente."
+  ],
+  "correcta": 1,
+  "explicacion": "Es la maniobra de seguridad correcta para evitar perder el control ante un deslumbramiento."
+ },
+ {
+  "id": "T09-043",
+  "tipo": "mcq",
+  "pregunta": "Está circulando con niebla y tiene encendida la luz antiniebla trasera. ¿Debe apagarla cuando la niebla sea menos espesa?",
+  "opciones": [
+   "No, ya puede mantenerla encendida.",
+   "Sí, para no deslumbrar a los demás.",
+   "Solo si se lo pide otro conductor."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso debe ajustarse a la severidad de la situación; al mejorar la visibilidad, es obligatorio apagarla."
+ },
+ {
+  "id": "T09-044",
+  "tipo": "mcq",
+  "pregunta": "Circula de noche por una vía urbana suficientemente iluminada. ¿Qué luces debe llevar?",
+  "opciones": [
+   "Luz de posición.",
+   "Luz de posición y de cruce.",
+   "Luz de carretera."
+  ],
+  "correcta": 1,
+  "explicacion": "Aunque la vía esté iluminada, de noche es obligatorio usar al menos la luz de cruce."
+ },
+ {
+  "id": "T09-045",
+  "tipo": "mcq",
+  "pregunta": "En poblado, ¿se puede utilizar el claxon para avisar a un amigo que está en la acera?",
+  "opciones": [
+   "Sí, brevemente.",
+   "No, es sancionable.",
+   "Solo si es día festivo."
+  ],
+  "correcta": 1,
+  "explicacion": "El uso del claxon en poblado es muy estricto y el saludo no está contemplado como causa justificada."
+ }
+]

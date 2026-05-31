@@ -1,0 +1,776 @@
+[
+  {
+    "id": "T09-001",
+    "nivel": 1,
+    "subtema_id": "T09.1",
+    "tipo": "cloze",
+    "pregunta": "Las luces de posición deben encenderse siempre que se usen las de cruce, carretera o {{c1::antiniebla}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Es obligatorio que la luz de posición esté encendida al utilizar cualquier otra luz principal o antiniebla.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-002",
+    "nivel": 1,
+    "subtema_id": "T09.1",
+    "tipo": "cloze",
+    "pregunta": "La luz de cruce, o de corto alcance, es obligatoria de noche, en túneles, carriles especiales y con {{c1::visibilidad reducida}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Estas son las condiciones fundamentales donde se exige la luz de cruce según el RGC.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-003",
+    "nivel": 1,
+    "subtema_id": "T09.1",
+    "tipo": "cloze",
+    "pregunta": "La luz de carretera, o de largo alcance, es obligatoria en vías interurbanas insuficientemente iluminadas circulando a más de {{c1::40}} km/h.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El límite de velocidad establecido para el uso obligatorio de la luz de carretera es superior a 40 km/h.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-004",
+    "nivel": 1,
+    "subtema_id": "T09.2",
+    "tipo": "cloze",
+    "pregunta": "La luz antiniebla trasera es obligatoria únicamente cuando las condiciones meteorológicas sean especialmente {{c1::desfavorables}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El uso de la antiniebla trasera está restringido a condiciones de visibilidad muy limitadas.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-005",
+    "nivel": 1,
+    "subtema_id": "T09.3",
+    "tipo": "cloze",
+    "pregunta": "Las advertencias acústicas están prohibidas en poblado, salvo para {{c1::evitar un accidente}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El uso del claxon en poblado es excepcional y restringido por el RGC art. 109.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-006",
+    "nivel": 1,
+    "subtema_id": "T09.3",
+    "tipo": "cloze",
+    "pregunta": "Las advertencias ópticas mediante {{c1::ráfagas}} pueden usarse tanto en poblado como fuera de él para evitar accidentes o anunciar servicios urgentes.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "El uso de señales luminosas (ráfagas) es más flexible que el de las acústicas.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-007",
+    "nivel": 1,
+    "subtema_id": "T09.1",
+    "tipo": "cloze",
+    "pregunta": "Al estacionar en vías interurbanas sin {{c1::arcén}}, es obligatorio dejar encendidas las luces de posición.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Esta medida garantiza que el vehículo sea visible para otros conductores en condiciones de riesgo.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-008",
+    "nivel": 1,
+    "subtema_id": "T09.2",
+    "tipo": "cloze",
+    "pregunta": "La luz antiniebla delantera es de uso {{c1::opcional}} en situaciones de niebla, lluvia intensa, nevada o nubes de humo o polvo.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "A diferencia de la trasera, la delantera no es obligatoria, sino facultativa bajo esas condiciones.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-009",
+    "nivel": 1,
+    "subtema_id": "T09.3",
+    "tipo": "cloze",
+    "pregunta": "Fuera de poblado, las advertencias acústicas están permitidas para advertir el {{c1::adelantamiento}}.",
+    "opciones": null,
+    "correcta": null,
+    "explicacion": "Es el único caso permitido de uso del claxon fuera de poblado además de evitar accidentes.",
+    "tags": [
+      "nivel::1",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-010",
+    "nivel": 2,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Como norma general, ¿qué luces debe encender si circula por una vía interurbana insuficientemente iluminada a más de 40 km/h?",
+    "opciones": [
+      "Solo luces de cruce.",
+      "Luces de carretera.",
+      "Luces de posición solamente."
+    ],
+    "correcta": 1,
+    "explicacion": "Es obligatorio usar la luz de carretera (largo alcance) al superar los 40 km/h en vías interurbanas insuficientemente iluminadas.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-011",
+    "nivel": 2,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué luz es obligatoria utilizar al circular por un túnel?",
+    "opciones": [
+      "Luz de carretera.",
+      "Luz de cruce.",
+      "Luz de posición solamente."
+    ],
+    "correcta": 1,
+    "explicacion": "La luz de cruce es obligatoria en todos los túneles según el RGC.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-012",
+    "nivel": 2,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "¿Es obligatorio el uso de la luz antiniebla trasera con lluvia débil?",
+    "opciones": [
+      "Sí, siempre que llueva.",
+      "No, solo cuando las condiciones son especialmente desfavorables.",
+      "Solo si se circula por autopista."
+    ],
+    "correcta": 1,
+    "explicacion": "La antiniebla trasera es solo para condiciones especialmente desfavorables; usarla con lluvia débil deslumbra.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-013",
+    "nivel": 2,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "¿Está permitido el uso del claxon en poblado para evitar un accidente?",
+    "opciones": [
+      "Sí.",
+      "No, nunca.",
+      "Solo si es de noche."
+    ],
+    "correcta": 0,
+    "explicacion": "El uso del claxon en poblado está prohibido, excepto para evitar un accidente.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-014",
+    "nivel": 2,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Al encender la luz de carretera, ¿qué otra luz debe llevar encendida obligatoriamente?",
+    "opciones": [
+      "Luz de cruce.",
+      "Luz de posición.",
+      "Ninguna otra es obligatoria."
+    ],
+    "correcta": 1,
+    "explicacion": "Las luces de posición deben estar encendidas siempre que se utilicen las de carretera.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-015",
+    "nivel": 2,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "¿Están permitidas las señales ópticas (ráfagas) en poblado?",
+    "opciones": [
+      "No, solo fuera de poblado.",
+      "Sí, para evitar accidentes o anunciar servicios urgentes.",
+      "Solo si es para saludar."
+    ],
+    "correcta": 1,
+    "explicacion": "Las advertencias ópticas pueden utilizarse en poblado y fuera de él para los fines reglamentarios.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-016",
+    "nivel": 2,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "¿Cuándo es obligatorio encender la luz antiniebla trasera?",
+    "opciones": [
+      "Cuando hay niebla ligera.",
+      "Solo con lluvia muy intensa, fuerte nevada o niebla espesa.",
+      "Siempre que se encienda la luz de cruce."
+    ],
+    "correcta": 1,
+    "explicacion": "La norma especifica condiciones especialmente desfavorables para el uso de la antiniebla trasera.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-017",
+    "nivel": 2,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "¿Puede usar luz de carretera en vías urbanas?",
+    "opciones": [
+      "Sí, si no hay peatones.",
+      "No, está prohibido.",
+      "Sí, si la calle es muy estrecha."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso de luz de carretera en vías urbanas está terminantemente prohibido.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-018",
+    "nivel": 2,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "¿Es obligatorio el uso de la luz de cruce con visibilidad reducida?",
+    "opciones": [
+      "Sí.",
+      "No, es opcional.",
+      "Solo si es de noche."
+    ],
+    "correcta": 0,
+    "explicacion": "Con visibilidad reducida, la luz de cruce es obligatoria independientemente de la hora del día.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-019",
+    "nivel": 2,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "¿Está permitido el uso de advertencias acústicas fuera de poblado para advertir un adelantamiento?",
+    "opciones": [
+      "Sí.",
+      "No, solo para evitar accidentes.",
+      "Solo si se toca el claxon brevemente."
+    ],
+    "correcta": 0,
+    "explicacion": "Fuera de poblado, el uso de advertencias acústicas está permitido para avisar de la intención de adelantar.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-020",
+    "nivel": 2,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "¿Es obligatoria la luz antiniebla delantera?",
+    "opciones": [
+      "Sí, siempre.",
+      "No, es opcional.",
+      "Solo si el vehículo tiene más de dos años."
+    ],
+    "correcta": 1,
+    "explicacion": "La luz antiniebla delantera es facultativa, no obligatoria.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-021",
+    "nivel": 2,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué luz debe dejar encendida al estacionar en una vía interurbana sin arcén?",
+    "opciones": [
+      "Luces de carretera.",
+      "Luces de posición.",
+      "Luces de cruce."
+    ],
+    "correcta": 1,
+    "explicacion": "Las luces de posición son obligatorias al estacionar en vías interurbanas sin arcén.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-022",
+    "nivel": 2,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "¿Se pueden usar ráfagas para avisar de la presencia de la Guardia Civil?",
+    "opciones": [
+      "Sí.",
+      "No, el uso debe ser para evitar peligro o servicio urgente.",
+      "Solo si es un agente de tráfico."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso de señales ópticas está estrictamente limitado a motivos de seguridad o servicios urgentes.",
+    "tags": [
+      "nivel::2",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-023",
+    "nivel": 3,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Circulando por una vía interurbana a 50 km/h, ¿es obligatorio el uso de luz de carretera?",
+    "opciones": [
+      "No, solo si se circula a más de 40 km/h.",
+      "Sí, si la vía está insuficientemente iluminada.",
+      "Solo si hay niebla."
+    ],
+    "correcta": 1,
+    "explicacion": "A más de 40 km/h en vía interurbana insuficientemente iluminada, la luz de carretera es obligatoria.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-024",
+    "nivel": 3,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "Un conductor circula con lluvia muy intensa y tiene encendida la luz antiniebla trasera; ¿actúa correctamente?",
+    "opciones": [
+      "Sí, las condiciones son especialmente desfavorables.",
+      "No, debe usar la delantera.",
+      "No, está prohibido su uso con lluvia."
+    ],
+    "correcta": 0,
+    "explicacion": "Con lluvia MUY intensa, el uso de la antiniebla trasera es obligatorio. Si fuera solo intensa, su uso sería incorrecto por riesgo de deslumbramiento.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-025",
+    "nivel": 3,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "Fuera de poblado, ¿puede usar el claxon para avisar a un conductor que le precede y se ha quedado dormido en un semáforo?",
+    "opciones": [
+      "Sí.",
+      "No, solo para adelantar o evitar peligro.",
+      "Solo si es de día."
+    ],
+    "correcta": 1,
+    "explicacion": "El claxon tiene usos reglamentados muy específicos; avisar por distracción no es uno de ellos.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-026",
+    "nivel": 3,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "¿Debe usar la luz de cruce si circula por una vía iluminada de noche?",
+    "opciones": [
+      "No es obligatorio.",
+      "Sí, es obligatorio de noche en todas las vías.",
+      "Solo si no hay otros vehículos."
+    ],
+    "correcta": 1,
+    "explicacion": "De noche, la luz de cruce es obligatoria en todas las vías, estén iluminadas o no.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-027",
+    "nivel": 3,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "Usa la luz antiniebla trasera con lluvia débil, ¿está cometiendo una infracción?",
+    "opciones": [
+      "No, es aconsejable.",
+      "Sí, puede deslumbrar a los conductores que circulan detrás.",
+      "Solo si se circula a más de 80 km/h."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso inapropiado de la luz antiniebla trasera es sancionable por deslumbrar a los demás.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-028",
+    "nivel": 3,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "¿Cuándo debe cambiar la luz de carretera a la de cruce?",
+    "opciones": [
+      "Cuando la vía está iluminada.",
+      "Cuando pueda deslumbrar a otros usuarios.",
+      "Al entrar en una autovía."
+    ],
+    "correcta": 1,
+    "explicacion": "Es obligatorio reducir el alcance de las luces para evitar el deslumbramiento de cualquier usuario.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-029",
+    "nivel": 3,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "En poblado, ¿puede usar advertencias acústicas para avisar a un peatón que cruza imprudentemente?",
+    "opciones": [
+      "Sí, para evitar un accidente.",
+      "No, solo ráfagas.",
+      "Solo si es un peatón de edad avanzada."
+    ],
+    "correcta": 0,
+    "explicacion": "Evitar un accidente es la única excepción para usar el claxon en poblado.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-030",
+    "nivel": 3,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Si circula con luz de carretera y se aproxima un vehículo en sentido contrario, ¿qué debe hacer?",
+    "opciones": [
+      "Mantener la luz de carretera.",
+      "Cambiar a luz de cruce para evitar deslumbramientos.",
+      "Encender las luces de emergencia."
+    ],
+    "correcta": 1,
+    "explicacion": "Para evitar el deslumbramiento, es imperativo cambiar a luz de cruce.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-031",
+    "nivel": 3,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "Con niebla espesa, ¿es obligatorio el uso de luz antiniebla delantera?",
+    "opciones": [
+      "Sí.",
+      "No, es opcional.",
+      "Solo si no se tiene antiniebla trasera."
+    ],
+    "correcta": 1,
+    "explicacion": "La antiniebla delantera siempre es opcional; la obligatoriedad se refiere a la trasera bajo ciertas condiciones.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-032",
+    "nivel": 3,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "¿Están permitidas las advertencias acústicas fuera de poblado para anunciar un servicio urgente?",
+    "opciones": [
+      "Sí.",
+      "No, solo ráfagas.",
+      "Solo si el vehículo lleva luces rotativas."
+    ],
+    "correcta": 0,
+    "explicacion": "Aunque las ráfagas son comunes, el uso acústico también está permitido para anunciar servicios urgentes fuera de poblado.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-033",
+    "nivel": 3,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Si estaciona un vehículo de noche en una vía urbana iluminada, ¿es obligatorio dejar las luces de posición?",
+    "opciones": [
+      "Sí.",
+      "No, si la vía está suficientemente iluminada.",
+      "Solo si es un vehículo pesado."
+    ],
+    "correcta": 1,
+    "explicacion": "Si la vía urbana está suficientemente iluminada, no es obligatorio dejar las luces de posición.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-034",
+    "nivel": 3,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "¿Qué alumbrado debe encender si entra en un túnel de día?",
+    "opciones": [
+      "Luz de posición.",
+      "Luz de cruce.",
+      "Luz de carretera."
+    ],
+    "correcta": 1,
+    "explicacion": "La luz de cruce es obligatoria en todos los túneles, con independencia de la iluminación.",
+    "tags": [
+      "nivel::3",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-035",
+    "nivel": 4,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Circula por una vía interurbana a 50 km/h y hay una señal de 'vía insuficientemente iluminada'. ¿Qué luces debe usar?",
+    "opciones": [
+      "Luz de posición y de cruce.",
+      "Luz de posición y de carretera.",
+      "Solo luz de cruce."
+    ],
+    "correcta": 1,
+    "explicacion": "A más de 40 km/h en vía insuficientemente iluminada, es obligatorio el uso de luz de carretera.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-036",
+    "nivel": 4,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "Un conductor usa la luz antiniebla trasera porque hay niebla, pero esta es muy poco densa. ¿Qué puede suceder?",
+    "opciones": [
+      "Que sea sancionado por uso inapropiado al deslumbrar.",
+      "Que es la forma correcta de conducir con niebla.",
+      "Que el vehículo consuma más combustible innecesariamente."
+    ],
+    "correcta": 0,
+    "explicacion": "El uso con niebla no espesa es sancionable por riesgo de deslumbramiento a los demás conductores.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-037",
+    "nivel": 4,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "En una vía urbana, ¿puede encender la luz de carretera para ver mejor un bache?",
+    "opciones": [
+      "Sí, si no hay nadie más en la vía.",
+      "No, bajo ninguna circunstancia.",
+      "Sí, si la vía está mal iluminada."
+    ],
+    "correcta": 1,
+    "explicacion": "Está terminantemente prohibido el uso de la luz de carretera en vías urbanas.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-038",
+    "nivel": 4,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "Circula fuera de poblado y quiere adelantar, pero el vehículo de delante no se mueve. ¿Puede usar el claxon?",
+    "opciones": [
+      "Sí, para avisar del adelantamiento.",
+      "No, solo si es una emergencia.",
+      "Sí, si el vehículo de delante no ha dado el intermitente."
+    ],
+    "correcta": 0,
+    "explicacion": "Fuera de poblado, el adelantamiento es uno de los pocos usos reglamentados del claxon.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-039",
+    "nivel": 4,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Al circular de noche, ¿está permitido usar solo la luz de posición?",
+    "opciones": [
+      "Sí, si la vía es segura.",
+      "No, debe usar al menos la de cruce.",
+      "Solo en vías urbanas muy lentas."
+    ],
+    "correcta": 1,
+    "explicacion": "De noche, la luz de cruce es obligatoria siempre; solo la de posición es insuficiente.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-040",
+    "nivel": 4,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "Un conductor circula con lluvia muy intensa y no usa la antiniebla trasera; ¿es correcto?",
+    "opciones": [
+      "Sí, él ve bien.",
+      "No, es obligatorio cuando la lluvia es muy intensa.",
+      "No, debería usar solo la delantera."
+    ],
+    "correcta": 1,
+    "explicacion": "Con lluvia intensa, el uso de la luz antiniebla trasera es obligatorio para mejorar la visibilidad del propio vehículo.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-041",
+    "nivel": 4,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "En una calle estrecha y sin iluminación, ¿está permitido el uso de advertencias acústicas?",
+    "opciones": [
+      "Sí, para ver las curvas.",
+      "No, salvo para evitar accidentes.",
+      "Sí, si es para avisar de la presencia."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso del claxon en poblado sigue las mismas reglas aunque la calle sea estrecha o no tenga luz.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_3"
+    ]
+  },
+  {
+    "id": "T09-042",
+    "nivel": 4,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Si un vehículo circula con luz de carretera y usted se siente deslumbrado, ¿qué debe hacer?",
+    "opciones": [
+      "Poner las largas usted también.",
+      "Reducir la velocidad y desviar la mirada.",
+      "Frenar bruscamente."
+    ],
+    "correcta": 1,
+    "explicacion": "Es la maniobra de seguridad correcta para evitar perder el control ante un deslumbramiento.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-043",
+    "nivel": 4,
+    "subtema_id": "T09.2",
+    "tipo": "mcq",
+    "pregunta": "Está circulando con niebla y tiene encendida la luz antiniebla trasera. ¿Debe apagarla cuando la niebla sea menos espesa?",
+    "opciones": [
+      "No, ya puede mantenerla encendida.",
+      "Sí, para no deslumbrar a los demás.",
+      "Solo si se lo pide otro conductor."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso debe ajustarse a la severidad de la situación; al mejorar la visibilidad, es obligatorio apagarla.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_2"
+    ]
+  },
+  {
+    "id": "T09-044",
+    "nivel": 4,
+    "subtema_id": "T09.1",
+    "tipo": "mcq",
+    "pregunta": "Circula de noche por una vía urbana suficientemente iluminada. ¿Qué luces debe llevar?",
+    "opciones": [
+      "Luz de posición.",
+      "Luz de posición y de cruce.",
+      "Luz de carretera."
+    ],
+    "correcta": 1,
+    "explicacion": "Aunque la vía esté iluminada, de noche es obligatorio usar al menos la luz de cruce.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_1"
+    ]
+  },
+  {
+    "id": "T09-045",
+    "nivel": 4,
+    "subtema_id": "T09.3",
+    "tipo": "mcq",
+    "pregunta": "En poblado, ¿se puede utilizar el claxon para avisar a un amigo que está en la acera?",
+    "opciones": [
+      "Sí, brevemente.",
+      "No, es sancionable.",
+      "Solo si es día festivo."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso del claxon en poblado es muy estricto y el saludo no está contemplado como causa justificada.",
+    "tags": [
+      "nivel::4",
+      "subtema::T09_3"
+    ]
+  }
+]

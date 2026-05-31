@@ -1,0 +1,17 @@
+Ripgrep is not available. Falling back to GrepTool.
+[
+ {
+  "id": "T11-037",
+  "issue": "RESPUESTA CORRECTA",
+  "reason": "El RGC (arts. 88 y 89) permite expresamente rebasar obstáculos (o vehículos inmovilizados, ciclistas, etc.) invadiendo el sentido contrario y pisando la línea continua si se hace con seguridad. La opción 'No, en ningún caso' es legalmente incorrecta.",
+  "fix": {
+   "opciones": [
+    "Sí, si el obstáculo está inmovilizado y puede hacerse con seguridad.",
+    "No, en ningún caso.",
+    "Solo si el obstáculo es un vehículo de tracción animal."
+   ],
+   "correcta": 0,
+   "explicacion": "El RGC art. 89 permite el rebasamiento de obstáculos pisando la línea continua tras cerciorarse de que no hay peligro. RGC art. 88 y 89."
+  }
+ }
+]

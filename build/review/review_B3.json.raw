@@ -1,0 +1,40 @@
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed: You have exhausted your capacity on this model. Your quota will reset after 9s.. Retrying after 10670ms...
+Attempt 2 failed: You have exhausted your capacity on this model. Your quota will reset after 7s.. Retrying after 18381ms...
+[
+ {
+  "id": "T09-016",
+  "issue": "CIFRAS_INCORRECTAS",
+  "reason": "La luz antiniebla trasera es obligatoria únicamente con lluvia 'muy intensa', no simplemente 'intensa'.",
+  "fix": {
+   "opciones": [
+    "Cuando hay niebla ligera.",
+    "Solo con lluvia muy intensa, fuerte nevada o niebla espesa.",
+    "Siempre que se encienda la luz de cruce."
+   ]
+  }
+ },
+ {
+  "id": "T09-024",
+  "issue": "RESPUESTA_CORRECTA",
+  "reason": "Con 'lluvia intensa' (sin el matiz 'muy') el uso de la luz antiniebla trasera está prohibido porque deslumbra a los conductores que circulan detrás.",
+  "fix": {
+   "pregunta": "Un conductor circula con lluvia muy intensa y tiene encendida la luz antiniebla trasera; ¿actúa correctamente?",
+   "explicacion": "Con lluvia MUY intensa, el uso de la antiniebla trasera es obligatorio. Si fuera solo intensa, su uso sería incorrecto por riesgo de deslumbramiento."
+  }
+ },
+ {
+  "id": "T09-040",
+  "issue": "RESPUESTA_CORRECTA",
+  "reason": "La lluvia 'fuerte' (equivalente a intensa) no genera la obligación de usar la luz antiniebla trasera; solo la lluvia 'muy intensa' lo hace.",
+  "fix": {
+   "pregunta": "Un conductor circula con lluvia muy intensa y no usa la antiniebla trasera; ¿es correcto?",
+   "opciones": [
+    "Sí, él ve bien.",
+    "No, es obligatorio cuando la lluvia es muy intensa.",
+    "No, debería usar solo la delantera."
+   ],
+   "correcta": 1
+  }
+ }
+]
