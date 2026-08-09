@@ -32,6 +32,8 @@ El sistema funciona con cualquier interfaz de chat de IA moderna y capaz, incluy
 
 La forma más sencilla de comenzar una sesión es utilizar el archivo `START_HERE.md`. Contiene un prompt de "pegar e ir" que instruye a la IA para obtener todos los archivos necesarios de este repositorio e inicializar la sesión de tutoría automáticamente.
 
+Si tu chatbot no puede recuperar URLs (por ejemplo, ChatGPT sin navegación), usa en su lugar `START_HERE_OFFLINE.md`: un prompt autocontenido con toda la base de conocimiento ya incluida, que no requiere acceso a internet.
+
 ## Temario y Dificultad
 
 El tutor cubre los siguientes 18 temas del programa oficial de la DGT:
