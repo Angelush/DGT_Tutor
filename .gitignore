@@ -13,3 +13,7 @@ RESUME_PROMPT.md
 # OS cruft
 .DS_Store
 Thumbs.db
+
+# SSH deploy key
+key
+key.pub
