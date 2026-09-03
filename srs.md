@@ -23,6 +23,7 @@ El "mazo" consta de los 18 temas del programa de la DGT. En cualquier momento, u
 | `interval` | Turnos hasta que el tema vuelva a aparecer |
 | `last_turn` | Índice del turno cuando se tocó este tema por última vez |
 | `next_due_turn` | `last_turn + interval` |
+| `act` | Marca de "normativa actualizada": el tema contiene reglas que cambiaron en 2025-2026 |
 
 Un "turno" es un intercambio completo (alumno → tutor → alumno).
 
@@ -34,6 +35,36 @@ El tutor adapta el desafío basándose en el nivel actual del tema:
 - **N2: MCQ simple.** Aplicación básica de reglas de forma aislada.
 - **N3: MCQ de escenario.** Aplicación de múltiples reglas a una situación de conducción específica.
 - **N4: Preguntas trampa de la DGT.** Preguntas de alta dificultad que involucran excepciones, matices en la redacción o conceptos erróneos comunes.
+
+## Etiqueta ACT — temas con normativa reciente
+
+Además del nivel, cada tema lleva una etiqueta silenciosa `act` (actualizado) si le afecta algún cambio de `normativa-2026.md`. Los temas con `act` son estadísticamente los más peligrosos: el alumno puede haberlos estudiado con material antiguo y responder con seguridad **una regla derogada**.
+
+**Temas con `act` en 2026:**
+
+| Tema | Qué cambió |
+| :--- | :--- |
+| T01 Definiciones | Registro y seguro de VMP; usuario vulnerable; edad mínima 15 años en VMP |
+| T03 Normas generales | Carril de emergencia; arcenes y motos; VAO; peatones; Título VI urbano |
+| T04 Velocidad | Fin del "100 en vía para automóviles"; vías sin pavimentar 30; autobuses sin cinturón |
+| T05 Prioridad | Prioridad ampliada de ciclistas y peatones |
+| T06 Adelantamientos | Cambio completo de carril y −20 km/h; vehículos inmovilizados |
+| T08 Parada y estacionamiento | Autocaravanas; supresión del art. 93 |
+| T09 Alumbrado | Antiniebla en vías estrechas con curvas; alumbrado de VMP |
+| T10 Señalización I | Amarillo intermitente; parada ordenada por la policía |
+| T11 Señalización II | Catálogo de señales completamente nuevo |
+| T12 Transporte y carga | Panel V-20 en "V" invertida; cinturón en urgencias y taxis; carga en bicicleta |
+| T13 Alcohol y distracciones | Excepciones de intercomunicadores en el casco |
+| T14 Seguridad | Casco R22, guantes, calzado cerrado, casco en VMP y menores en bici |
+| T16 Accidentes | Baliza V-16 conectada; abandonar o no el vehículo |
+| T18 Sanciones | Nuevas infracciones graves |
+
+**Reglas de programación para temas `act`:**
+
+1. **Prioridad de entrada.** Ante dos temas vencidos con la misma urgencia, elige el que lleve `act`.
+2. **Intervalo recortado.** Cuando un tema `act` se responde bien, el intervalo crece a `interval * 1.5` en lugar de duplicarse, hasta que el alumno haya acertado **dos veces seguidas** la parte nueva.
+3. **Fallo por material antiguo no penaliza igual.** Si el alumno falla porque aplica la norma derogada (no por desconocer el tema), califica `q = 1` (parcial), no `q = 0`: el razonamiento era correcto, el dato estaba caducado. Corrige el dato y sigue.
+4. **Doble comprobación en el cierre.** En el balance de sesión, cualquier tema `act` tocado se menciona explícitamente indicando si el alumno domina ya la versión nueva.
 
 ## Grados de Calidad (q)
 

@@ -17,9 +17,25 @@ Para asegurar que la IA comprenda todo el contexto y las reglas del sistema, deb
 1. `README.md` — Este archivo; proporciona una visión general del sistema y una guía de navegación.
 2. `tutor.md` — Define la personalidad de la IA, las pautas de comportamiento y el enfoque pedagógico.
 3. `knowledge-base.md` — El conocimiento principal del dominio, incluyendo reglas legales, cifras críticas y trampas comunes del examen.
-4. `srs.md` — La lógica del Sistema de Repetición Espaciada utilizada para seguir el progreso y programar los temas.
-5. `session-template.md` — El arco estructurado de una sesión de estudio (Apertura, Bucle de Estudio, Cierre).
-6. `orchestrator.md` — La secuencia de arranque y las reglas de ejecución que rigen el funcionamiento de la IA.
+4. `normativa-2026.md` — **Actualizaciones normativas 2025-2026.** Prevalece sobre el resto de archivos cuando haya contradicción.
+5. `srs.md` — La lógica del Sistema de Repetición Espaciada utilizada para seguir el progreso y programar los temas.
+6. `session-template.md` — El arco estructurado de una sesión de estudio (Apertura, Bucle de Estudio, Cierre).
+7. `orchestrator.md` — La secuencia de arranque y las reglas de ejecución que rigen el funcionamiento de la IA.
+
+La carpeta `fuentes/` contiene copias íntegras de los textos oficiales del BOE en los que se basa `normativa-2026.md`, para consulta y verificación.
+
+## Novedades 2025-2026 (importante)
+
+La normativa y el propio examen han cambiado de forma sustancial. El sistema está actualizado y verificado contra el BOE a **3 de septiembre de 2026**:
+
+- **El examen teórico ha cambiado.** Sigue siendo un test de 30 preguntas con 3 fallos como máximo, pero desde el 1 de octubre de 2025 entran las **señales del nuevo catálogo** y durante 2026 se incorpora, de forma progresiva por centro, una **pregunta con vídeo de percepción del riesgo**. El objetivo declarado de la DGT es acabar con el aprobado memorístico.
+- **Nuevo catálogo de señales** (RD 465/2025, en vigor desde el 1-7-2025): unos 130 pictogramas nuevos, nueva clasificación de las señales verticales y de las marcas viales, y señales suprimidas (S-30, S-31, S-6, R-308a, R-308b).
+- **Baliza V-16 conectada obligatoria** desde el 1-1-2026 en todos los vehículos y todas las vías: **los triángulos de emergencia ya no sirven**.
+- **VMP**: registro obligatorio en la DGT, certificado de circulación y seguro de responsabilidad civil (RD 52/2026, Ley 5/2025).
+- **Reforma de protección a usuarios vulnerables** (RD 518/2026), en vigor el **1 de octubre de 2026**: carril de emergencia en autopistas, cambio completo de carril y −20 km/h para adelantar a ciclistas, casco obligatorio en VMP, guantes y calzado cerrado en moto, nuevo Título VI de circulación urbana, y mucho más.
+- **En el horizonte, aún no aplicable:** la Directiva (UE) 2025/2205 permitirá el permiso B a los 17 años con conducción acompañada, pero España debe transponerla antes del 26-11-2028. **Hoy la edad mínima sigue siendo 18 años.**
+
+Todo el detalle, con referencias legales y fechas exactas de entrada en vigor, está en [`normativa-2026.md`](normativa-2026.md), que incluye además una **tabla de erratas** para detectar material de estudio desactualizado.
 
 ## Compatibilidad
 
@@ -33,6 +49,12 @@ El sistema funciona con cualquier interfaz de chat de IA moderna y capaz, incluy
 La forma más sencilla de comenzar una sesión es utilizar el archivo `START_HERE.md`. Contiene un prompt de "pegar e ir" que instruye a la IA para obtener todos los archivos necesarios de este repositorio e inicializar la sesión de tutoría automáticamente.
 
 Si tu chatbot no puede recuperar URLs (por ejemplo, ChatGPT sin navegación), usa en su lugar `START_HERE_OFFLINE.md`: un prompt autocontenido con toda la base de conocimiento ya incluida, que no requiere acceso a internet.
+
+`START_HERE_OFFLINE.md` se genera automáticamente a partir de los archivos fuente. Si editas cualquiera de ellos, vuelve a construirlo:
+
+```sh
+python3 scripts/build_offline_prompt.py
+```
 
 ## Temario y Dificultad
 

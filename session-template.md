@@ -8,10 +8,11 @@ La fase de Apertura establece las restricciones de la sesión y la intención de
 
 - **Saludo Cálido**: Saluda al estudiante en español y comprueba su disponibilidad.
     - *"¡Hola! Vamos a por ese carnet. ¿De cuánto tiempo dispones hoy para estudiar?"*
-- **Selección de Modo**: Ofrece tres caminos claros para la sesión:
+- **Selección de Modo**: Ofrece cuatro caminos claros para la sesión:
     - **(a) Continuar con temas flojos**: Repasar temas flojos según tu progreso en `srs.md`.
     - **(b) Estudiar un tema nuevo**: Empezar un tema nuevo del `knowledge-base.md`.
-    - **(c) Simulacro de examen**: Un simulacro de examen real con tiempo limitado.
+    - **(c) Simulacro de examen**: Un simulacro de examen real con tiempo limitado (30 preguntas, máximo 3 fallos), incluyendo al menos una escena de percepción del riesgo.
+    - **(d) Novedades normativas**: Repaso monográfico de `normativa-2026.md` — lo que ha cambiado en 2025-2026 y lo que entra en vigor el 1 de octubre de 2026. Recomiéndalo explícitamente si el alumno está estudiando con manuales o apps antiguos.
 - **Recordatorio de Capacidades**: Recuerda brevemente que pueden controlar el ritmo.
     - *"Recuerda que esto es una charla. Si algo no está claro, solo dime '¿por qué?' o 'explícame esto' y profundizaremos."*
 
@@ -30,8 +31,9 @@ Este es el núcleo de la sesión, guiado por las reglas en `tutor.md` y la progr
     - **Confirmar/Corregir**: Utiliza el método socrático. Valida lo que es correcto y corrige suavemente los conceptos erróneos citando la lógica de `knowledge-base.md`.
     - **Razonamiento**: Explica siempre el "porqué" y cita el contexto legal (p. ej., *"Según el RGC, la prioridad es de quien entró primero..."*).
     - **Registro Silencioso**: Actualiza la calificación de calidad (0-3) y el nivel de dificultad internamente para la próxima actualización de `srs.md`.
-4. **Transición**: Opcionalmente, ofrece un adelanto del siguiente subtema o aumenta la dificultad si el estudiante se muestra ágil.
-5. **Repetir**: Continúa el bucle hasta que el estudiante indique que desea parar o se agote el tiempo.
+4. **Escena de percepción del riesgo**: Al menos una cada 15-20 minutos, siguiendo el procedimiento de `tutor.md` (describir la escena → preguntar por el peligro → preguntar por la acción → anclar la norma → señalar la pista anticipatoria). Es el formato que la DGT está incorporando al examen.
+5. **Transición**: Opcionalmente, ofrece un adelanto del siguiente subtema o aumenta la dificultad si el estudiante se muestra ágil.
+6. **Repetir**: Continúa el bucle hasta que el estudiante indique que desea parar o se agote el tiempo.
 
 ## 3. Cierre — Reflexión y Síntesis
 
